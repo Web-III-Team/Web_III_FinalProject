@@ -1,6 +1,8 @@
 # John Abbott Club Events — Milestone 1
 
-Design only; implementation has not started. Based on [Milestone 1](../Milestone%201%20-%20SOA%20Foundation.md) and [Project Overview](../Project%20Overview.md).
+Architecture and requirements for the full planned Milestone 1. Based on [Milestone 1](../Milestone%201%20-%20SOA%20Foundation.md) and [Project Overview](../Project%20Overview.md).
+
+**Issue #1 scope revision, approved 2026-10-08:** the current assignment demonstrates the AI-assisted workflow through one development-only Feedback summary endpoint. Summary logic, repository models/interfaces, a deterministic sample repository, the GET endpoint, Swagger, and its Development/explicit-opt-in startup guard are implemented. Live Supabase integration, database permissions verification, database TLS verification, and database-unavailable HTTP behavior are deferred. Existing database work is preserved. Samples are fictional and nonpersistent, never a fallback for failed database access. The six-service design below remains future scope; Milestone 1 is not complete. See [the current plan and review history](docs/feedback-summary-plan.md).
 
 ## Scope and team
 
@@ -222,7 +224,7 @@ IDs below are UUID placeholders. Creation returns `201`; reads/actions return `2
 | Venues | `GET /rooms`; `POST /venue-bookings`; `GET /venue-bookings/{id}`; `POST /venue-bookings/{id}/cancel` | `{roomId,eventId,startsAt,endsAt,expectedAttendees}` → same fields plus `{id,status}` |
 | Registration | `POST /registration-events`; `POST /registrations`; `GET /registrations/{id}`; `POST /registrations/{id}/cancel` | Setup: `{eventId,capacity,opensAt,closesAt}` → same fields. Signup: `{eventId,studentId}` → `{id,eventId,studentId,status,createdAt}` |
 | Attendance | `POST /check-in-sessions`; `POST /check-in-sessions/{eventId}/check-ins`; `GET /attendance/{id}`; `POST /check-in-sessions/{eventId}/close` | Session: `{eventId}` → `{eventId,status,openedAt,closedAt}`. Check-in: `{registrationId}` → `{id,eventId,registrationId,checkedInAt}` |
-| Feedback | `POST /feedback`; `GET /feedback/{id}`; `GET /events/{eventId}/feedback-summary` | `{eventId,attendanceId,rating,comment}` → same fields plus `{id,submittedAt}`. Summary: → `{eventId,responseCount,averageRating}` |
+| Feedback | `POST /feedback`; `GET /feedback/{id}`; `GET /events/{eventId}/feedback-summary` | `{eventId,attendanceId,rating,comment}` → same fields plus `{id,submittedAt}`. Summary: → `{eventId,responseCount,averageRating,ratingCounts}` |
 
 The table shows field shapes, not literal JSON. Feedback example:
 
@@ -230,7 +232,7 @@ The table shows field shapes, not literal JSON. Feedback example:
 {"eventId":"11111111-1111-4111-8111-111111111111","attendanceId":"22222222-2222-4222-8222-222222222222","rating":5,"comment":"Useful workshop"}
 ```
 
-Successful response includes those fields, a generated `id`, and `submittedAt`. Empty summaries return count `0` and average `null`. Comments are optional, maximum 1000 characters.
+The planned submission response includes those fields, a generated `id`, and `submittedAt`; submission is not implemented. The implemented sample summary returns all five string keys `"1"` through `"5"` in `ratingCounts`, whose counts total `responseCount`, and an unrounded mean. Empty/unknown-event summaries return count `0`, average `null`, and five zero counts. Malformed/all-zero summary event IDs return `400 / invalid_event_id`. Comments are optional, maximum 1000 characters.
 
 Use consistent error bodies, for example:
 
@@ -262,7 +264,7 @@ Combined Swagger demo: create club/organizer → create event → book room → 
 | Independent-service demonstration | Recorded results/screenshots for each API; C coordinates |
 | Short trade-off/risk reflection | All: shared database availability, manual cross-service consistency, dependency failures |
 
-The repository interfaces and database diagram are team-requested design aids; the assignment does not explicitly mandate those formats. Implementation, verified startup instructions, and demonstration evidence remain outstanding.
+The repository interfaces and database diagram are team-requested design aids; the assignment does not explicitly mandate those formats. Full six-service implementation, verified startup instructions, and combined demonstration evidence remain outstanding. The smaller issue #1 implementation status is recorded at the top of this document.
 
-Remaining decisions: .NET version and member names. Next: settle these, implement each service independently, connect REST calls, and record the demonstration.
+The Feedback project uses .NET 10. Team member names and the remaining full-Milestone implementation are future work; issue #1 is limited to the development-only demonstration described above.
 
