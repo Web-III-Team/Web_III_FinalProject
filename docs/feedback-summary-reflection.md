@@ -1,22 +1,21 @@
-# Feedback workflow reflection — draft
+# Feedback workflow reflection
 
-The AI helped turn a design into a small API through separate research, planning,
-implementation, and validation checkpoints. Tests made the response contract and
-development-only configuration rules concrete. The final verified run has 36
-passing tests; four database tests remain skipped and are not evidence of working
-database integration.
+Small checkpoints, explicit approval, and tests helped most: they kept the work
+reviewable as the AI turned the design into a working endpoint. Reducing scope
+to a local demonstration gave the assignment a clear finish line. The final
+verified run had 36 passing tests; four database tests were skipped.
 
-The initial scope was too large for the intended exercise: it added live database
-setup before the project had any application code. The first plan also was not
-created in a fresh session; a separate planning review was subsequently completed
-before feature implementation. These corrections should remain visible rather
-than being rewritten as a flawless process.
+The AI introduced unnecessary complexity by tackling PostgreSQL permissions,
+TLS, and isolated database setup before there was a working endpoint. That was
+too much for a workflow demonstration, and changing scope meant correcting
+several stale documents. The initial plan also needed a separate fresh-session
+review, which was completed before feature implementation.
 
-Human judgment set the boundary. The user requested a smaller project, approved
-the move to fictional development data, and reviewed checkpoints. Database work
-was retained but deferred. HTTPS and database verification are not claimed as
-completed.
+Human judgment was needed to decide what belonged in the assignment, approve
+the smaller sample-data scope, and review each checkpoint. The existing database
+work was preserved but deferred. Live database checks and the HTTPS smoke test
+remain unexecuted; passing sample-data tests does not verify those features.
 
-Pending: the user's own view of what helped, what was confusing or unnecessary,
-and what they would change next time. This draft is based on recorded events and
-does not substitute for that personal reflection.
+Next time, we would define the smallest demonstrable outcome first and agree on
+what done means. We would build one endpoint with explicitly enabled fictional
+sample data, then add persistence only if it served the assignment's goals.

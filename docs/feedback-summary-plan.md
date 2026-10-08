@@ -2,7 +2,7 @@
 
 For [issue #1](https://github.com/Web-III-Team/Web_III_FinalProject/issues/1). The user approved a scope revision on 2026-10-08: deliver one development-only sample-data summary endpoint to demonstrate the AI-assisted workflow. This does not complete Milestone 1. The fresh-session review and original checkpoint history below are preserved.
 
-Implemented: summary models/service/read interface, deterministic sample repository, HTTP endpoint, Swagger, Development-environment plus explicit-opt-in startup guard, and unit/HTTP/configuration tests. Existing PostgreSQL code, schema/seed scripts, and opt-in tests are preserved. Live Supabase integration, database permissions verification, database TLS verification, and database-unavailable HTTP behavior are explicitly deferred. No sample fallback for database failures is permitted. The user authorized the PR/review checkpoint after receiving endpoint results. Review results are recorded in feedback-summary-review.md; reflection awaits the user's perspective.
+Implemented: summary models/service/read interface, deterministic sample repository, HTTP endpoint, Swagger, Development-environment plus explicit-opt-in startup guard, and unit/HTTP/configuration tests. Existing PostgreSQL code, schema/seed scripts, and opt-in tests are preserved. Live Supabase integration, database permissions verification, database TLS verification, and database-unavailable HTTP behavior are explicitly deferred. No sample fallback for database failures is permitted. The user authorized the PR/review checkpoint after receiving endpoint results. Review results are recorded in feedback-summary-review.md; the reflection now includes the user's perspective. PR #2 is open and remains unmerged.
 
 ## Approved scope revision — 2026-10-08
 

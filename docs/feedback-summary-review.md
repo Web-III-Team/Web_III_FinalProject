@@ -23,7 +23,7 @@ parameterized; its live behavior is not verified.
 | HTTP tests fail in this sandbox because Windows Event Log access is denied. | Deferred environment limitation: reran the unchanged tests with permission; all 36 passed. No assertions were weakened. |
 | Four PostgreSQL tests need isolated connections; SQL, permissions, seed execution, and real database TLS remain unverified. | Explicitly deferred by revised issue #1; preserved work is not wired into the demo. |
 | No valid development certificate was available for the earlier HTTPS smoke check. | Deferred: revised issue #1 requires a local demo, not HTTPS. README offers an optional HTTPS profile. The original full-Milestone TLS requirement remains future work. |
-| Reflection must include the user's perspective. | Pending user input. Do not mark every issue criterion complete or merge on the strength of this review. |
+| Reflection must include the user's perspective. | Addressed: incorporated the user's feedback on checkpoints, excessive database complexity, scope reduction, and improvements for next time. This does not constitute approval to merge. |
 
 ## Verification
 
@@ -45,3 +45,9 @@ excluded as unrelated to the endpoint. The staged list contains 31 intended
 files, no build output or secret-named files, and no matches in a scan for common
 credential patterns. Manual review found only fictional IDs and connection
 placeholders. This is not a guarantee against every possible secret.
+
+## Reflection follow-up - 2026-10-08
+
+Completed the reflection with the user's perspective and updated current status.
+This follow-up changes documentation only; application tests were not rerun.
+[PR #2](https://github.com/Web-III-Team/Web_III_FinalProject/pull/2) remains unmerged.
