@@ -10,12 +10,12 @@ Organizers create events and book rooms. Students register, attend, and leave fe
 
 | Owner | Service | Owns | Main rules |
 |---|---|---|---|
-| A | Club Registry | Clubs and organizer assignments | Unique club names; no duplicate organizers; active/inactive clubs |
-| A | Event Planning | Event details and draft/published/cancelled status | Valid times; active club and assigned organizer; only drafts editable |
-| B | Venue Booking | Rooms and room bookings | No overlapping bookings; attendance within room capacity |
-| B | Event Feedback | Ratings, comments, and summaries | Rating 1–5; one submission per attendance record; attendance must match event |
-| C | Registration | Signup limits, registration windows, and registrations | No duplicate active signup; no overbooking; registration must be open |
-| C | Attendance | Check-in sessions and attendance records | Session open; active registration for this event; no duplicate check-in |
+| Felipe | Club Registry | Clubs and organizer assignments | Unique club names; no duplicate organizers; active/inactive clubs |
+| Felipe | Event Planning | Event details and draft/published/cancelled status | Valid times; active club and assigned organizer; only drafts editable |
+| Jaden | Venue Booking | Rooms and room bookings | No overlapping bookings; attendance within room capacity |
+| Jaden | Event Feedback | Ratings, comments, and summaries | Rating 1–5; one submission per attendance record; attendance must match event |
+| Dylan | Registration | Signup limits, registration windows, and registrations | No duplicate active signup; no overbooking; registration must be open |
+| Dylan | Attendance | Check-in sessions and attendance records | Session open; active registration for this event; no duplicate check-in |
 
 Registration reserves a place; Attendance records actual participation; Feedback evaluates the experience. Each service accesses only its own data. No frontend, payments, messaging, or automatic cancellation across services in this milestone.
 
