@@ -14,5 +14,7 @@
 ## AI Skills
 When asked to perform a workflow, read the corresponding skill file in `.github/skills/` before proceeding:
 - Planning: Read `.github/skills/plan.md`
+- Research: Read `.github/skills/research.md`
 - Implementation: Read `.github/skills/implement.md`
+- Validation: Read `.github/skills/validate.md`
 - Review: Read `.github/skills/review.md`

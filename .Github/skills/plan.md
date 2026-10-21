@@ -1,4 +1,4 @@
-# Plan Skill
+# Plan (R-PIV) Skill
 
 When asked to plan an issue, do not write code. Follow these steps:
 1. **Research:** Read the GitHub issue and all relevant existing models, repositories, and services using the GitHub MCP server.
