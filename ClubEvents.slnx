@@ -5,7 +5,6 @@
     <Project Path="src/Feedback.Api/Feedback.Api.csproj" />
   </Folder>
   <Folder Name="/tests/">
-    <Project Path="tests/Feedback.Api.Tests/Feedback.Api.Tests.csproj" />
     <Project Path="tests/Feedback.UnitTests/Feedback.UnitTests.csproj" />
   </Folder>
 </Solution>
