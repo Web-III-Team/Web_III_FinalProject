@@ -1,52 +1,149 @@
 using Feedback.Api.Application;
 using Feedback.Api.Contracts;
-using Feedback.Api.Infrastructure;
-using Feedback.Api.Repositories;
+using Feedback.Data.Repositories;
+using Feedback.Domain.Services;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http.HttpResults;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi;
+using Feedback.Data.Context;
 
 var builder = WebApplication.CreateBuilder(args);
-builder.Services.AddSingleton<IFeedbackRepository, DevelopmentFeedbackRepository>();
-builder.Services.AddSingleton<FeedbackSummaryService>();
-builder.Services.AddEndpointsApiExplorer();
-builder.Services.AddSwaggerGen(options => options.SwaggerDoc("v1", new OpenApiInfo
+
+// ── Authentication & Authorization ────────────────────────────────────────────
+var authority = builder.Configuration["Auth:Authority"] ?? string.Empty;
+var audience  = builder.Configuration["Auth:Audience"]  ?? "authenticated";
+
+builder.Services.AddAuthentication("Bearer")
+    .AddJwtBearer("Bearer", options =>
+    {
+        options.Authority             = authority;
+        options.Audience              = audience;
+        options.RequireHttpsMetadata  = !builder.Environment.IsDevelopment();
+        options.TokenValidationParameters = new()
+        {
+            ValidateIssuer           = true,
+            ValidateAudience         = true,
+            ValidateLifetime         = true,
+            ValidateIssuerSigningKey = true,
+        };
+    });
+
+builder.Services.AddAuthorizationBuilder()
+    .AddPolicy("StudentSubmit", policy =>
+        policy.RequireAuthenticatedUser()
+              .RequireClaim("user_role", "student", "organizer", "staff"))
+    .AddPolicy("AuthenticatedRead", policy =>
+        policy.RequireAuthenticatedUser());
+
+// ── Persistence ───────────────────────────────────────────────────────────────
+var useInMemory = builder.Configuration.GetValue<bool>("Feedback:UseInMemory");
+if (useInMemory)
 {
-    Title = "Feedback summary — development demo",
-    Version = "v1",
-    Description = "Fictional, nonpersistent sample data only. No live database integration."
-}));
+    builder.Services.AddSingleton<IFeedbackRepository, InMemoryFeedbackRepository>();
+    builder.Services.AddDbContext<FeedbackDbContext>(opt =>
+        opt.UseInMemoryDatabase("FeedbackDev"));
+}
+else
+{
+    var connStr = builder.Configuration.GetConnectionString("FeedbackDb")
+        ?? throw new InvalidOperationException("ConnectionStrings:FeedbackDb is required.");
+    builder.Services.AddDbContext<FeedbackDbContext>(opt =>
+        opt.UseNpgsql(connStr, npg => npg.MigrationsHistoryTable("__efmigrations", "feedback")));
+    builder.Services.AddScoped<IFeedbackRepository, EfFeedbackRepository>();
+}
+
+// ── HTTP Clients ──────────────────────────────────────────────────────────────
+builder.Services.AddHttpClient("AttendanceApi");
+
+// ── Application Services ──────────────────────────────────────────────────────
+builder.Services.AddScoped<FeedbackService>();
+
+// ── Swagger ───────────────────────────────────────────────────────────────────
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen(options =>
+{
+    options.SwaggerDoc("v1", new() { Title = "Event Feedback API", Version = "v1" });
+    options.AddSecurityDefinition("Bearer", new()
+    {
+        Type = Microsoft.OpenApi.Models.SecuritySchemeType.Http,
+        Scheme = "bearer",
+        BearerFormat = "JWT",
+        Description = "Enter your Supabase access token."
+    });
+    options.AddSecurityRequirement(new()
+    {
+        {
+            new() { Reference = new() { Type = Microsoft.OpenApi.Models.ReferenceType.SecurityScheme, Id = "Bearer" } },
+            Array.Empty<string>()
+        }
+    });
+});
 
 var app = builder.Build();
 
-if (!app.Environment.IsDevelopment() ||
-    !bool.TryParse(app.Configuration["Feedback:UseSampleData"], out var useSampleData) ||
-    !useSampleData)
+app.UseAuthentication();
+app.UseAuthorization();
+
+if (app.Environment.IsDevelopment())
 {
-    throw new InvalidOperationException(
-        "Unsupported Feedback configuration. This demo requires the Development environment " +
-        "and Feedback:UseSampleData=true. Database mode is not implemented; sample data is never a fallback.");
+    app.UseSwagger();
+    app.UseSwaggerUI(o => o.SwaggerEndpoint("/swagger/v1/swagger.json", "Event Feedback v1"));
 }
 
-app.Logger.LogWarning("Development demo: using fictional, nonpersistent feedback samples. No database is connected.");
-app.UseSwagger();
-app.UseSwaggerUI(options => options.SwaggerEndpoint("/swagger/v1/swagger.json", "Feedback demo v1"));
+// ── Endpoints ─────────────────────────────────────────────────────────────────
 
+// POST /feedback — authenticated students, organizers, staff
+app.MapPost("/feedback",
+    [Authorize(Policy = "StudentSubmit")]
+    async Task<Results<Created<FeedbackResponse>, BadRequest<ApiErrorResponse>, Conflict<ApiErrorResponse>, StatusCodeHttpResult>>
+    (SubmitFeedbackRequest req, FeedbackService svc, CancellationToken ct) =>
+    {
+        var (result, code, title) = await svc.SubmitAsync(req, ct);
+        if (result is null)
+        {
+            return code switch
+            {
+                "dependency_unavailable" => TypedResults.StatusCode(503),
+                "duplicate_feedback"     => TypedResults.Conflict(new ApiErrorResponse(409, title!, code!)),
+                _                        => TypedResults.BadRequest(new ApiErrorResponse(400, title!, code!))
+            };
+        }
+        return TypedResults.Created($"/feedback/{result.Id}", result);
+    })
+    .WithName("SubmitFeedback")
+    .WithSummary("Submit feedback for an event attendance")
+    .WithTags("Feedback");
+
+// GET /feedback/{id}
+app.MapGet("/feedback/{id:guid}",
+    [Authorize(Policy = "AuthenticatedRead")]
+    async Task<Results<Ok<FeedbackResponse>, NotFound<ApiErrorResponse>>>
+    (Guid id, FeedbackService svc, CancellationToken ct) =>
+    {
+        var feedback = await svc.GetAsync(id, ct);
+        return feedback is null
+            ? TypedResults.NotFound(new ApiErrorResponse(404, "Feedback not found", "feedback_not_found"))
+            : TypedResults.Ok(feedback);
+    })
+    .WithName("GetFeedback")
+    .WithSummary("Get a feedback submission by ID")
+    .WithTags("Feedback");
+
+// GET /events/{eventId}/feedback-summary — public endpoint
 app.MapGet("/events/{eventId}/feedback-summary",
     async Task<Results<Ok<FeedbackSummaryResponse>, BadRequest<ApiErrorResponse>>>
-    (string eventId, FeedbackSummaryService service, CancellationToken cancellationToken) =>
+    (string eventId, FeedbackService svc, CancellationToken ct) =>
     {
-        // Parse here instead of a :guid route constraint so malformed IDs return our 400 body.
         if (!Guid.TryParse(eventId, out var id) || id == Guid.Empty)
-        {
             return TypedResults.BadRequest(new ApiErrorResponse(400, "Invalid event ID", "invalid_event_id"));
-        }
 
-        return TypedResults.Ok(await service.GetSummaryAsync(id, cancellationToken));
+        return TypedResults.Ok(await svc.GetSummaryAsync(id, ct));
     })
     .WithName("GetFeedbackSummary")
-    .WithSummary("Summarize fictional development feedback for one event")
-    .WithDescription("Returns all five rating counts and the unrounded mean. Unknown UUIDs return an empty summary. No writes or external service calls.");
+    .WithSummary("Get feedback summary for an event (public)")
+    .WithTags("Summary");
 
 app.Run();
 
-public partial class Program;
+public partial class Program { }
