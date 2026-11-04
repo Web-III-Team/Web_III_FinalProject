@@ -3,13 +3,9 @@
     <Project Path="src/Feedback.Domain/Feedback.Domain.csproj" />
     <Project Path="src/Feedback.Data/Feedback.Data.csproj" />
     <Project Path="src/Feedback.Api/Feedback.Api.csproj" />
-    <Project Path="src/Venues.Domain/Venues.Domain.csproj" />
-    <Project Path="src/Venues.Data/Venues.Data.csproj" />
-    <Project Path="src/Venues.Api/Venues.Api.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Feedback.Api.Tests/Feedback.Api.Tests.csproj" />
     <Project Path="tests/Feedback.UnitTests/Feedback.UnitTests.csproj" />
-    <Project Path="tests/Venues.UnitTests/Venues.UnitTests.csproj" />
   </Folder>
 </Solution>
