@@ -14,6 +14,9 @@ public sealed class ClubsDbContext : DbContext
     /// <summary>Clubs owned exclusively by Club Registry.</summary>
     public DbSet<Club> Clubs => Set<Club>();
 
+    /// <summary>Organizer assignments owned by Club Registry.</summary>
+    public DbSet<ClubOrganizer> ClubOrganizers => Set<ClubOrganizer>();
+
     /// <inheritdoc />
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

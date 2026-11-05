@@ -263,5 +263,14 @@ public sealed class ClubEndpointTests(SecurityFactory factory) : IClassFixture<S
                 return Task.FromResult(true);
             }
         }
+
+        public Task<OrganizerWriteResult> TryAddOrganizerAsync(ClubOrganizer assignment, CancellationToken ct) =>
+            throw new NotSupportedException("This create/read fixture does not exercise management operations.");
+
+        public Task<Club?> SetActiveAsync(Guid clubId, bool isActive, CancellationToken ct) =>
+            throw new NotSupportedException("This create/read fixture does not exercise management operations.");
+
+        public Task<ClubEligibility?> GetEligibilityAsync(Guid clubId, Guid organizerId, CancellationToken ct) =>
+            throw new NotSupportedException("This create/read fixture does not exercise management operations.");
     }
 }

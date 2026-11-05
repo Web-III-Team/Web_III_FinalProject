@@ -62,6 +62,35 @@ namespace Clubs.Data.Migrations
                             t.HasCheckConstraint("ck_club_normalized_name_nonblank", "length(btrim(normalized_name)) > 0");
                         });
                 });
+
+            modelBuilder.Entity("Clubs.Domain.Entities.ClubOrganizer", b =>
+                {
+                    b.Property<Guid>("ClubId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("club_id");
+
+                    b.Property<Guid>("OrganizerId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("organizer_id");
+
+                    b.HasKey("ClubId", "OrganizerId")
+                        .HasName("pk_club_organizer");
+
+                    b.ToTable("organizer", "clubs", t =>
+                        {
+                            t.HasCheckConstraint("ck_club_organizer_id_nonzero", "organizer_id <> '00000000-0000-0000-0000-000000000000'::uuid");
+                        });
+                });
+
+            modelBuilder.Entity("Clubs.Domain.Entities.ClubOrganizer", b =>
+                {
+                    b.HasOne("Clubs.Domain.Entities.Club", null)
+                        .WithMany()
+                        .HasForeignKey("ClubId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("fk_club_organizer_club");
+                });
 #pragma warning restore 612, 618
         }
     }

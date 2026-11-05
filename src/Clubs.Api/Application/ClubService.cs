@@ -14,6 +14,12 @@ public enum ClubFailure
     InvalidName,
     /// <summary>The club identifier is malformed or zero.</summary>
     InvalidId,
+    /// <summary>The organizer identifier is malformed or zero.</summary>
+    InvalidOrganizerId,
+    /// <summary>The requested status is missing.</summary>
+    InvalidStatus,
+    /// <summary>The organizer is already assigned to this club.</summary>
+    DuplicateOrganizer,
     /// <summary>The canonical name is already used.</summary>
     DuplicateName,
     /// <summary>The requested club does not exist.</summary>
@@ -29,7 +35,7 @@ public sealed record ClubOperationResult(ClubResponse? Club, ClubFailure Failure
 
 /// <summary>Coordinates club validation, storage and response mapping.</summary>
 /// <param name="repository">Scoped deferred repository resolution, so validation precedes persistence.</param>
-public sealed class ClubService(Func<IClubRepository> repository)
+public sealed partial class ClubService(Func<IClubRepository> repository)
 {
     /// <summary>Creates an active club if its canonical name is available.</summary>
     public async Task<ClubOperationResult> CreateAsync(string? name, CancellationToken cancellationToken)

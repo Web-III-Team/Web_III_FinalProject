@@ -39,4 +39,7 @@ public sealed class Club
     public string NormalizedName { get; private set; } = string.Empty;
     /// <summary>Whether the club is active.</summary>
     public bool IsActive { get; private set; }
+
+    /// <summary>Sets availability; repeating the current status is harmless.</summary>
+    public void SetActive(bool isActive) => IsActive = isActive;
 }

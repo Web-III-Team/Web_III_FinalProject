@@ -27,6 +27,11 @@ If both settings are absent/blank, the host can still start for health checks, b
 | Clubs | POST /access | ClubsAdmin | staff |
 | Events | GET /access | EventsRead | student, organizer, staff |
 | Events | POST /access | EventsWrite | organizer, staff |
+| Clubs | POST /clubs | ClubsAdmin | staff |
+| Clubs | GET /clubs/{id} | ClubsRead | student, organizer, staff |
+| Clubs | POST /clubs/{id}/organizers | ClubsAdmin | staff |
+| Clubs | PATCH /clubs/{id}/status | ClubsAdmin | staff |
+| Clubs | GET /clubs/{id}/organizers/{organizerId}/eligibility | ClubsRead | student, organizer, staff |
 
 All named policies require an authenticated token and nonblank subject. `/access` is a policy verification operation, not a business write: it returns the service, validated subject and exercised policy without accessing persistence. Missing/invalid tokens produce 401; valid tokens lacking the required subject/role produce 403. Health reports host liveness, not provider/database readiness. Swagger is Development-only. Future business endpoints must be explicitly classified as public or protected when introduced.
 

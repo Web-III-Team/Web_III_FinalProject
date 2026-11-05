@@ -56,9 +56,15 @@ public sealed class FoundationTests(FoundationFactory factory) : IClassFixture<F
         var context = scope.ServiceProvider.GetRequiredService<ClubsDbContext>();
         Assert.Equal("Npgsql.EntityFrameworkCore.PostgreSQL", context.Database.ProviderName);
         Assert.Equal("clubs", context.Model.GetDefaultSchema());
-        var club = Assert.Single(context.Model.GetEntityTypes());
+        Assert.Equal(2, context.Model.GetEntityTypes().Count());
+        var club = context.Model.FindEntityType(typeof(Clubs.Domain.Entities.Club))!;
         Assert.Equal("club", club.GetTableName());
         Assert.Equal("clubs", club.GetSchema());
+        var organizer = context.Model.FindEntityType(typeof(Clubs.Domain.Entities.ClubOrganizer))!;
+        Assert.Equal("organizer", organizer.GetTableName());
+        Assert.Equal("clubs", organizer.GetSchema());
+        Assert.Equal(2, organizer.FindPrimaryKey()!.Properties.Count);
+        Assert.Equal("clubs", Assert.Single(organizer.GetForeignKeys()).PrincipalEntityType.GetSchema());
         var options = context.GetService<IDbContextOptions>();
         var relational = Assert.Single(options.Extensions.OfType<RelationalOptionsExtension>());
         Assert.Equal("clubs", relational.MigrationsHistoryTableSchema);

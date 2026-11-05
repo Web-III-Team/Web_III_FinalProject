@@ -80,6 +80,78 @@ public sealed class PostgresClubRepositoryTests
         Assert.Equal("pk_club", ((PostgresException)exception.InnerException!).ConstraintName);
     }
 
+    [ClubsPostgresFact]
+    public async Task Organizer_ConcurrentAssignments_OnlyOneSucceeds()
+    {
+        await using var database = await TestDatabase.CreateAsync();
+        var clubId = database.NextId();
+        var organizerId = Guid.NewGuid();
+        await using (var context = database.Context())
+            Assert.True(await new EfClubRepository(context).TryAddAsync(
+                new Club(clubId, $"Organizers {Guid.NewGuid():N}"), CancellationToken.None));
+        var results = await Task.WhenAll(Enumerable.Range(0, 12).Select(async _ =>
+        {
+            await using var context = database.Context();
+            return await new EfClubRepository(context).TryAddOrganizerAsync(
+                new ClubOrganizer(clubId, organizerId), CancellationToken.None);
+        }));
+        Assert.Equal(1, results.Count(result => result == OrganizerWriteResult.Added));
+        Assert.Equal(11, results.Count(result => result == OrganizerWriteResult.Duplicate));
+        await using var verification = database.Context();
+        Assert.Equal(1, await verification.ClubOrganizers.CountAsync(item => item.ClubId == clubId));
+    }
+
+    [ClubsPostgresFact]
+    public async Task Organizer_MissingLocalClub_ReturnsClubNotFound()
+    {
+        await using var database = await TestDatabase.CreateAsync();
+        await using var context = database.Context();
+        var clubId = database.NextId();
+        var result = await new EfClubRepository(context).TryAddOrganizerAsync(
+            new ClubOrganizer(clubId, Guid.NewGuid()), CancellationToken.None);
+        Assert.Equal(OrganizerWriteResult.ClubNotFound, result);
+        Assert.Empty(context.ChangeTracker.Entries<ClubOrganizer>());
+        Assert.False(await context.ClubOrganizers.AnyAsync(item => item.ClubId == clubId));
+    }
+
+    [ClubsPostgresFact]
+    public async Task StatusAndEligibility_FreshContext_PreserveInactiveMembershipAndIdempotence()
+    {
+        await using var database = await TestDatabase.CreateAsync();
+        var clubId = database.NextId();
+        var organizerId = Guid.NewGuid();
+        await using (var context = database.Context())
+        {
+            var repository = new EfClubRepository(context);
+            Assert.True(await repository.TryAddAsync(new Club(clubId, $"Lifecycle {Guid.NewGuid():N}"), CancellationToken.None));
+            Assert.Equal(OrganizerWriteResult.Added, await repository.TryAddOrganizerAsync(
+                new ClubOrganizer(clubId, organizerId), CancellationToken.None));
+            Assert.False((await repository.SetActiveAsync(clubId, false, CancellationToken.None))!.IsActive);
+            Assert.False((await repository.SetActiveAsync(clubId, false, CancellationToken.None))!.IsActive);
+        }
+        await using (var reloaded = database.Context())
+        {
+            var repository = new EfClubRepository(reloaded);
+            var eligibility = await repository.GetEligibilityAsync(clubId, organizerId, CancellationToken.None);
+            Assert.NotNull(eligibility);
+            Assert.False(eligibility.IsActive);
+            Assert.True(eligibility.IsOrganizer);
+            var nonMember = await repository.GetEligibilityAsync(clubId, Guid.NewGuid(), CancellationToken.None);
+            Assert.NotNull(nonMember);
+            Assert.False(nonMember.IsActive);
+            Assert.False(nonMember.IsOrganizer);
+            Assert.Empty(reloaded.ChangeTracker.Entries());
+            Assert.Null(await repository.GetEligibilityAsync(Guid.NewGuid(), organizerId, CancellationToken.None));
+            Assert.Null(await repository.SetActiveAsync(Guid.NewGuid(), true, CancellationToken.None));
+            Assert.True((await repository.SetActiveAsync(clubId, true, CancellationToken.None))!.IsActive);
+        }
+        await using var verification = database.Context();
+        var final = await new EfClubRepository(verification).GetEligibilityAsync(clubId, organizerId, CancellationToken.None);
+        Assert.NotNull(final);
+        Assert.True(final.IsActive);
+        Assert.True(final.IsOrganizer);
+    }
+
     private sealed class TestDatabase : IAsyncDisposable
     {
         private readonly string connection;
