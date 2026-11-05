@@ -1,0 +1,178 @@
+using System.Net;
+using System.Net.Http.Headers;
+using System.Text.Json;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.Extensions.Configuration;
+
+namespace Events.IntegrationTests;
+
+public sealed class SecurityTests(SecurityFactory factory) : IClassFixture<SecurityFactory>
+{
+    [Fact]
+    public async Task Access_NoToken_Returns401AndBearerChallenge()
+    {
+        using var client = factory.CreateClient();
+        using var response = await client.GetAsync("/access");
+        Assert.Equal(HttpStatusCode.Unauthorized, response.StatusCode);
+        Assert.Contains(response.Headers.WwwAuthenticate, value => value.Scheme == "Bearer");
+    }
+
+    [Theory]
+    [InlineData("malformed")]
+    [InlineData("signature")]
+    [InlineData("unsigned")]
+    [InlineData("expired")]
+    [InlineData("no-expiry")]
+    [InlineData("issuer")]
+    [InlineData("audience")]
+    public async Task Access_InvalidToken_Returns401(string scenario)
+    {
+        var token = scenario switch
+        {
+            "malformed" => "this.is.not.a.jwt",
+            "signature" => factory.Tokens.Create(wrongKey: true),
+            "unsigned" => factory.Tokens.Create(unsigned: true),
+            "expired" => factory.Tokens.Create(expired: true),
+            "no-expiry" => factory.Tokens.Create(expires: false),
+            "issuer" => factory.Tokens.Create(issuer: "https://wrong.example.test"),
+            "audience" => factory.Tokens.Create(audience: "wrong-api"),
+            _ => throw new ArgumentOutOfRangeException(nameof(scenario))
+        };
+        using var response = await SendAsync(HttpMethod.Get, token);
+        Assert.Equal(HttpStatusCode.Unauthorized, response.StatusCode);
+    }
+
+    [Theory]
+    [InlineData(null)]
+    [InlineData("unrelated")]
+    [InlineData("Staff")]
+    public async Task Access_ValidTokenWithoutRecognizedRole_Returns403(string? role)
+    {
+        using var response = await SendAsync(HttpMethod.Get, factory.Tokens.Create(role: role));
+        Assert.Equal(HttpStatusCode.Forbidden, response.StatusCode);
+    }
+
+    [Theory]
+    [InlineData(null)]
+    [InlineData("")]
+    [InlineData(" ")]
+    public async Task Access_MissingSubject_Returns403(string? subject)
+    {
+        using var response = await SendAsync(HttpMethod.Get, factory.Tokens.Create(subject: subject));
+        Assert.Equal(HttpStatusCode.Forbidden, response.StatusCode);
+    }
+
+    [Fact]
+    public async Task Access_RoleOnlyInUserMetadata_Returns403()
+    {
+        using var response = await SendAsync(HttpMethod.Get,
+            factory.Tokens.Create(role: null, forgedMetadata: true));
+        Assert.Equal(HttpStatusCode.Forbidden, response.StatusCode);
+    }
+
+    [Theory]
+    [InlineData("student")]
+    [InlineData("organizer")]
+    [InlineData("staff")]
+    public async Task Access_ReadRole_ReturnsValidatedIdentity(string role)
+    {
+        using var response = await SendAsync(HttpMethod.Get, factory.Tokens.Create(role: role));
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        using var json = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
+        Assert.Equal("Events", json.RootElement.GetProperty("service").GetString());
+        Assert.Equal(TestTokens.Subject, json.RootElement.GetProperty("subject").GetString());
+        Assert.Equal("EventsRead", json.RootElement.GetProperty("policy").GetString());
+    }
+
+    [Theory]
+    [InlineData("student", false)]
+    [InlineData("organizer", true)]
+    [InlineData("staff", true)]
+    public async Task Access_WriteRole_EnforcesOperationPolicy(string role, bool allowed)
+    {
+        using var response = await SendAsync(HttpMethod.Post, factory.Tokens.Create(role: role));
+        Assert.Equal(allowed ? HttpStatusCode.OK : HttpStatusCode.Forbidden, response.StatusCode);
+        if (allowed)
+        {
+            using var json = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
+            Assert.Equal("EventsWrite",
+                json.RootElement.GetProperty("policy").GetString());
+        }
+    }
+
+    [Fact]
+    public async Task Access_WriteWithoutToken_Returns401()
+    {
+        using var client = factory.CreateClient();
+        using var response = await client.PostAsync("/access", null);
+        Assert.Equal(HttpStatusCode.Unauthorized, response.StatusCode);
+    }
+
+    [Fact]
+    public async Task Health_NoToken_Returns200()
+    {
+        using var client = factory.CreateClient();
+        using var response = await client.GetAsync("/health");
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+    }
+
+    [Fact]
+    public async Task Access_NoProviderConfiguration_RejectsTokenWhileHealthWorks()
+    {
+        using var unconfigured = factory.WithWebHostBuilder(builder =>
+            builder.ConfigureAppConfiguration((_, config) => config.AddInMemoryCollection(
+                new Dictionary<string, string?> { ["Auth:Authority"] = "", ["Auth:Audience"] = "" })));
+        using var client = unconfigured.CreateClient();
+        using var health = await client.GetAsync("/health");
+        Assert.Equal(HttpStatusCode.OK, health.StatusCode);
+        client.DefaultRequestHeaders.Authorization =
+            new AuthenticationHeaderValue("Bearer", factory.Tokens.Create());
+        using var response = await client.GetAsync("/access");
+        Assert.Equal(HttpStatusCode.Unauthorized, response.StatusCode);
+    }
+
+    [Theory]
+    [InlineData("http://identity.example.test", TestTokens.Audience)]
+    [InlineData(TestTokens.Issuer, "")]
+    [InlineData("", TestTokens.Audience)]
+    public void Startup_InvalidProviderConfiguration_RejectsConfiguration(string authority, string audience)
+    {
+        using var invalid = factory.WithWebHostBuilder(builder =>
+            builder.ConfigureAppConfiguration((_, config) => config.AddInMemoryCollection(
+                new Dictionary<string, string?> { ["Auth:Authority"] = authority, ["Auth:Audience"] = audience })));
+        var exception = Assert.ThrowsAny<Exception>(() => invalid.CreateClient());
+        Assert.Contains("Auth", exception.ToString(), StringComparison.OrdinalIgnoreCase);
+    }
+
+    [Fact]
+    public async Task OpenApi_Development_DocumentsProtectedAccessAndPublicHealth()
+    {
+        using var development = factory.WithWebHostBuilder(builder => builder.UseEnvironment("Development"));
+        using var client = development.CreateClient();
+        using var response = await client.GetAsync("/swagger/v1/swagger.json");
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        using var json = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
+        var root = json.RootElement;
+        var scheme = root.GetProperty("components").GetProperty("securitySchemes").GetProperty("Bearer");
+        Assert.Equal("http", scheme.GetProperty("type").GetString());
+        Assert.Equal("bearer", scheme.GetProperty("scheme").GetString());
+        var paths = root.GetProperty("paths");
+        var health = paths.GetProperty("/health").GetProperty("get");
+        Assert.True(!health.TryGetProperty("security", out var security) || security.GetArrayLength() == 0);
+        foreach (var verb in new[] { "get", "post" })
+        {
+            var operation = paths.GetProperty("/access").GetProperty(verb);
+            Assert.True(operation.GetProperty("security")[0].TryGetProperty("Bearer", out _));
+            Assert.True(operation.GetProperty("responses").TryGetProperty("401", out _));
+            Assert.True(operation.GetProperty("responses").TryGetProperty("403", out _));
+        }
+    }
+
+    private async Task<HttpResponseMessage> SendAsync(HttpMethod method, string token)
+    {
+        using var client = factory.CreateClient();
+        using var request = new HttpRequestMessage(method, "/access");
+        request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
+        return await client.SendAsync(request);
+    }
+}

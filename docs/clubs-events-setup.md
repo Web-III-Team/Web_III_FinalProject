@@ -2,7 +2,7 @@
 
 Owner: Felipe. Work item: [#23](https://github.com/Web-III-Team/Web_III_FinalProject/issues/23).
 
-This checkpoint provides independent .NET 10 hosts and separate Domain/Data/Api projects. The only service operation is anonymous `GET /health`. Business endpoints, authentication, persisted entities/migrations, and React views are subsequent checkpoints; the services are not feature-complete.
+The foundation provides independent .NET 10 hosts and separate Domain/Data/Api projects. The subsequent [security checkpoint](clubs-events-security.md) adds bearer validation and protected `/access` policy checks alongside anonymous `GET /health`. Business endpoints, persisted entities/migrations, and React views remain subsequent checkpoints; the services are not feature-complete.
 
 ## Build and run
 
@@ -47,7 +47,7 @@ Contexts currently have no entities and no migrations. Do not interpret a succes
 
 The foundation integration suites cover anonymous liveness, route/verb isolation, context configuration and owned schemas without opening a database connection. Existing Feedback tests remain separate. Unit-test projects will be introduced with real domain rules rather than empty test suites.
 
-Authentication and operation-specific authorization are the next checkpoint, before any business routes are exposed. The team must still agree organizer identity/ownership, service-to-service credentials, and the published-event contract used by Registration. Shared React/login integration must coordinate with Dylan's existing work.
+Local authentication and operation-specific authorization are documented in the security checkpoint. Before business routes are exposed, the team must still agree organizer identity/ownership, service-to-service credentials, and the published-event contract used by Registration. Shared React/login integration must coordinate with Dylan's existing work.
 
 Checkpoint verification on November 5, 2026: solution build passed with zero warnings/errors; 52 tests passed (16 new foundation cases and 36 existing Feedback cases), with four existing Feedback PostgreSQL tests skipped for missing isolated connections. Both APIs were started separately on their HTTP profiles: health returned the expected JSON, OpenAPI included `/health`, and Swagger returned HTTP 200. Temporary hosts were stopped afterward. HTTPS and live PostgreSQL were not verified.
 

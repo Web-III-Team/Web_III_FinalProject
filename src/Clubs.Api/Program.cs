@@ -1,4 +1,5 @@
 using Clubs.Api.Contracts;
+using Clubs.Api.Security;
 using Clubs.Data.Context;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi;
@@ -12,6 +13,7 @@ public partial class Program
     public static void Main(string[] args)
     {
         var builder = WebApplication.CreateBuilder(args);
+        builder.Services.AddApiSecurity();
 
         // Configure lazily: liveness does not require a database connection.
         builder.Services.AddDbContext<ClubsDbContext>(options =>
@@ -27,14 +29,27 @@ public partial class Program
                 postgres => postgres.MigrationsHistoryTable("__EFMigrationsHistory", "clubs"));
         });
         builder.Services.AddEndpointsApiExplorer();
-        builder.Services.AddSwaggerGen(options => options.SwaggerDoc("v1", new OpenApiInfo
+        builder.Services.AddSwaggerGen(options =>
         {
-            Title = "Clubs API",
-            Version = "v1",
-            Description = "Foundation checkpoint: liveness only. Business endpoints are not implemented."
-        }));
+            options.SwaggerDoc("v1", new OpenApiInfo
+            {
+                Title = "Clubs API",
+                Version = "v1",
+                Description = "Local security checkpoint: liveness and policy checks. Business endpoints are not implemented."
+            });
+            options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+            {
+                Type = SecuritySchemeType.Http,
+                Scheme = "bearer",
+                BearerFormat = "JWT",
+                Description = "Access token issued by the configured identity provider."
+            });
+            options.DocumentFilter<BearerDocumentFilter>();
+        });
 
         var app = builder.Build();
+        app.UseAuthentication();
+        app.UseAuthorization();
         if (app.Environment.IsDevelopment())
         {
             app.UseSwagger();
@@ -46,6 +61,20 @@ public partial class Program
             .AllowAnonymous()
             .WithName("GetClubsHealth")
             .WithSummary("Reports host liveness without checking database or dependency readiness.");
+
+        // All service operations explicitly declare their public/protected classification.
+        // Both policies require a nonblank validated sub before either handler executes.
+        app.MapGet("/access", (System.Security.Claims.ClaimsPrincipal actor) =>
+                TypedResults.Ok(new AccessResponse("Clubs", actor.FindFirst("sub")!.Value, "ClubsRead")))
+            .RequireAuthorization("ClubsRead")
+            .WithName("CheckClubsReadAccess")
+            .WithSummary("Checks read permission without querying or changing business data.");
+
+        app.MapPost("/access", (System.Security.Claims.ClaimsPrincipal actor) =>
+                TypedResults.Ok(new AccessResponse("Clubs", actor.FindFirst("sub")!.Value, "ClubsAdmin")))
+            .RequireAuthorization("ClubsAdmin")
+            .WithName("CheckClubsWriteAccess")
+            .WithSummary("Checks club administration permission without changing business data.");
 
         app.Run();
     }
