@@ -43,10 +43,10 @@ public sealed class SecurityHost : WebApplicationFactory<Program>
         });
     }
 
-    public string Token(string scenario = "valid", string? role = "student")
+    public string Token(string scenario = "valid", string? role = "student", string? subject = null)
     {
         var claims = new List<Claim>();
-        if (scenario != "missing-sub") claims.Add(new Claim("sub", scenario == "bad-sub" ? "not-a-uuid" : Subject));
+        if (scenario != "missing-sub") claims.Add(new Claim("sub", scenario == "bad-sub" ? "not-a-uuid" : subject ?? Subject));
         if (role is not null) claims.Add(new Claim("user_role", role));
         if (scenario == "metadata-only") claims.Add(new Claim("user_metadata", "{\"user_role\":\"staff\"}"));
         if (scenario == "wrong-scope") claims.Add(new Claim("scope", "unrelated.write"));

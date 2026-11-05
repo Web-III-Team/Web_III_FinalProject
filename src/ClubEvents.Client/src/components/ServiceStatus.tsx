@@ -30,7 +30,7 @@ export default function ServiceStatus({ service }: { service: ServiceName }) {
     </p>
     <p className="muted">{state === 'unavailable'
       ? 'We could not reach this service. Start the local service, then try again.'
-      : 'This checks the service connection. Registration and check-in features are still being built.'}</p>
+      : 'This checks whether the service is reachable. Sign in to use its features.'}</p>
     <button className="secondary" disabled={state === 'loading'} onClick={() => setAttempt(value => value + 1)}>
       {state === 'loading' ? 'Checking…' : 'Check again'}
     </button>
