@@ -1,6 +1,6 @@
 # M3-DYLAN-01: Establish the two-service layered foundation
 
-Status: Draft / unpublished / not started. Owner: Dylan. Parent: M3-DYLAN.
+Status: Published / open / not started. Owner: Dylan. Parent: #16.
 User story: As a developer, I want independent layered Registration and Attendance projects so their features can be implemented and tested without coupling service internals.
 
 ## Acceptance criteria
@@ -19,4 +19,4 @@ User story: As a developer, I want independent layered Registration and Attendan
 - [ ] T4: Coordinate/create React client shell and API clients (3h).
 - [ ] T5: Verify independent startup, dependency boundaries and clean build (2h).
 
-Gate 1 plan approval: pending. Gate 2 checks: pending. Agent review: pending. Gate 3 peer approval: pending. Published work item/PR: pending. Do not claim completion from scaffolding alone.
+Gate 1 plan approval: pending. Gate 2 checks: pending. Agent review: pending. Gate 3 peer approval: pending. Published work item: [#17](https://github.com/Web-III-Team/Web_III_FinalProject/issues/17). Implementation PR: pending. Do not claim completion from scaffolding alone.

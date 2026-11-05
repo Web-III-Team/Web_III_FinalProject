@@ -1,7 +1,7 @@
 # Draft issue: Check in a registered attendee
 
-Local ID: US-ATT-02. Status: Draft, unpublished, not started.
-Owner: Dylan. Parent: M3-DYLAN. Published issue URL/ID: pending.
+Local ID: US-ATT-02. Status: Published, open, not started.
+Owner: Dylan. Parent: #16. Published issue: [#20](https://github.com/Web-III-Team/Web_III_FinalProject/issues/20).
 User story and acceptance criteria: [story](../user-stories/us-att-02.md).
 Dependencies: M3-DYLAN-01, M3-DYLAN-02; US-ATT-01 and agreed Registration eligibility contract.
 

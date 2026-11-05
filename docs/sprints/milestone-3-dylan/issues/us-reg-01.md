@@ -1,7 +1,7 @@
 # Draft issue: Configure event registration
 
-Local ID: US-REG-01. Status: Draft, unpublished, not started.
-Owner: Dylan. Parent: M3-DYLAN. Published issue URL/ID: pending.
+Local ID: US-REG-01. Status: Published, open, not started.
+Owner: Dylan. Parent: #16. Published issue: [#21](https://github.com/Web-III-Team/Web_III_FinalProject/issues/21).
 User story and acceptance criteria: [story](../user-stories/us-reg-01.md).
 Dependencies: M3-DYLAN-01, M3-DYLAN-02; approved external contracts where applicable.
 

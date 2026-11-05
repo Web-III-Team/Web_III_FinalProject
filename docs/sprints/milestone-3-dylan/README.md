@@ -1,10 +1,10 @@
 # Milestone 3 sprint draft — Dylan
 
 Scope: Registration and Attendance only. Owner: Dylan.
-Status: local planning mocks; no board items published, production implementation completed, or human approvals implied by these files.
+Status: published GitHub issue backlog; production implementation and human approvals remain pending. See [published issue index](published-backlog.md). GitHub Projects board setup is still outstanding.
 Branch: `feature/milestone-3-layered-service-development`, created from local `main`.
 
-## Epic M3-DYLAN (local placeholder)
+## Epic M3-DYLAN — GitHub #16
 
 Deliver two independently runnable, layered, secured services with connected React views and verified business rules. Felipe's and Jaden's services are external contract dependencies, not implementation scope. Shared frontend/auth work requires coordination.
 
@@ -19,11 +19,11 @@ Deliver two independently runnable, layered, secured services with connected Rea
 | 5 | [Session management](issues/us-att-01.md) | [US-ATT-01](user-stories/us-att-01.md) | Dylan |
 | 6 | [Check-in](issues/us-att-02.md) | [US-ATT-02](user-stories/us-att-02.md) | Dylan |
 
-Each issue has 3–6 assigned technical tasks and draft estimates, not a delivery commitment. Publish the epic, stories and child tasks to the agreed board before production coding. Replace local IDs with real work-item links for commits/PRs; never reference placeholder IDs as live issues.
+Each issue has 3–6 assigned technical tasks and draft estimates, not a delivery commitment. The epic and six work items are published; 31 technical tasks are checklists within those work items, not separate child issues. Use real issue numbers in commits/PRs. Add these issues to the agreed Projects board before production coding.
 
 ## Contracts and agents
 
-Review [proposed contracts and unresolved decisions](contracts.md) at Gate 1. Sprint agents live in `.github/agents/`: domain-dev, data-persistence, api-service, frontend-dev, testing, and code-review. Each reads its corresponding `.github/skills/registration-attendance-*/SKILL.md`. Existing earlier agents and workflow files are preserved; explicitly select the sprint agents for this scope.
+Review [proposed contracts and unresolved decisions](contracts.md) at Gate 1. Sprint agents live in `.github/agents/`: registration-attendance-domain-dev, registration-attendance-data-persistence, registration-attendance-api-service, registration-attendance-frontend-dev, registration-attendance-testing, and registration-attendance-code-review. Each reads its corresponding `.github/skills/registration-attendance-*/SKILL.md`. Existing earlier agents and workflow files are preserved; explicitly select the sprint agents for this scope.
 
 ## Definition of done and submission evidence
 
@@ -37,4 +37,5 @@ Review [proposed contracts and unresolved decisions](contracts.md) at Gate 1. Sp
 - [ ] Contribution to the team's 2–3 page architecture/reflection report under Docs, including security flow, policy mapping, allocation and agent corrections.
 - [ ] Repository, published board/export, implementation PRs, and milestone PR linked.
 
-The assignment requires an Azure DevOps milestone PR targeting the integration branch, with work-item link, milestone title, change summary, validation and human signoff. Keep the milestone branch after merge and submit the PR link on Lea. GitHub tracking is allowed; GitHub-only PR submission needs instructor confirmation. This draft does not push, create external issues, or open a PR.
+The assignment requires an Azure DevOps milestone PR targeting the integration branch, with work-item link, milestone title, change summary, validation and human signoff. Keep the milestone branch after merge and submit the PR link on Lea. GitHub tracking is allowed; GitHub-only PR submission needs instructor confirmation. Publication is recorded in published-backlog.md. No branch push or PR creation has been performed.
+

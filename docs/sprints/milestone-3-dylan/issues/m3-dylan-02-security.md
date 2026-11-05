@@ -1,6 +1,6 @@
 # M3-DYLAN-02: Secure Registration and Attendance
 
-Status: Draft / unpublished / not started. Owner: Dylan. Parent: M3-DYLAN.
+Status: Published / open / not started. Owner: Dylan. Parent: #16.
 User story: As a student or staff member, I want sign-in and operation-specific access control so only permitted users can act on registration and attendance records.
 Dependency: M3-DYLAN-01; agreed identity-provider and permission contracts.
 
@@ -22,4 +22,4 @@ Dependency: M3-DYLAN-01; agreed identity-provider and permission contracts.
 - [ ] T5: Exercise real bearer validation and policy matrix with automated tests (4h).
 - [ ] T6: Document security configuration and verify no secrets in diff (2h).
 
-Gate 1 plan approval: pending. Gate 2 checks: pending. Agent review: pending. Gate 3 peer approval: pending. Published work item/PR: pending.
+Gate 1 plan approval: pending. Gate 2 checks: pending. Agent review: pending. Gate 3 peer approval: pending. Published work item: [#18](https://github.com/Web-III-Team/Web_III_FinalProject/issues/18). Implementation PR: pending.
