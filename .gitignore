@@ -3,6 +3,8 @@
 **/obj/
 **/TestResults/
 coverage/
+**/node_modules/
+**/dist/
 
 # Local IDE files
 .vs/

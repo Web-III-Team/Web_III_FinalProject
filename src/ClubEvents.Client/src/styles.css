@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#173c33;background:#f7f8f3;font-synthesis:none;line-height:1.5}
+*{box-sizing:border-box}body{margin:0}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}a{color:inherit}
+.app{max-width:1280px;margin:auto;padding:0 48px}
+header{height:112px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dce2d8}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:20px}.brand small{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:500}
+.brand-mark{background:#173c33;color:#f7f8f3;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;font-size:17px;letter-spacing:-1px}
+.preview-label{font-size:12px;background:#e8eddf;padding:7px 12px;border-radius:20px}
+.layout{display:grid;grid-template-columns:240px 1fr;gap:64px;padding:64px 0 80px;min-height:690px}
+.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:700;color:#657b68;margin:0 0 18px}
+nav{padding-top:8px}nav button{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border:0;background:transparent;color:#5b6c61;padding:16px 18px;margin:8px 0;border-radius:10px;font-weight:600}
+nav button span{font-size:11px;opacity:.65}nav button[aria-current]{background:#173c33;color:white}.nav-note{font-size:13px;color:#78877b;margin:48px 18px}
+h1{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(32px,4vw,54px);line-height:1.16;letter-spacing:-2px;margin:0 0 20px}
+.intro{color:#66786c;font-size:17px;max-width:520px;margin:0 0 36px}
+.status-card{background:white;border:1px solid #dce4d7;border-radius:18px;padding:28px;max-width:650px;box-shadow:0 8px 25px #183d3405}
+.status-card .eyebrow{margin-bottom:5px}h2{font-size:20px;letter-spacing:-.4px;margin:0 0 16px}
+.status{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px}.status-dot{width:8px;height:8px;border-radius:50%;background:#87948a}.available .status-dot{background:#3f8b56}.unavailable .status-dot{background:#b5762c}
+.muted{color:#6a796e;font-size:14px;max-width:470px}.secondary{border:1px solid #b6c6b5;background:#fff;color:#173c33;border-radius:8px;padding:9px 15px;font-weight:600;font-size:13px;margin-top:6px}.secondary:hover{background:#f0f4eb}button:disabled{cursor:wait;opacity:.6}
+.next{display:flex;align-items:center;gap:14px;margin-top:24px;font-size:13px;color:#70806f}.tag{white-space:nowrap;font-size:10px;text-transform:uppercase;letter-spacing:1px;border:1px solid #cdd8c6;border-radius:5px;padding:4px 7px}
+footer{border-top:1px solid #dce2d8;padding:22px 0 28px;display:flex;justify-content:space-between;gap:20px;font-size:11px;color:#78877b}
+:focus-visible{outline:3px solid #b67d2a;outline-offset:4px}.skip-link{position:absolute;top:-80px;background:white;padding:12px;z-index:5}.skip-link:focus{top:8px}
+@media(max-width:740px){.app{padding:0 22px}header{height:90px}.brand{font-size:17px}.preview-label{font-size:10px}.layout{display:block;padding:24px 0 48px;min-height:0}nav{display:flex;gap:8px;margin-bottom:32px}nav .eyebrow,.nav-note{display:none}nav button{padding:12px 10px;font-size:13px}h1{letter-spacing:-1px}.intro{font-size:15px}.status-card{padding:22px}.next{align-items:flex-start}footer{flex-direction:column;gap:5px}}
