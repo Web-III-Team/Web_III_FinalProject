@@ -23,6 +23,6 @@ export default function App() {
         {page === 'registration' ? <RegistrationPage /> : <AttendancePage />}
       </main>
     </div>
-    <footer>Built for campus connections.<span>Foundation preview · No bookings or check-ins yet</span></footer>
+    <footer>Built for campus connections.<span>Registration and attendance development preview</span></footer>
   </div>;
 }

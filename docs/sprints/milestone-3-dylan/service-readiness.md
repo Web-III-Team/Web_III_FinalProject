@@ -20,7 +20,7 @@ Branch: `feature/milestone-3-layered-service-development`. Scope: Dylan's Regist
 1. Set `EventPlanning:BaseUrl` to Felipe's running Event Planning API and verify its `GET /events/{id}` response has `id` and `status: published`. Until then, event setup and session open return 503 without writing.
 2. Set `Registration:BaseUrl` for Attendance in each environment (development defaults to `http://localhost:5104`). Check-in forwards the staff/organizer bearer token to Registration's protected read endpoint; verify both services accept the same issuer/audience and that the Registration URL is trusted.
 3. Configure connection strings securely, apply the Registration and Attendance EF migrations to the intended database, and run the two APIs against it. No live database migration has been applied yet.
-4. Finish the free Supabase OAuth client configuration and test the browser sign-in, claims, and full setup → signup → session → check-in → close flow. The browser login is not verified end to end yet.
+4. The free Supabase OAuth server and public local client are configured, and the browser reaches the consent sign-in page. Create an application test user, assign its trusted role, then test callback, claims, and the full setup → signup → session → check-in → close flow. Browser login is not verified end to end yet.
 5. Obtain required teammate contract/review signoffs and complete the Milestone 3 evidence/report gates. Do not mark these complete based on local tests alone.
 
 No Python or paid services are required by this implementation.

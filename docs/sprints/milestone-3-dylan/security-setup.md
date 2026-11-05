@@ -1,12 +1,12 @@
 # Configurable security checkpoint — #18
 
-Web3 / Web3Proj now exists (project ref `jzshpulziyufhaindhhg`). Both APIs have Development issuer/audience configuration and the local client has an ignored `.env.local` containing the project URL and publishable key. Production settings remain environment-supplied. The trusted role hook is installed, SQL-tested and enabled; the Site URL is `http://localhost:5175/`. Live social login and administrator role assignment are still pending. See `database/registration-attendance/README.md` for the hook and verification details.
+Web3 / Web3Proj exists (project ref `jzshpulziyufhaindhhg`). Both APIs have Development issuer/audience configuration and the local client has an ignored `.env.local` containing the project URL, publishable key and public OAuth client ID. Production settings remain environment-supplied. The trusted role hook is installed, SQL-tested and enabled; the Site URL is `http://localhost:5175/`. The OAuth server is enabled with `/oauth/consent`; dynamic client registration is disabled. `Club Events Local` is registered as a public client with only `http://localhost:5175/oauth/callback`. No Google or Microsoft provider is needed for this email/password demonstration. See `database/registration-attendance/README.md` for the hook and verification details.
 
 On November 4, 2026, HTTPS discovery returned the expected issuer and JWKS endpoint; JWKS exposed an ES256 verification key. No application tables exist yet. The client production build passed; backend regression results are recorded below. The publishable key is intentionally not committed.
 
-## Run now, without Supabase
+## Local fallback without Supabase
 
-Use the API/client startup commands in README.md. Leave Auth:Authority/Auth:Audience and the client Supabase variables blank. /health is public; /access rejects requests with 401. The client shows Sign-in setup pending and disables Google/Microsoft buttons. There is no fake login or production test-token issuer.
+Use the API/client startup commands in README.md. With auth settings blank, `/health` is public and `/access` rejects requests with 401. The client shows sign-in setup pending. There is no fake login or production test-token issuer.
 
 ## Fill in later
 
@@ -16,18 +16,19 @@ Use the API/client startup commands in README.md. Leave Auth:Authority/Auth:Audi
 | Each API process environment | Auth__Audience | Exact API-accepted audience issued by the provider; commonly authenticated for Supabase user tokens, verify before setting |
 | src/ClubEvents.Client/.env.local | VITE_SUPABASE_URL | Real project HTTPS URL |
 | src/ClubEvents.Client/.env.local | VITE_SUPABASE_PUBLISHABLE_KEY | Public sb_publishable_ key, never a secret/service-role key |
+| src/ClubEvents.Client/.env.local | VITE_OAUTH_CLIENT_ID | Public client ID for the registered public OAuth app; local value is `8111df4d-10a8-4a97-836a-70a0f8a605b5` |
 | Client, optional | VITE_REGISTRATION_API_URL / VITE_ATTENDANCE_API_URL | Local defaults or HTTPS API addresses |
 | Each API, for a different client origin | Client__AllowedOrigins__0 | Exact trusted origin; local Development default is http://localhost:5175 |
 
 Restart APIs/Vite after configuration changes. These are templates, not real credentials. Client environment variables are bundled into public JavaScript. Legacy anon JWT keys are not accepted by this client configuration guard; use a publishable key.
 
-Provider owner must enable Google and Microsoft (Azure) sign-in, register their provider callbacks, and allow the client redirect http://localhost:5175/ for local testing. Configure production redirects separately. Use asymmetric token signing and verify HTTPS discovery at issuer/.well-known/openid-configuration and its public signing-key endpoint before integration. The framework obtains and refreshes keys; never copy private signing keys into the APIs.
+Configure production redirects separately. The project uses an asymmetric ES256 signing key and publishes HTTPS discovery at issuer/.well-known/openid-configuration and its public signing-key endpoint. The framework obtains and refreshes keys; never copy private signing keys into the APIs.
 
-Issue a top-level user_role claim through a trusted server-controlled custom access-token hook. Accepted values are student, organizer, staff. Do not allow users to promote themselves, and never derive access rights from editable user_metadata. Project provisioning, role assignment and hook installation are not performed by this checkpoint. Ordinary Supabase role=authenticated alone grants no application permissions here.
+Issue a top-level user_role claim through the installed server-controlled custom access-token hook. Accepted values are student, organizer, staff. Assign `app_metadata.user_role` only through an administrator-controlled path; never derive access rights from editable user_metadata. Ordinary Supabase role=authenticated alone grants no application permissions here. No application user or role assignment exists yet.
 
 ## Authorization flow
 
-Resource owner: the signed-in student/organizer/staff member. Client: the React public client. Authorization server/token issuer: Supabase Auth, using Google/Microsoft as upstream identity providers. Resource servers: Registration.Api and Attendance.Api.
+Resource owner: the signed-in student/organizer/staff member. Client: the React public client. Authorization server/token issuer: Supabase Auth, using its email/password sign-in in the consent UI. Resource servers: Registration.Api and Attendance.Api.
 
 The SDK starts authorization-code flow with PKCE, retains the verifier, exchanges the callback code once, and manages the browser session. Callback code/error parameters are removed from the URL. The client sends the Supabase access token, not the upstream Google/Microsoft token, in Authorization: Bearer when calling /access. It never submits provider passwords or a client secret to our APIs. API authorization is independent of UI state.
 
@@ -55,24 +56,23 @@ These are application permission names backed by claims, not provider-issued OAu
 ## Verification
 
 - Backend build: zero warnings and errors.
-- Full suite: 106 passed, zero failed, four pre-existing Feedback PostgreSQL tests skipped. New unit-test projects remain empty scaffolds.
-- Each service now has 35 passing integration cases: eight foundation cases plus 27 security cases.
+- Registration: 2 unit and 42 integration tests passed. Attendance: 2 unit and 37 integration tests passed. The full solution build passed with zero warnings/errors.
 - Real bearer-handler tests use isolated RSA keys and static test-provider metadata. Cases cover missing, malformed, unsigned, bad-signature, expired, wrong-issuer and wrong-audience tokens; missing/invalid subject; absent/unknown/duplicate roles; untrusted user_metadata; unrelated scope; allowed roles; operation-level denial/success; public health; and missing provider configuration.
-- Named operation policies are exercised on test-only routes installed by the test host. Those routes are not in production, and do not prove future business endpoint/ownership behavior.
+- Named operation policies are exercised on test-only routes installed by the test host. Business routes and record ownership are implemented; live authenticated browser-to-API testing remains outstanding.
 - The initial test host incorrectly applied fallback authorization before public route matching. Isolating its policy probes under /__tests fixed this; the full suite was rerun successfully.
-- npm install reported zero vulnerabilities. TypeScript and Vite production build passed. Browser verified setup-pending message, disabled provider buttons and service navigation without configuration.
-- Real Google/Microsoft callback, refresh/sign-out, discovery/JWKS rotation, live permission assignment and authenticated browser-to-API calls remain unverified until a provider exists.
+- Five OAuth client tests and the TypeScript/Vite build passed. The browser successfully followed authorization code + PKCE from the app to the local consent page with a Supabase authorization ID. OIDC discovery and ES256 JWKS were verified. The consent page awaits an application account.
+- Callback exchange, refresh/sign-out, live permission assignment and authenticated browser-to-API calls remain unverified until a test user is created and assigned a trusted role.
 
 ## Commits and gates
 
 36c1f26: approved scope/plan. 9dadc25: backend security and tests. 26c4f85: PKCE client and setup placeholders. Documentation is committed separately.
 
-Keep #18 open. Human review of this security change and teammate PR approval remain pending; Dylan's earlier foundation review does not imply review of this later code. Copilot Agent-mode evidence remains outstanding. No deployment, provider provisioning, secret creation, branch push or PR was performed.
+Keep #18 open until a real user completes sign-in, callback, and API authorization checks. Human review and teammate PR approval remain pending. Copilot Agent-mode evidence remains outstanding. No branch push or PR was performed.
 
 ## Official setup references
 
 - [PKCE flow](https://supabase.com/docs/guides/auth/sessions/pkce-flow)
 - [Trusted custom role claims](https://supabase.com/docs/guides/api/custom-claims-and-role-based-access-control-rbac)
-- [Microsoft provider setup](https://supabase.com/docs/guides/auth/social-sign-in/auth-azure)
+- [OAuth server getting started](https://supabase.com/docs/guides/auth/oauth-server/getting-started)
 - [JWT signing keys](https://supabase.com/docs/guides/auth/signing-keys)
 - [OIDC discovery](https://supabase.com/docs/guides/auth/oauth-server/getting-started)
