@@ -1,0 +1,52 @@
+using System.Net;
+using System.Net.Http.Json;
+using Attendance.Api.Contracts;
+using Attendance.Domain.Entities;
+using Attendance.Domain.Services;
+
+namespace Attendance.Api.Services;
+
+public sealed class CheckInSessionService(ICheckInSessionRepository repository, IHttpClientFactory clients,
+    IConfiguration config, TimeProvider clock)
+{
+    public async Task<(SessionResponse? Value, ApiErrorResponse? Error)> OpenAsync(Guid eventId, CancellationToken ct)
+    {
+        if (eventId == Guid.Empty) return (null, new(400, "Event ID is required.", "invalid_event_id"));
+        var baseUrl = config["EventPlanning:BaseUrl"];
+        if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var uri) ||
+            (uri.Scheme != Uri.UriSchemeHttps && !(uri.Scheme == Uri.UriSchemeHttp && uri.Host == "localhost")))
+            return (null, new(503, "Event Planning is not configured.", "dependency_unavailable"));
+        try
+        {
+            using var client = clients.CreateClient("EventPlanning");
+            client.BaseAddress = uri;
+            using var response = await client.GetAsync($"/events/{eventId}", ct);
+            if (response.StatusCode == HttpStatusCode.NotFound)
+                return (null, new(404, "Event does not exist.", "event_not_found"));
+            if (!response.IsSuccessStatusCode)
+                return (null, new(503, "Event Planning is unavailable.", "dependency_unavailable"));
+            var info = await response.Content.ReadFromJsonAsync<EventStatus>(cancellationToken: ct);
+            if (info?.Id != eventId || !string.Equals(info.Status, "published", StringComparison.OrdinalIgnoreCase))
+                return (null, new(409, "Event must be published.", "event_not_published"));
+        }
+        catch (OperationCanceledException) when (ct.IsCancellationRequested) { throw; }
+        catch (Exception e) when (e is HttpRequestException or TaskCanceledException or System.Text.Json.JsonException)
+        { return (null, new(503, "Event Planning is unavailable.", "dependency_unavailable")); }
+        var session = new CheckInSession(eventId, clock.GetUtcNow());
+        if (!await repository.TryAddAsync(session, ct))
+            return (null, new(409, "Session already exists.", "session_exists"));
+        return (Map(session), null);
+    }
+    public async Task<SessionResponse?> GetAsync(Guid eventId, CancellationToken ct)
+    {
+        var session = await repository.GetAsync(eventId, ct);
+        return session is null ? null : Map(session);
+    }
+    public async Task<SessionResponse?> CloseAsync(Guid eventId, CancellationToken ct)
+    {
+        var session = await repository.CloseAsync(eventId, clock.GetUtcNow(), ct);
+        return session is null ? null : Map(session);
+    }
+    private static SessionResponse Map(CheckInSession x) => new(x.EventId, x.Status, x.OpenedAt, x.ClosedAt);
+    private sealed record EventStatus(Guid Id, string Status);
+}
