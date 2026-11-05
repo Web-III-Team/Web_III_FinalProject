@@ -5,36 +5,25 @@ John Abbott Club Events: six planned services described in
 
 ## Current implementation
 
-### Milestone 3: Registration and Attendance foundation
+### Milestone 3: Registration and Attendance
 
-Dylan's services now have separate Domain, Data, and API projects, plus a React/TypeScript client in `src/ClubEvents.Client`. Public process-health endpoints and protected caller-access endpoints are implemented. Registration, check-in, entities, and database migrations are still upcoming. EF Core contexts own separate schemas and migration-history tables, but no database connection is made during startup.
+Dylan's Registration and Attendance work uses separate Domain, Data, and API projects with a React/TypeScript client in `src/ClubEvents.Client`. Registration now supports event settings, sign-up, and cancellation. Attendance business operations arrive in the stacked follow-up PR. Authentication uses validated bearer tokens and named role policies. See [the sprint record](docs/sprints/milestone-3-dylan/README.md) for agents, skills, stories, validation, and remaining integration gates.
+Felipe's [Club Registry and Event Planning foundation](docs/clubs-events-setup.md)
+adds separate Domain/Data/Api projects and independently runnable health endpoints
+for Clubs (5101) and Events (5102), tracked in [issue #23](https://github.com/Web-III-Team/Web_III_FinalProject/issues/23).
+These hosts provide liveness and [bearer-token policy checks](docs/clubs-events-security.md).
+Club Registry now includes [create/retrieve operations and a generated EF migration](docs/clubs-create-read.md).
+Its [management contracts](docs/clubs-organizers-status.md) add organizer assignments,
+active/inactive status and eligibility lookup for Event Planning.
+Event Planning adds [create/read/edit draft contracts](docs/events-drafts.md),
+with ownership checks, Club Registry HTTP eligibility and versioned edits.
+Its [publication and cancellation operations](docs/events-lifecycle.md) enforce
+eligibility rechecks and atomic state transitions.
+Felipe's [React workspace](docs/clubs-events-client.md) provides club/event forms
+and Google/Microsoft PKCE sign-in wiring; live provider/database verification remains pending.
+Live provider/database verification, the remaining business features, and React integration
+remain future checkpoints.
 
-Authentication uses configurable JWT bearer validation and named role policies. No Supabase project exists yet: blank settings deny protected access and the client shows sign-in setup pending. Test-provider keys exist only in automated tests. See [security setup and verification](docs/sprints/milestone-3-dylan/security-setup.md) for fill-in-later settings, PKCE login wiring, permission mapping and remaining live checks. Latest suite: 106 passed, zero failed, four existing database tests skipped.
-
-After the build commands below, start each API in its own terminal:
-
-```sh
-dotnet run --project src/Registration.Api --no-build --no-restore --launch-profile http
-dotnet run --project src/Attendance.Api --no-build --no-restore --launch-profile http
-```
-
-Health URLs: `http://localhost:5104/health` and `http://localhost:5105/health`. Each runs with the other service stopped. Health confirms the process is running, not database readiness.
-
-Start the client with Node.js 24 (verified with 24.13.0):
-
-```sh
-cd src/ClubEvents.Client
-npm ci
-npm run dev
-```
-
-Open `http://localhost:5175`. Navigation shows each service's connected/unavailable state and a retry button. Run `npm run build` for the production build. Optional `.env.local` values are documented in `.env.example`; Vite variables are public and must never contain secrets. Both APIs allow the exact local client origin only in Development. Configure `Client__AllowedOrigins__0` explicitly for another origin.
-
-Future persistence operations and design-time factories read `ConnectionStrings__Registration` or `ConnectionStrings__Attendance` from the environment. Use service-specific restricted database users and validated TLS for Supabase. Do not commit values. Missing settings cause an actionable exception when persistence is resolved. There are no entity mappings or migrations to apply yet, and live PostgreSQL is unverified.
-
-Foundation verification: clean build; 16 new integration tests passed (52 total passed, four existing Feedback database tests skipped); React build and both online/offline browser states verified. The two new unit-test projects are scaffolds with no tests yet. See [full validation and remaining gates](docs/sprints/milestone-3-dylan/foundation-validation.md).
-
-### Existing Feedback demonstration
 
 The Feedback API and test project are set up for
 [issue #1](https://github.com/Web-III-Team/Web_III_FinalProject/issues/1).

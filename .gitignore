@@ -6,6 +6,10 @@ coverage/
 **/node_modules/
 **/dist/
 
+# Frontend dependencies and generated bundles
+**/node_modules/
+**/dist/
+
 # Local IDE files
 .vs/
 *.user
