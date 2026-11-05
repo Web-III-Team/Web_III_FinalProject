@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.11" />
     <ProjectReference Include="../Attendance.Data/Attendance.Data.csproj" />
     <ProjectReference Include="../Attendance.Domain/Attendance.Domain.csproj" />
   </ItemGroup>
