@@ -1,6 +1,6 @@
 # Configurable security checkpoint — #18
 
-Web3 / Web3Proj now exists (project ref `jzshpulziyufhaindhhg`). Both APIs have Development issuer/audience configuration and the local client has an ignored `.env.local` containing the project URL and publishable key. Production settings remain environment-supplied. Live social login and role issuance are still pending.
+Web3 / Web3Proj now exists (project ref `jzshpulziyufhaindhhg`). Both APIs have Development issuer/audience configuration and the local client has an ignored `.env.local` containing the project URL and publishable key. Production settings remain environment-supplied. The trusted role hook is installed, SQL-tested and enabled; the Site URL is `http://localhost:5175/`. Live social login and administrator role assignment are still pending. See `database/registration-attendance/README.md` for the hook and verification details.
 
 On November 4, 2026, HTTPS discovery returned the expected issuer and JWKS endpoint; JWKS exposed an ES256 verification key. No application tables exist yet. The client production build passed; backend regression results are recorded below. The publishable key is intentionally not committed.
 
