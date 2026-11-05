@@ -1,0 +1,19 @@
+using Microsoft.EntityFrameworkCore;
+
+namespace Clubs.Data.Context;
+
+/// <summary>Owns the Club Registry persistence model in the clubs schema.</summary>
+public sealed class ClubsDbContext : DbContext
+{
+    /// <summary>Creates a context using the owning API's configured provider.</summary>
+    public ClubsDbContext(DbContextOptions<ClubsDbContext> options) : base(options)
+    {
+    }
+
+    /// <inheritdoc />
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    {
+        modelBuilder.HasDefaultSchema("clubs");
+        modelBuilder.ApplyConfigurationsFromAssembly(typeof(ClubsDbContext).Assembly);
+    }
+}

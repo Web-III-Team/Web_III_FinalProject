@@ -5,6 +5,12 @@ John Abbott Club Events: six planned services described in
 
 ## Current implementation
 
+Felipe's [Club Registry and Event Planning foundation](docs/clubs-events-setup.md)
+adds separate Domain/Data/Api projects and independently runnable health endpoints
+for Clubs (5101) and Events (5102), tracked in [issue #23](https://github.com/Web-III-Team/Web_III_FinalProject/issues/23).
+These hosts currently expose liveness only. Business features, authentication,
+database migrations/persistence, and React integration remain future checkpoints.
+
 The Feedback API and test project are set up for
 [issue #1](https://github.com/Web-III-Team/Web_III_FinalProject/issues/1).
 Issue #1 now targets a small, development-only demonstration of the AI-assisted

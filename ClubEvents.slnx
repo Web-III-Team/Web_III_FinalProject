@@ -1,8 +1,16 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/Clubs.Api/Clubs.Api.csproj" />
+    <Project Path="src/Clubs.Data/Clubs.Data.csproj" />
+    <Project Path="src/Clubs.Domain/Clubs.Domain.csproj" />
+    <Project Path="src/Events.Api/Events.Api.csproj" />
+    <Project Path="src/Events.Data/Events.Data.csproj" />
+    <Project Path="src/Events.Domain/Events.Domain.csproj" />
     <Project Path="src/Feedback.Api/Feedback.Api.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Clubs.IntegrationTests/Clubs.IntegrationTests.csproj" />
+    <Project Path="tests/Events.IntegrationTests/Events.IntegrationTests.csproj" />
     <Project Path="tests/Feedback.Api.Tests/Feedback.Api.Tests.csproj" />
   </Folder>
 </Solution>
