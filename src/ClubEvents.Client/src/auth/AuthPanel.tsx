@@ -22,7 +22,7 @@ export default function AuthPanel({ service }: { service: ServiceName }) {
     <p className="eyebrow">Your account</p>
     <h2>{!configured ? 'Sign-in setup pending' : session ? 'Signed in' : 'Sign in to get started'}</h2>
     <p className="muted">{!configured
-      ? 'Sign-in will be available once the campus identity provider is connected. You can still check each service below.'
+      ? 'Sign-in will be available once the local OAuth client is configured. You can still check each service below.'
       : session ? 'Your API permissions are checked separately from sign-in.' : 'Use your Club Events email and password.'}</p>
     <div className="auth-actions">
       {session ? <button className="secondary" disabled={loading} onClick={() => void signOut()}>Sign out</button> : <>
