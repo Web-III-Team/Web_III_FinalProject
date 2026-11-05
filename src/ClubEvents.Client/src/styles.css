@@ -27,3 +27,6 @@ footer{border-top:1px solid #dce2d8;padding:22px 0 28px;display:flex;justify-con
 .auth-panel label { display: grid; gap: .4rem; font-weight: 600; }
 .auth-panel input { font: inherit; padding: .7rem; border: 1px solid #9da8a4; border-radius: .5rem; }
 .auth-panel input:focus-visible { outline: 3px solid #21866b; outline-offset: 2px; }
+.feature-form{display:grid;gap:1rem;max-width:30rem}
+.feature-form label{display:grid;gap:.3rem;font-weight:600}
+.feature-form input{font:inherit;padding:.65rem;border:1px solid #9da8a4;border-radius:.5rem}
