@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import RegistrationPage from './features/registration/RegistrationPage';
 import AttendancePage from './features/attendance/AttendancePage';
+import AuthPanel from './auth/AuthPanel';
 
 export default function App() {
   const [page, setPage] = useState<'registration' | 'attendance'>('registration');
@@ -17,7 +18,10 @@ export default function App() {
         <button aria-current={page === 'attendance' ? 'page' : undefined} onClick={() => setPage('attendance')}><span>02</span> Attendance</button>
         <p className="nav-note">Two services.<br />One campus community.</p>
       </nav>
-      <main id="main">{page === 'registration' ? <RegistrationPage /> : <AttendancePage />}</main>
+      <main id="main">
+        <AuthPanel service={page === 'registration' ? 'Registration' : 'Attendance'} />
+        {page === 'registration' ? <RegistrationPage /> : <AttendancePage />}
+      </main>
     </div>
     <footer>Built for campus connections.<span>Foundation preview · No bookings or check-ins yet</span></footer>
   </div>;
