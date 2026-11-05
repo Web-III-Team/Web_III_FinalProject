@@ -26,5 +26,3 @@ Remote issues show Jaden's Venue Booking and Feedback work targets a branch name
 Next implementation work item: #18 security. Foundation #17 remains open for its outstanding gates; the original publication was followed by the approved implementation checkpoint below.
 
 Implementation checkpoint: Milestone3 merged at 3bae8e7 after Dylan approved the plan. Backend fe042e8 and React shell 1e45864 are committed. See [foundation validation](foundation-validation.md) for results and outstanding work.
-
-
