@@ -1,65 +1,62 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
-import type { Session } from '@supabase/supabase-js';
-import { authClient, authConfigured, initializeAuth } from './client';
+import type { User } from 'oidc-client-ts';
+import { authClient, authConfigured, initializeAuth, userManager } from './client';
 
 type AuthState = {
-  session: Session | null;
+  session: User | null;
   loading: boolean;
   configured: boolean;
   error: string | null;
-  signIn: (provider: 'google' | 'azure') => Promise<void>;
+  signIn: () => Promise<void>;
   signOut: () => Promise<void>;
 };
 const AuthContext = createContext<AuthState | undefined>(undefined);
-
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const [session, setSession] = useState<Session | null>(null);
+  const [session, setSession] = useState<User | null>(null);
   const [loading, setLoading] = useState(authConfigured);
   const [error, setError] = useState<string | null>(null);
   useEffect(() => {
-    const client = authClient;
-    if (!client) return;
+    const manager = userManager;
+    if (!manager) return;
     let active = true;
-    const { data: { subscription } } = client.auth.onAuthStateChange((_, nextSession) => {
-      if (active) setSession(nextSession);
-    });
-    initializeAuth()
-      .then(() => client.auth.getSession())
-      .then(({ data, error: sessionError }) => {
-        if (!active) return;
-        if (sessionError) throw new Error('Your session could not be restored. Please sign in again.');
-        setSession(data.session);
-      })
-      .catch((failure: unknown) => { if (active) setError(failure instanceof Error ? failure.message : 'Sign-in failed.'); })
-      .finally(() => { if (active) setLoading(false); });
-    return () => { active = false; subscription.unsubscribe(); };
+    const loaded = (user: User) => { if (active) setSession(user.expired ? null : user); };
+    const cleared = () => { if (active) setSession(null); };
+    const failed = () => {
+      if (active) { setSession(null); setError('Your session expired. Please sign in again.'); }
+    };
+    manager.events.addUserLoaded(loaded);
+    manager.events.addUserUnloaded(cleared);
+    manager.events.addAccessTokenExpired(cleared);
+    manager.events.addSilentRenewError(failed);
+    initializeAuth().then(() => manager.getUser()).then(user => {
+      if (active) setSession(user && !user.expired ? user : null);
+    }).catch(() => {
+      if (active) setError('Sign-in could not be verified or was cancelled. Please start again.');
+    }).finally(() => { if (active) setLoading(false); });
+    return () => {
+      active = false;
+      manager.events.removeUserLoaded(loaded);
+      manager.events.removeUserUnloaded(cleared);
+      manager.events.removeAccessTokenExpired(cleared);
+      manager.events.removeSilentRenewError(failed);
+    };
   }, []);
-
-  async function signIn(provider: 'google' | 'azure') {
-    if (!authClient || loading) return;
-    setLoading(true);
-    setError(null);
-    try {
-      const { error: failure } = await authClient.auth.signInWithOAuth({
-        provider,
-        options: {
-          redirectTo: window.location.origin + '/',
-          ...(provider === 'azure' ? { scopes: 'email' } : {}),
-        },
-      });
-      if (failure) setError('Sign-in could not be started. Check the provider setup and try again.');
-    } catch { setError('Unable to reach sign-in. Please try again.'); }
-    finally { setLoading(false); }
+  async function signIn() {
+    if (!userManager || loading) return;
+    setLoading(true); setError(null);
+    try { userManager.startSilentRenew(); await userManager.signinRedirect(); }
+    catch { setError('Unable to start sign-in. Please try again.'); setLoading(false); }
   }
   async function signOut() {
-    if (!authClient || loading) return;
-    setLoading(true);
-    setError(null);
+    if (!userManager || loading) return;
+    setLoading(true); setError(null);
     try {
-      const { error: failure } = await authClient.auth.signOut({ scope: 'local' });
-      if (failure) setError('Sign-out failed. Please try again.');
-      else setSession(null);
-    } catch { setError('Sign-out failed. Please try again.'); }
+      userManager.stopSilentRenew();
+      await userManager.removeUser();
+      setSession(null);
+      const result = await authClient?.auth.signOut({ scope: 'local' });
+      if (result?.error) throw result.error;
+    } catch { setError('Application signed out. The login session could not be cleared; please retry.'); }
     finally { setLoading(false); }
   }
   return <AuthContext.Provider value={{ session, loading, configured: authConfigured, error, signIn, signOut }}>

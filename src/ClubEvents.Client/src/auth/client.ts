@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
+import { UserManager, WebStorageStateStore } from 'oidc-client-ts';
 
 const url = import.meta.env.VITE_SUPABASE_URL?.trim();
 const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY?.trim();
@@ -6,9 +7,21 @@ function validConfig(): boolean {
   if (!url || !key?.startsWith('sb_publishable_')) return false;
   try { return new URL(url).protocol === 'https:'; } catch { return false; }
 }
-export const authConfigured = validConfig();
-export const authClient = authConfigured ? createClient(url!, key!, {
-  auth: { flowType: 'pkce', detectSessionInUrl: false, persistSession: true, autoRefreshToken: true },
+export const oauthClientId = import.meta.env.VITE_OAUTH_CLIENT_ID?.trim();
+export const callbackUrl = window.location.origin + '/oauth/callback';
+export const authConfigured = validConfig() && !!oauthClientId;
+// Authorization UI session only: never forward this token to our APIs.
+export const authClient = validConfig() ? createClient(url!, key!, {
+  auth: { storageKey: 'club-events-authorization', storage: window.sessionStorage,
+    detectSessionInUrl: false, persistSession: true, autoRefreshToken: true },
+}) : null;
+
+export const userManager = authConfigured ? new UserManager({
+  authority: url! + '/auth/v1', client_id: oauthClientId!, redirect_uri: callbackUrl,
+  response_type: 'code', scope: 'openid email profile', disablePKCE: false,
+  userStore: new WebStorageStateStore({ store: window.sessionStorage }),
+  stateStore: new WebStorageStateStore({ store: window.sessionStorage }),
+  automaticSilentRenew: true, loadUserInfo: false, monitorSession: false,
 }) : null;
 
 // StrictMode can mount twice. A callback code must be exchanged only once.
@@ -17,14 +30,9 @@ export function initializeAuth(): Promise<void> {
   return initialization ??= completeCallback();
 }
 async function completeCallback(): Promise<void> {
-  if (!authClient) return;
-  const callback = new URL(window.location.href);
-  const code = callback.searchParams.get('code');
-  const denied = callback.searchParams.has('error');
-  if (!code && !denied) return;
-  for (const name of ['code', 'error', 'error_code', 'error_description']) callback.searchParams.delete(name);
-  window.history.replaceState({}, '', callback.pathname + callback.search + callback.hash);
-  if (denied) throw new Error('Sign-in was cancelled or could not be completed. Please try again.');
-  const { error } = await authClient.auth.exchangeCodeForSession(code!);
-  if (error) throw new Error('The sign-in link could not be verified. Start sign-in again.');
+  if (window.location.pathname !== '/oauth/callback') return;
+  try {
+    if (!userManager) throw new Error('Sign-in is not configured.');
+    await userManager.signinRedirectCallback();
+  } finally { window.history.replaceState({}, '', '/'); }
 }

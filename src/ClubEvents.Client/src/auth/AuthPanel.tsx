@@ -23,11 +23,10 @@ export default function AuthPanel({ service }: { service: ServiceName }) {
     <h2>{!configured ? 'Sign-in setup pending' : session ? 'Signed in' : 'Sign in to get started'}</h2>
     <p className="muted">{!configured
       ? 'Sign-in will be available once the campus identity provider is connected. You can still check each service below.'
-      : session ? 'Your API permissions are checked separately from sign-in.' : 'Use your Google or Microsoft account.'}</p>
+      : session ? 'Your API permissions are checked separately from sign-in.' : 'Use your Club Events email and password.'}</p>
     <div className="auth-actions">
       {session ? <button className="secondary" disabled={loading} onClick={() => void signOut()}>Sign out</button> : <>
-        <button className="secondary" disabled={!configured || loading} onClick={() => void signIn('google')}>Continue with Google</button>
-        <button className="secondary" disabled={!configured || loading} onClick={() => void signIn('azure')}>Continue with Microsoft</button>
+        <button className="secondary" disabled={!configured || loading} onClick={() => void signIn()}>Sign in to Club Events</button>
       </>}
       {session && <button className="secondary" disabled={loading} onClick={() => setAttempt(value => value + 1)}>Check permissions</button>}
     </div>

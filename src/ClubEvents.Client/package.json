@@ -4,12 +4,14 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "test": "node --test tests/*.test.mjs",
     "dev": "vite --host localhost --port 5175 --strictPort",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host localhost --port 5175 --strictPort"
   },
   "dependencies": {
     "@supabase/supabase-js": "2.119.0",
+    "oidc-client-ts": "3.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
