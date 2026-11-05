@@ -36,7 +36,7 @@ The first sandboxed baseline build was terminated and a sandboxed local HTTP req
 
 Gate 1: Dylan explicitly approved the concrete foundation plan in chat. A read-only self-review of the implementation checked layering, HTTP isolation, configuration, tests and secrets; no blocking defect was identified for the foundation scope. Minor trailing whitespace in two test project files was corrected in the documentation/checkpoint step. No separate review agent or human peer review has been claimed.
 
-Gate 2 human local/diff review: pending. Gate 3 other-teammate PR approval: pending. No push or PR created by this implementation step.
+Gate 2: Dylan's November 5 code review and ongoing app testing are recorded in [Gate 2 review](gate-2-review.md); this earlier foundation checkpoint did not itself include that later review. Gate 3 other-teammate PR approval: pending. No push or PR created by this implementation step.
 
 ## Outstanding work — keep #17 open
 

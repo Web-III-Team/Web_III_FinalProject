@@ -19,7 +19,7 @@ Dependencies: M3-DYLAN-01, M3-DYLAN-02; US-ATT-01 and agreed Registration eligib
 - File-by-file plan: pending; Domain -> Data -> API -> frontend -> tests.
 - Gate 1 developer plan approval: pending (name/date/evidence).
 - Implementation commits: pending; use real #issue or AB#work-item IDs after publication.
-- Gate 2 local run, diff/security review, acceptance checks: pending.
+- Gate 2: Dylan's November 5 code review and ongoing app testing are recorded in [Gate 2 review](../gate-2-review.md); live integration checks remain open.
 - Validation: baseline/build/tests/frontend/database results pending; record skipped checks honestly.
 - Read-only agent review: pending; resolve critical findings.
 - Gate 3 other teammate approval: pending (reviewer/date/PR URL).

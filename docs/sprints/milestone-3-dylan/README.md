@@ -1,7 +1,7 @@
 # Milestone 3 sprint draft — Dylan
 
 Scope: Registration and Attendance only. Owner: Dylan.
-Status: published GitHub issue backlog; production implementation and human approvals remain pending. See [published issue index](published-backlog.md). GitHub Projects board setup is still outstanding.
+Status: published GitHub issue backlog and implemented local service flows. Dylan's [Gate 2 review](gate-2-review.md) is recorded; live integration and teammate approval remain pending. See [published issue index](published-backlog.md). GitHub Projects board setup is still outstanding.
 Branch: `feature/milestone-3-layered-service-development`, created from local `main`.
 
 ## Epic M3-DYLAN — GitHub #16

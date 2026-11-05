@@ -67,7 +67,7 @@ These are application permission names backed by claims, not provider-issued OAu
 
 36c1f26: approved scope/plan. 9dadc25: backend security and tests. 26c4f85: PKCE client and setup placeholders. Documentation is committed separately.
 
-Keep #18 open until a real user completes sign-in, callback, and API authorization checks. Human review and teammate PR approval remain pending. Copilot Agent-mode evidence remains outstanding. No branch push or PR was performed.
+Keep #18 open until a real user completes sign-in, callback, and API authorization checks. Dylan's code review and ongoing app testing are recorded in [Gate 2 review](gate-2-review.md); teammate PR approval remains pending. Copilot Agent-mode evidence remains outstanding. No branch push or PR was performed.
 
 ## Official setup references
 

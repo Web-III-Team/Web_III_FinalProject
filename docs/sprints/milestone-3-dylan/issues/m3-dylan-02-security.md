@@ -22,6 +22,6 @@ Dependency: M3-DYLAN-01; agreed identity-provider and permission contracts.
 - [x] T5: Exercise real bearer validation and policy matrix with automated tests (4h).
 - [x] T6: Document security configuration and verify no secrets in diff (2h).
 
-Gate 1 scope: Dylan requested provider placeholders/local tests and instructed continuation. Gate 2 human checks: pending for this security change. Agent review: no separate agent run claimed. Gate 3 peer approval: pending. Published work item: [#18](https://github.com/Web-III-Team/Web_III_FinalProject/issues/18). Implementation PR: pending.
+Gate 1 scope: Dylan requested provider placeholders/local tests and instructed continuation. Gate 2: Dylan's November 5 code review and ongoing app testing are recorded in [Gate 2 review](../gate-2-review.md); live sign-in remains unverified. Agent review: no separate agent run claimed. Gate 3 peer approval: pending. Published work item: [#18](https://github.com/Web-III-Team/Web_III_FinalProject/issues/18). Implementation PR: pending.
 
 See [security setup and verification](../security-setup.md). Full suite: 106 passed, zero failed, four existing database tests skipped. Real PKCE login/refresh/sign-out and provider claim issuance are unverified; future business endpoint and ownership checks remain outstanding. T4 client wiring exists but stays open until real integration succeeds. No live provider or signing secrets were created.
