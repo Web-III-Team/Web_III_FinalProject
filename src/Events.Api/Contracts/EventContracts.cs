@@ -8,6 +8,9 @@ public sealed record CreateEventRequest(string? ClubId, string? OrganizerId, str
 public sealed record UpdateEventRequest(string? Title, string? Description,
     DateTimeOffset? StartsAt, DateTimeOffset? EndsAt, long? Version);
 
+/// <summary>The revision the caller expects before changing an event's lifecycle state.</summary>
+public sealed record EventTransitionRequest(long? Version);
+
 /// <summary>Public event contract, including concurrency revision.</summary>
 public sealed record EventResponse(Guid Id, Guid ClubId, Guid OrganizerId, string Title,
     string? Description, DateTimeOffset StartsAt, DateTimeOffset EndsAt, string Status, long Version);

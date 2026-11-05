@@ -13,4 +13,8 @@ public interface IEventRepository
 
     /// <summary>Atomically saves one draft edit if ownership, state and revision still match.</summary>
     Task<bool> TryUpdateDraftAsync(PlannedEvent updated, long expectedVersion, CancellationToken cancellationToken);
+
+    /// <summary>Atomically changes only lifecycle state and revision if ownership, prior state and revision match.</summary>
+    Task<bool> TryTransitionAsync(PlannedEvent updated, EventStatus expectedStatus, long expectedVersion,
+        CancellationToken cancellationToken);
 }

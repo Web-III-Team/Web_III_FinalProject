@@ -58,6 +58,33 @@ public sealed class EfEventRepository(EventsDbContext context) : IEventRepositor
         }
     }
 
+    /// <inheritdoc />
+    public async Task<bool> TryTransitionAsync(PlannedEvent updated, EventStatus expectedStatus,
+        long expectedVersion, CancellationToken cancellationToken)
+    {
+        cancellationToken.ThrowIfCancellationRequested();
+        var allowedTransition =
+            (expectedStatus == EventStatus.Draft && updated.Status == EventStatus.Published) ||
+            ((expectedStatus is EventStatus.Draft or EventStatus.Published) && updated.Status == EventStatus.Cancelled);
+        if (expectedVersion < 1 || expectedVersion == long.MaxValue ||
+            updated.Version != expectedVersion + 1 || !allowedTransition)
+            throw new ArgumentException("A lifecycle transition must be allowed and advance the expected revision by exactly one.", nameof(updated));
+        try
+        {
+            var changed = await context.Events
+                .Where(item => item.Id == updated.Id && item.OrganizerId == updated.OrganizerId &&
+                    item.Status == expectedStatus && item.Version == expectedVersion)
+                .ExecuteUpdateAsync(setters => setters
+                    .SetProperty(item => item.Status, updated.Status)
+                    .SetProperty(item => item.Version, updated.Version), cancellationToken);
+            return changed == 1;
+        }
+        catch (Exception exception) when (!cancellationToken.IsCancellationRequested && IsUnavailable(exception))
+        {
+            throw new EventStorageUnavailableException("Event storage is temporarily unavailable.", exception);
+        }
+    }
+
     private static bool IsUnavailable(Exception exception) => exception switch
     {
         NpgsqlException npgsql => npgsql.IsTransient,

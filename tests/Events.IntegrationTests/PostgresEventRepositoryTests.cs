@@ -69,6 +69,48 @@ public sealed class PostgresEventRepositoryTests
         Assert.NotNull(saved); Assert.Equal(EventStatus.Published, saved.Status); Assert.Equal(item.Title, saved.Title);
     }
 
+    [EventsPostgresFact]
+    public async Task Lifecycle_PublicationAndCancellationRace_OnlyOneTransitionWins()
+    {
+        await using var database=await TestDatabase.CreateAsync();var item=database.NewEvent();
+        await using(var context=database.Context())await new EfEventRepository(context).AddAsync(item,CancellationToken.None);
+        var published=new PlannedEvent(item.Id,item.ClubId,item.OrganizerId,"Do not overwrite content",null,item.StartsAt,item.EndsAt);published.Publish();
+        var cancelled=new PlannedEvent(item.Id,item.ClubId,item.OrganizerId,"Also not content",null,item.StartsAt,item.EndsAt);cancelled.Cancel();
+        var outcomes=await Task.WhenAll(new[]{published,cancelled}.Select(async target=>
+        {await using var context=database.Context();return await new EfEventRepository(context).TryTransitionAsync(target,EventStatus.Draft,1,CancellationToken.None);}));
+        Assert.Equal(1,outcomes.Count(result=>result));
+        await using var verify=database.Context();var saved=await new EfEventRepository(verify).GetAsync(item.Id,CancellationToken.None);
+        Assert.NotNull(saved);Assert.Equal(2,saved.Version);Assert.Equal(item.Title,saved.Title);Assert.Equal(item.Description,saved.Description);
+        Assert.True(saved.Status is EventStatus.Published or EventStatus.Cancelled);
+    }
+
+    [EventsPostgresFact]
+    public async Task Lifecycle_EditAndPublishRace_OnlyOneWriteWins()
+    {
+        await using var database=await TestDatabase.CreateAsync();var item=database.NewEvent();
+        await using(var context=database.Context())await new EfEventRepository(context).AddAsync(item,CancellationToken.None);
+        var edit=new PlannedEvent(item.Id,item.ClubId,item.OrganizerId,item.Title,null,item.StartsAt,item.EndsAt);edit.EditDraft("Race edit",null,item.StartsAt,item.EndsAt);
+        var publish=new PlannedEvent(item.Id,item.ClubId,item.OrganizerId,item.Title,null,item.StartsAt,item.EndsAt);publish.Publish();
+        async Task<bool> SaveEdit(){await using var context=database.Context();return await new EfEventRepository(context).TryUpdateDraftAsync(edit,1,CancellationToken.None);}
+        async Task<bool> SavePublish(){await using var context=database.Context();return await new EfEventRepository(context).TryTransitionAsync(publish,EventStatus.Draft,1,CancellationToken.None);}
+        var outcomes=await Task.WhenAll(SaveEdit(),SavePublish());Assert.Equal(1,outcomes.Count(result=>result));
+        await using var verify=database.Context();var saved=await new EfEventRepository(verify).GetAsync(item.Id,CancellationToken.None);Assert.NotNull(saved);Assert.Equal(2,saved.Version);
+        Assert.Equal(outcomes[0]?EventStatus.Draft:EventStatus.Published,saved.Status);Assert.Equal(outcomes[0]?"Race edit":item.Title,saved.Title);
+    }
+
+    [EventsPostgresFact]
+    public async Task Lifecycle_GuardsRejectWrongOwnerAndStaleState_ValidCancellationPersists()
+    {
+        await using var database=await TestDatabase.CreateAsync();var item=database.NewEvent();item.Publish();
+        await using(var context=database.Context())await new EfEventRepository(context).AddAsync(item,CancellationToken.None);
+        var forged=new PlannedEvent(item.Id,item.ClubId,Guid.NewGuid(),item.Title,null,item.StartsAt,item.EndsAt);forged.EditDraft(item.Title,null,item.StartsAt,item.EndsAt);forged.Cancel();
+        await using(var context=database.Context())Assert.False(await new EfEventRepository(context).TryTransitionAsync(forged,EventStatus.Published,2,CancellationToken.None));
+        item.Cancel();
+        await using(var context=database.Context())Assert.False(await new EfEventRepository(context).TryTransitionAsync(item,EventStatus.Draft,2,CancellationToken.None));
+        await using(var context=database.Context())Assert.True(await new EfEventRepository(context).TryTransitionAsync(item,EventStatus.Published,2,CancellationToken.None));
+        await using var verify=database.Context();var saved=await new EfEventRepository(verify).GetAsync(item.Id,CancellationToken.None);Assert.NotNull(saved);Assert.Equal(EventStatus.Cancelled,saved.Status);Assert.Equal(3,saved.Version);
+    }
+
     private sealed class TestDatabase(string connection) : IAsyncDisposable
     {
         private readonly List<Guid> ids = new();

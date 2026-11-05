@@ -67,6 +67,17 @@ public sealed class PlannedEvent
         Version = nextVersion;
     }
 
+    /// <summary>Cancels a draft or published event once; repetition preserves its revision.</summary>
+    public void Cancel()
+    {
+        if (Status == EventStatus.Cancelled) return;
+        if (Status is not (EventStatus.Draft or EventStatus.Published))
+            throw new EventDomainException("This event cannot be cancelled.");
+        var nextVersion = checked(Version + 1);
+        Status = EventStatus.Cancelled;
+        Version = nextVersion;
+    }
+
     private static (string Title, string? Description, DateTimeOffset Start, DateTimeOffset End) Validate(
         string? title, string? description, DateTimeOffset start, DateTimeOffset end)
     {

@@ -12,6 +12,7 @@
     <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
     <Using Include="Xunit" />
     <ProjectReference Include="../../src/Events.Api/Events.Api.csproj" />
+    <ProjectReference Include="../../src/Clubs.Api/Clubs.Api.csproj" />
   </ItemGroup>
 </Project>
 

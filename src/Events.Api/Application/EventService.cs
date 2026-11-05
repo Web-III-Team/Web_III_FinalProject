@@ -48,7 +48,7 @@ public enum EventFailure
 public sealed record EventOperationResult(EventResponse? Event, EventFailure Failure);
 
 /// <summary>Orchestrates domain rules, resource authorization and owning repository operations.</summary>
-public sealed class EventService(Func<IEventRepository> repository, IClubEligibilityClient eligibility)
+public sealed partial class EventService(Func<IEventRepository> repository, IClubEligibilityClient eligibility)
 {
     /// <summary>Creates a draft only after verifying its organizer's club eligibility.</summary>
     public async Task<EventOperationResult> CreateAsync(CreateEventRequest request, ClaimsPrincipal actor,

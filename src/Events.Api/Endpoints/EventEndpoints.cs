@@ -5,10 +5,10 @@ using Events.Api.Contracts;
 
 namespace Events.Api.Endpoints;
 
-/// <summary>Maps protected Event Planning draft operations.</summary>
-public static class EventEndpoints
+/// <summary>Maps protected Event Planning draft and lifecycle operations.</summary>
+public static partial class EventEndpoints
 {
-    /// <summary>Maps creation, local reads and owner-only draft edits.</summary>
+    /// <summary>Maps creation, local reads, owner-only draft edits and lifecycle actions.</summary>
     public static IEndpointRouteBuilder MapEventEndpoints(this IEndpointRouteBuilder endpoints)
     {
         endpoints.MapPost("/events", async (CreateEventRequest request, ClaimsPrincipal actor,
@@ -47,6 +47,7 @@ public static class EventEndpoints
             .WithSummary("Edits the owner's draft using its expected version; club and organizer remain fixed.")
             .Produces<EventResponse>().Produces<ApiErrorResponse>(400).Produces<ApiErrorResponse>(403)
             .Produces<ApiErrorResponse>(404).Produces<ApiErrorResponse>(409).Produces<ApiErrorResponse>(503);
+        endpoints.MapEventLifecycleEndpoints();
         return endpoints;
     }
 
@@ -62,7 +63,7 @@ public static class EventEndpoints
             EventFailure.InvalidVersion => new(400, "Invalid event version", "invalid_event_version"),
             EventFailure.NotFound => new(404, "Event not found", "event_not_found"),
             EventFailure.Forbidden => new(403, "Event access denied", "event_forbidden"),
-            EventFailure.NotDraft => new(409, "Only drafts can be edited", "event_not_draft"),
+            EventFailure.NotDraft => new(409, "Event must be a draft", "event_not_draft"),
             EventFailure.Conflict => new(409, "Event revision changed", "event_conflict"),
             EventFailure.ClubNotFound => new(404, "Club not found", "club_not_found"),
             EventFailure.ClubInactive => new(409, "Club is inactive", "club_inactive"),

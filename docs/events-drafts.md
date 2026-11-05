@@ -18,7 +18,7 @@ PUT accepts only mutable content (`title`, `description`, `startsAt`, `endsAt`) 
 
 Business failures use `{status,title,code}`: invalid content `400 / invalid_event`, missing/invalid version `400 / invalid_event_version`, malformed/nonzero-ID failures `400 / invalid_event_id`, `invalid_club_id` or `invalid_organizer_id`; invalid validated-sub UUID `403 / invalid_actor_identity`; ownership denial `403 / event_forbidden`; missing event `404 / event_not_found`; non-draft edit `409 / event_not_draft`; revision conflict `409 / event_conflict`. Dependency failures use `503 / dependency_unavailable`, missing club `404 / club_not_found`, inactive club `409 / club_inactive`, and absent assignment `409 / organizer_not_assigned`. Expected storage failure is `503 / storage_unavailable`. Framework JSON/type-binding errors use normal ASP.NET Core 400 handling; authentication/role middleware uses standard 401/403.
 
-Publishing/cancellation HTTP endpoints remain subsequent work. A pure domain publication transition exists to enforce and test the non-draft edit invariant; it does not expose publication through this API. No automatic booking/registration cancellation or venue approval prerequisite is added.
+The subsequent [lifecycle checkpoint](events-lifecycle.md) adds publishing/cancellation HTTP endpoints with eligibility rechecks and guarded revisions. No automatic booking/registration cancellation or venue approval prerequisite is added.
 
 ## Club Registry HTTP dependency
 
@@ -53,7 +53,7 @@ Domain tests exercise input, UTC/precision, immutable ownership, draft-only edit
 
 Live PostgreSQL checks are opt-in through `EVENTS_TEST_CONNECTION`, which must target a verified dedicated `events_test` or `events_test_*` database before migrations/writes. Cleanup is restricted to generated IDs; no schema/database deletion is permitted. Missing test settings cause explicit skips; configured but broken connections fail. Actual migration execution, persistent reload, database concurrency, permissions and TLS remain unverified until these checks run.
 
-React draft views, publish/cancel operations, live provider/database integration, and human/peer signoff remain later work. This checkpoint does not complete the full Milestone 3 journey.
+React draft views, live provider/database integration, and human/peer signoff remain later work. This draft checkpoint plus the lifecycle checkpoint do not complete the full Milestone 3 journey.
 
 Verified November 5, 2026: solution build passed with zero warnings/errors. Full suite: 248 passed, zero failed, 13 skipped (three Events, six Clubs and four Feedback PostgreSQL checks). Breakdown: Events domain 18; Events integration 95 passing plus three skipped; Clubs domain 19; Clubs integration 80 passing plus six skipped; Feedback 36 passing plus four skipped. The tool-generated initial migration was inspected and contains only the owned events schema/table and local constraints; it was not applied to a live database.
 

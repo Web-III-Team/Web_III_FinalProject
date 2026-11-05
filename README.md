@@ -14,6 +14,8 @@ Its [management contracts](docs/clubs-organizers-status.md) add organizer assign
 active/inactive status and eligibility lookup for Event Planning.
 Event Planning adds [create/read/edit draft contracts](docs/events-drafts.md),
 with ownership checks, Club Registry HTTP eligibility and versioned edits.
+Its [publication and cancellation operations](docs/events-lifecycle.md) enforce
+eligibility rechecks and atomic state transitions.
 Live provider/database verification, the remaining business features, and React integration
 remain future checkpoints.
 

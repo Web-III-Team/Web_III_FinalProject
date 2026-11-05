@@ -61,7 +61,7 @@ public partial class Program
             {
                 Title = "Events API",
                 Version = "v1",
-                Description = "Event Planning drafts with ownership, revision checks and protected Club Registry integration."
+                Description = "Event Planning drafts, publication and cancellation with ownership, revision checks and protected Club Registry integration."
             });
             options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
             {

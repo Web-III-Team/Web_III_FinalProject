@@ -293,6 +293,7 @@ public sealed class EventEndpointTests(SecurityFactory factory) : IClassFixture<
     }
     private sealed class EventRepository : IEventRepository
     {
+        public Task<bool> TryTransitionAsync(PlannedEvent updated, EventStatus expectedStatus, long expectedVersion, CancellationToken ct) => throw new NotSupportedException("Lifecycle operations use their isolated test repository.");
         private readonly object gate = new(); private readonly Dictionary<Guid, PlannedEvent> events = new();
         public Exception? Failure { get; init; } public int Writes { get; private set; }
         public PlannedEvent Seed(bool published = false) { var item = new PlannedEvent(Guid.NewGuid(), Guid.NewGuid(), Owner, "Workshop", "Details", Start, Start.AddHours(1)); if (published) item.Publish(); lock(gate) events[item.Id] = Clone(item); return item; }
