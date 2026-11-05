@@ -1,6 +1,8 @@
 # Configurable security checkpoint — #18
 
-No Supabase project exists yet. Dylan authorized provider placeholders and local verification in chat. This checkpoint implements real validation and a configurable client; it does not claim a working live identity provider.
+Web3 / Web3Proj now exists (project ref `jzshpulziyufhaindhhg`). Both APIs have Development issuer/audience configuration and the local client has an ignored `.env.local` containing the project URL and publishable key. Production settings remain environment-supplied. Live social login and role issuance are still pending.
+
+On November 4, 2026, HTTPS discovery returned the expected issuer and JWKS endpoint; JWKS exposed an ES256 verification key. No application tables exist yet. The client production build passed; backend regression results are recorded below. The publishable key is intentionally not committed.
 
 ## Run now, without Supabase
 
