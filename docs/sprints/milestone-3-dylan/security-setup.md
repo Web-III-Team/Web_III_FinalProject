@@ -56,11 +56,11 @@ These are application permission names backed by claims, not provider-issued OAu
 ## Verification
 
 - Backend build: zero warnings and errors.
-- Registration: 2 unit and 42 integration tests passed. Attendance: 2 unit and 37 integration tests passed. The full solution build passed with zero warnings/errors.
+- Registration: 2 unit and 46 integration tests passed. Attendance: 2 unit and 42 integration tests passed. The complete solution ran 128 passing tests with four pre-existing Feedback database tests skipped; the full solution build passed with zero warnings/errors.
 - Real bearer-handler tests use isolated RSA keys and static test-provider metadata. Cases cover missing, malformed, unsigned, bad-signature, expired, wrong-issuer and wrong-audience tokens; missing/invalid subject; absent/unknown/duplicate roles; untrusted user_metadata; unrelated scope; allowed roles; operation-level denial/success; public health; and missing provider configuration.
-- Named operation policies are exercised on test-only routes installed by the test host. Business routes and record ownership are implemented; live authenticated browser-to-API testing remains outstanding.
+- Named operation policies are exercised on test-only routes and the actual business endpoints. HTTP tests cover role denial, ownership, dependency failure, and successful operations. Live authenticated browser-to-API testing remains outstanding.
 - The initial test host incorrectly applied fallback authorization before public route matching. Isolating its policy probes under /__tests fixed this; the full suite was rerun successfully.
-- Five OAuth client tests and the TypeScript/Vite build passed. The browser successfully followed authorization code + PKCE from the app to the local consent page with a Supabase authorization ID. OIDC discovery and ES256 JWKS were verified. The consent page awaits an application account.
+- Five OAuth client tests and seven React form tests passed; TypeScript/Vite built successfully. The browser successfully followed authorization code + PKCE from the app to the local consent page with a Supabase authorization ID. OIDC discovery and ES256 JWKS were verified. The consent page awaits an application account.
 - Callback exchange, refresh/sign-out, live permission assignment and authenticated browser-to-API calls remain unverified until a test user is created and assigned a trusted role.
 
 ## Commits and gates
