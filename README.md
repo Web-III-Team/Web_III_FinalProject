@@ -12,6 +12,8 @@ These hosts provide liveness and [bearer-token policy checks](docs/clubs-events-
 Club Registry now includes [create/retrieve operations and a generated EF migration](docs/clubs-create-read.md).
 Its [management contracts](docs/clubs-organizers-status.md) add organizer assignments,
 active/inactive status and eligibility lookup for Event Planning.
+Event Planning adds [create/read/edit draft contracts](docs/events-drafts.md),
+with ownership checks, Club Registry HTTP eligibility and versioned edits.
 Live provider/database verification, the remaining business features, and React integration
 remain future checkpoints.
 

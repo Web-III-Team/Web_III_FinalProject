@@ -2,7 +2,7 @@
 
 Owner: Felipe. Work item: [#23](https://github.com/Web-III-Team/Web_III_FinalProject/issues/23).
 
-The foundation provides independent .NET 10 hosts and separate Domain/Data/Api projects. The [security checkpoint](clubs-events-security.md) adds bearer validation and protected `/access` policy checks alongside anonymous `GET /health`. Club Registry now has [create/retrieve operations and a generated migration](clubs-create-read.md); the services are not feature-complete.
+The foundation provides independent .NET 10 hosts and separate Domain/Data/Api projects. The [security checkpoint](clubs-events-security.md) adds bearer validation and protected `/access` policy checks alongside anonymous `GET /health`. Club Registry has [create/retrieve](clubs-create-read.md) and [management operations](clubs-organizers-status.md). Event Planning has [draft operations](events-drafts.md); the services are not feature-complete.
 
 ## Build and run
 
@@ -37,15 +37,15 @@ Clubs.Api  -> Clubs.Data  -> Clubs.Domain
 Events.Api -> Events.Data -> Events.Domain
 ```
 
-Each API also references its own Domain directly. Domain projects have no package dependencies. Clubs.Domain owns the Club entity; Events.Domain has no entities yet. Data projects contain EF Core contexts; they have no web-host or cross-service references. The contexts reserve `clubs` and `events` schemas and place their migration history in the same owned schema.
+Each API also references its own Domain directly. Domain projects have no package dependencies. Clubs.Domain owns club/assignment entities; Events.Domain owns the planned event. Data projects contain EF Core contexts; they have no web-host or cross-service references. The contexts reserve `clubs` and `events` schemas and place their migration history in the same owned schema.
 
 Configure `ConnectionStrings__ClubsDb` and `ConnectionStrings__EventsDb` through local environment variables or another secret provider before database-backed operations are introduced. No connection values are committed. Missing/blank configuration fails clearly when the corresponding context is resolved, while `/health` remains available. There is no database fallback, startup schema creation, migration execution, or automatic seed.
 
-Clubs has a generated initial migration for its Club entity; Events still has no entities or migrations. Do not interpret a successful model/configuration test as proof of PostgreSQL connectivity, persistence, permissions, or TLS. Review/apply migrations explicitly and verify them against isolated PostgreSQL. Production/Supabase connections must validate database TLS certificates.
+Both services have generated migrations for their owned entities. Do not interpret a successful model/configuration test as proof of PostgreSQL connectivity, persistence, permissions, or TLS. Review/apply migrations explicitly and verify them against isolated PostgreSQL. Production/Supabase connections must validate database TLS certificates.
 
 ## Verification scope
 
-The foundation integration suites cover anonymous liveness, route/verb isolation, context configuration and owned schemas without opening a database connection. Existing Feedback tests remain separate. Clubs.UnitTests now covers real domain rules; Events unit tests will follow its first domain rules.
+The foundation integration suites cover anonymous liveness, route/verb isolation, context configuration and owned schemas without opening a database connection. Existing Feedback tests remain separate. Clubs.UnitTests and Events.UnitTests cover their domain rules; opt-in PostgreSQL tests are reported separately.
 
 Local authentication and operation-specific authorization are documented in the security checkpoint. Before business routes are exposed, the team must still agree organizer identity/ownership, service-to-service credentials, and the published-event contract used by Registration. Shared React/login integration must coordinate with Dylan's existing work.
 

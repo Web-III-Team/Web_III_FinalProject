@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using Events.Domain.Entities;
 
 namespace Events.Data.Context;
 
@@ -9,6 +10,9 @@ public sealed class EventsDbContext : DbContext
     public EventsDbContext(DbContextOptions<EventsDbContext> options) : base(options)
     {
     }
+
+    /// <summary>Events owned solely by the Event Planning service.</summary>
+    public DbSet<PlannedEvent> Events => Set<PlannedEvent>();
 
     /// <inheritdoc />
     protected override void OnModelCreating(ModelBuilder modelBuilder)

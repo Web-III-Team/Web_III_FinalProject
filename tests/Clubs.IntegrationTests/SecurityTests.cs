@@ -3,6 +3,10 @@ using System.Net.Http.Headers;
 using System.Text.Json;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.Extensions.Configuration;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Options;
+using Clubs.Api.Security;
 
 namespace Clubs.IntegrationTests;
 
@@ -135,13 +139,18 @@ public sealed class SecurityTests(SecurityFactory factory) : IClassFixture<Secur
     [InlineData("http://identity.example.test", TestTokens.Audience)]
     [InlineData(TestTokens.Issuer, "")]
     [InlineData("", TestTokens.Audience)]
-    public void Startup_InvalidProviderConfiguration_RejectsConfiguration(string authority, string audience)
+    public void BearerOptions_InvalidProviderConfiguration_RejectsConfiguration(string authority, string audience)
     {
-        using var invalid = factory.WithWebHostBuilder(builder =>
-            builder.ConfigureAppConfiguration((_, config) => config.AddInMemoryCollection(
-                new Dictionary<string, string?> { ["Auth:Authority"] = authority, ["Auth:Audience"] = audience })));
-        var exception = Assert.ThrowsAny<Exception>(() => invalid.CreateClient());
-        Assert.Contains("Auth", exception.ToString(), StringComparison.OrdinalIgnoreCase);
+        var configuration = new ConfigurationBuilder().AddInMemoryCollection(
+            new Dictionary<string, string?> { ["Auth:Authority"] = authority, ["Auth:Audience"] = audience }).Build();
+        var services = new ServiceCollection();
+        services.AddLogging();
+        services.AddSingleton<IConfiguration>(configuration);
+        services.AddApiSecurity();
+        using var provider = services.BuildServiceProvider();
+        var options = provider.GetRequiredService<IOptionsMonitor<JwtBearerOptions>>();
+        var exception = Assert.Throws<InvalidOperationException>(() => options.Get(JwtBearerDefaults.AuthenticationScheme));
+        Assert.Contains("Auth:Authority", exception.Message, StringComparison.Ordinal);
     }
 
     [Fact]

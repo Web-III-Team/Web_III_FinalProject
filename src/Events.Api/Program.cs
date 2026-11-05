@@ -1,8 +1,13 @@
 using Events.Api.Contracts;
 using Events.Api.Security;
+using Events.Api.Application;
+using Events.Api.Endpoints;
+using Events.Api.Integration;
 using Events.Data.Context;
+using Events.Data.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi;
+using Npgsql;
 
 namespace Events.Api;
 
@@ -14,6 +19,27 @@ public partial class Program
     {
         var builder = WebApplication.CreateBuilder(args);
         builder.Services.AddApiSecurity();
+        builder.Services.AddScoped<IEventRepository>(services =>
+        {
+            var connection = services.GetRequiredService<IConfiguration>().GetConnectionString("EventsDb");
+            if (string.IsNullOrWhiteSpace(connection))
+                throw new EventStorageUnavailableException("Events persistence is not configured.");
+            NpgsqlConnectionStringBuilder settings;
+            try { settings = new NpgsqlConnectionStringBuilder(connection); }
+            catch (ArgumentException) { throw new EventStorageUnavailableException("Events persistence configuration is invalid."); }
+            var environment = services.GetRequiredService<IHostEnvironment>();
+            if (!environment.IsDevelopment() && !environment.IsEnvironment("Testing") && settings.SslMode != SslMode.VerifyFull)
+                throw new EventStorageUnavailableException("Events persistence requires validated TLS.");
+            return new EfEventRepository(services.GetRequiredService<EventsDbContext>());
+        });
+        builder.Services.AddScoped<Func<IEventRepository>>(services => () => services.GetRequiredService<IEventRepository>());
+        builder.Services.AddScoped<EventService>();
+        builder.Services.AddHttpClient<IClubEligibilityClient, HttpClubEligibilityClient>(client =>
+            {
+                client.Timeout = TimeSpan.FromSeconds(10);
+                client.MaxResponseContentBufferSize = 64 * 1024;
+            })
+            .ConfigurePrimaryHttpMessageHandler(() => new HttpClientHandler { AllowAutoRedirect = false });
 
         // Configure lazily: liveness does not require a database connection.
         builder.Services.AddDbContext<EventsDbContext>(options =>
@@ -35,7 +61,7 @@ public partial class Program
             {
                 Title = "Events API",
                 Version = "v1",
-                Description = "Local security checkpoint: liveness and policy checks. Business endpoints are not implemented."
+                Description = "Event Planning drafts with ownership, revision checks and protected Club Registry integration."
             });
             options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
             {
@@ -76,6 +102,7 @@ public partial class Program
             .WithName("CheckEventsWriteAccess")
             .WithSummary("Checks event write permission without changing business data.");
 
+        app.MapEventEndpoints();
         app.Run();
     }
 }
