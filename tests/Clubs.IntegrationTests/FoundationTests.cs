@@ -36,11 +36,11 @@ public sealed class FoundationTests(FoundationFactory factory) : IClassFixture<F
     }
 
     [Fact]
-    public async Task BusinessRoutes_FoundationOnly_ReturnNotFound()
+    public async Task ClubList_NotImplemented_ReturnsMethodNotAllowed()
     {
         using var client = factory.CreateClient();
         using var response = await client.GetAsync("/clubs");
-        Assert.Equal(HttpStatusCode.NotFound, response.StatusCode);
+        Assert.Equal(HttpStatusCode.MethodNotAllowed, response.StatusCode);
     }
 
     [Fact]
@@ -56,7 +56,9 @@ public sealed class FoundationTests(FoundationFactory factory) : IClassFixture<F
         var context = scope.ServiceProvider.GetRequiredService<ClubsDbContext>();
         Assert.Equal("Npgsql.EntityFrameworkCore.PostgreSQL", context.Database.ProviderName);
         Assert.Equal("clubs", context.Model.GetDefaultSchema());
-        Assert.Empty(context.Model.GetEntityTypes());
+        var club = Assert.Single(context.Model.GetEntityTypes());
+        Assert.Equal("club", club.GetTableName());
+        Assert.Equal("clubs", club.GetSchema());
         var options = context.GetService<IDbContextOptions>();
         var relational = Assert.Single(options.Extensions.OfType<RelationalOptionsExtension>());
         Assert.Equal("clubs", relational.MigrationsHistoryTableSchema);

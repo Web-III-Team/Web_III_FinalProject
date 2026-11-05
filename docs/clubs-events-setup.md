@@ -2,7 +2,7 @@
 
 Owner: Felipe. Work item: [#23](https://github.com/Web-III-Team/Web_III_FinalProject/issues/23).
 
-The foundation provides independent .NET 10 hosts and separate Domain/Data/Api projects. The subsequent [security checkpoint](clubs-events-security.md) adds bearer validation and protected `/access` policy checks alongside anonymous `GET /health`. Business endpoints, persisted entities/migrations, and React views remain subsequent checkpoints; the services are not feature-complete.
+The foundation provides independent .NET 10 hosts and separate Domain/Data/Api projects. The [security checkpoint](clubs-events-security.md) adds bearer validation and protected `/access` policy checks alongside anonymous `GET /health`. Club Registry now has [create/retrieve operations and a generated migration](clubs-create-read.md); the services are not feature-complete.
 
 ## Build and run
 
@@ -26,7 +26,7 @@ dotnet run --project src/Events.Api --no-build --no-restore --launch-profile htt
 | Club Registry | http://localhost:5101/health | http://localhost:5101/swagger/index.html |
 | Event Planning | http://localhost:5102/health | http://localhost:5102/swagger/index.html |
 
-The response identifies the service and returns status `ok`. This is host liveness only: it does not assert that the database, OAuth, or dependency APIs are ready. Other feature routes return 404 until implemented. Swagger is available only in Development.
+The response identifies the service and returns status `ok`. This is host liveness only: it does not assert that the database, OAuth, or dependency APIs are ready. Unknown routes return 404; unsupported methods on known paths return 405 (for example GET /clubs, since listing is not implemented). Swagger is available only in Development.
 
 Optional HTTPS requires a trusted development certificate (`dotnet dev-certs https --trust`); run with `--launch-profile https`. Clubs uses HTTPS 7101 and Events HTTPS 7102. Do not bypass certificate validation. HTTP profiles are for local development verification; deployment TLS must be configured separately.
 
@@ -37,15 +37,15 @@ Clubs.Api  -> Clubs.Data  -> Clubs.Domain
 Events.Api -> Events.Data -> Events.Domain
 ```
 
-Each API also references its own Domain directly. Domain projects have no packages or speculative entities yet. Data projects contain EF Core contexts; they have no web-host or cross-service references. The contexts reserve `clubs` and `events` schemas and place their migration history in the same owned schema.
+Each API also references its own Domain directly. Domain projects have no package dependencies. Clubs.Domain owns the Club entity; Events.Domain has no entities yet. Data projects contain EF Core contexts; they have no web-host or cross-service references. The contexts reserve `clubs` and `events` schemas and place their migration history in the same owned schema.
 
 Configure `ConnectionStrings__ClubsDb` and `ConnectionStrings__EventsDb` through local environment variables or another secret provider before database-backed operations are introduced. No connection values are committed. Missing/blank configuration fails clearly when the corresponding context is resolved, while `/health` remains available. There is no database fallback, startup schema creation, migration execution, or automatic seed.
 
-Contexts currently have no entities and no migrations. Do not interpret a successful model/configuration test as proof of PostgreSQL connectivity, persistence, permissions, or TLS. Generate meaningful migrations with the first entities in their owning Data projects and verify them against an isolated PostgreSQL database. Production/Supabase connections must validate database TLS certificates.
+Clubs has a generated initial migration for its Club entity; Events still has no entities or migrations. Do not interpret a successful model/configuration test as proof of PostgreSQL connectivity, persistence, permissions, or TLS. Review/apply migrations explicitly and verify them against isolated PostgreSQL. Production/Supabase connections must validate database TLS certificates.
 
 ## Verification scope
 
-The foundation integration suites cover anonymous liveness, route/verb isolation, context configuration and owned schemas without opening a database connection. Existing Feedback tests remain separate. Unit-test projects will be introduced with real domain rules rather than empty test suites.
+The foundation integration suites cover anonymous liveness, route/verb isolation, context configuration and owned schemas without opening a database connection. Existing Feedback tests remain separate. Clubs.UnitTests now covers real domain rules; Events unit tests will follow its first domain rules.
 
 Local authentication and operation-specific authorization are documented in the security checkpoint. Before business routes are exposed, the team must still agree organizer identity/ownership, service-to-service credentials, and the published-event contract used by Registration. Shared React/login integration must coordinate with Dylan's existing work.
 

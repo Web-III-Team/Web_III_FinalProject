@@ -9,8 +9,9 @@ Felipe's [Club Registry and Event Planning foundation](docs/clubs-events-setup.m
 adds separate Domain/Data/Api projects and independently runnable health endpoints
 for Clubs (5101) and Events (5102), tracked in [issue #23](https://github.com/Web-III-Team/Web_III_FinalProject/issues/23).
 These hosts provide liveness and [bearer-token policy checks](docs/clubs-events-security.md).
-Business features, live provider integration, database migrations/persistence,
-and React integration remain future checkpoints.
+Club Registry now includes [create/retrieve operations and a generated EF migration](docs/clubs-create-read.md).
+Live provider/database verification, the remaining business features, and React integration
+remain future checkpoints.
 
 The Feedback API and test project are set up for
 [issue #1](https://github.com/Web-III-Team/Web_III_FinalProject/issues/1).

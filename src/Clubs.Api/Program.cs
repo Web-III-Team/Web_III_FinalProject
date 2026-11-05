@@ -1,8 +1,12 @@
 using Clubs.Api.Contracts;
 using Clubs.Api.Security;
+using Clubs.Api.Application;
+using Clubs.Api.Endpoints;
 using Clubs.Data.Context;
+using Clubs.Data.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi;
+using Npgsql;
 
 namespace Clubs.Api;
 
@@ -14,6 +18,24 @@ public partial class Program
     {
         var builder = WebApplication.CreateBuilder(args);
         builder.Services.AddApiSecurity();
+        builder.Services.AddScoped<IClubRepository>(services =>
+        {
+            var connectionString = services.GetRequiredService<IConfiguration>().GetConnectionString("ClubsDb");
+            if (string.IsNullOrWhiteSpace(connectionString))
+                throw new ClubStorageUnavailableException("Clubs persistence is not configured.");
+            NpgsqlConnectionStringBuilder settings;
+            try { settings = new NpgsqlConnectionStringBuilder(connectionString); }
+            catch (ArgumentException)
+            {
+                throw new ClubStorageUnavailableException("Clubs persistence configuration is invalid.");
+            }
+            var environment = services.GetRequiredService<IHostEnvironment>();
+            if (!environment.IsDevelopment() && !environment.IsEnvironment("Testing") && settings.SslMode != SslMode.VerifyFull)
+                throw new ClubStorageUnavailableException("Clubs persistence requires validated TLS.");
+            return new EfClubRepository(services.GetRequiredService<ClubsDbContext>());
+        });
+        builder.Services.AddScoped<Func<IClubRepository>>(services => () => services.GetRequiredService<IClubRepository>());
+        builder.Services.AddScoped<ClubService>();
 
         // Configure lazily: liveness does not require a database connection.
         builder.Services.AddDbContext<ClubsDbContext>(options =>
@@ -35,7 +57,7 @@ public partial class Program
             {
                 Title = "Clubs API",
                 Version = "v1",
-                Description = "Local security checkpoint: liveness and policy checks. Business endpoints are not implemented."
+                Description = "Club Registry: create and retrieve persisted clubs, with protected role policies."
             });
             options.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
             {
@@ -76,6 +98,7 @@ public partial class Program
             .WithName("CheckClubsWriteAccess")
             .WithSummary("Checks club administration permission without changing business data.");
 
+        app.MapClubEndpoints();
         app.Run();
     }
 }

@@ -1,3 +1,4 @@
+using Clubs.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 
 namespace Clubs.Data.Context;
@@ -9,6 +10,9 @@ public sealed class ClubsDbContext : DbContext
     public ClubsDbContext(DbContextOptions<ClubsDbContext> options) : base(options)
     {
     }
+
+    /// <summary>Clubs owned exclusively by Club Registry.</summary>
+    public DbSet<Club> Clubs => Set<Club>();
 
     /// <inheritdoc />
     protected override void OnModelCreating(ModelBuilder modelBuilder)
