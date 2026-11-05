@@ -1,8 +1,18 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/Attendance.Api/Attendance.Api.csproj" />
+    <Project Path="src/Attendance.Data/Attendance.Data.csproj" />
+    <Project Path="src/Attendance.Domain/Attendance.Domain.csproj" />
     <Project Path="src/Feedback.Api/Feedback.Api.csproj" />
+    <Project Path="src/Registration.Api/Registration.Api.csproj" />
+    <Project Path="src/Registration.Data/Registration.Data.csproj" />
+    <Project Path="src/Registration.Domain/Registration.Domain.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Attendance.IntegrationTests/Attendance.IntegrationTests.csproj" />
+    <Project Path="tests/Attendance.UnitTests/Attendance.UnitTests.csproj" />
     <Project Path="tests/Feedback.Api.Tests/Feedback.Api.Tests.csproj" />
+    <Project Path="tests/Registration.IntegrationTests/Registration.IntegrationTests.csproj" />
+    <Project Path="tests/Registration.UnitTests/Registration.UnitTests.csproj" />
   </Folder>
 </Solution>
