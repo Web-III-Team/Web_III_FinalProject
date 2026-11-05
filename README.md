@@ -5,6 +5,35 @@ John Abbott Club Events: six planned services described in
 
 ## Current implementation
 
+### Milestone 3: Registration and Attendance foundation
+
+Dylan's services now have separate Domain, Data, and API projects, plus a React/TypeScript client in `src/ClubEvents.Client`. Only public process-health endpoints are implemented; registration, check-in, authentication, entities, and database migrations are still upcoming. EF Core contexts own separate schemas and migration-history tables, but no database connection is made during startup.
+
+After the build commands below, start each API in its own terminal:
+
+```sh
+dotnet run --project src/Registration.Api --no-build --no-restore --launch-profile http
+dotnet run --project src/Attendance.Api --no-build --no-restore --launch-profile http
+```
+
+Health URLs: `http://localhost:5104/health` and `http://localhost:5105/health`. Each runs with the other service stopped. Health confirms the process is running, not database readiness.
+
+Start the client with Node.js 24 (verified with 24.13.0):
+
+```sh
+cd src/ClubEvents.Client
+npm ci
+npm run dev
+```
+
+Open `http://localhost:5175`. Navigation shows each service's connected/unavailable state and a retry button. Run `npm run build` for the production build. Optional `.env.local` values are documented in `.env.example`; Vite variables are public and must never contain secrets. Both APIs allow the exact local client origin only in Development. Configure `Client__AllowedOrigins__0` explicitly for another origin.
+
+Future persistence operations and design-time factories read `ConnectionStrings__Registration` or `ConnectionStrings__Attendance` from the environment. Use service-specific restricted database users and validated TLS for Supabase. Do not commit values. Missing settings cause an actionable exception when persistence is resolved. There are no entity mappings or migrations to apply yet, and live PostgreSQL is unverified.
+
+Foundation verification: clean build; 16 new integration tests passed (52 total passed, four existing Feedback database tests skipped); React build and both online/offline browser states verified. The two new unit-test projects are scaffolds with no tests yet. See [full validation and remaining gates](docs/sprints/milestone-3-dylan/foundation-validation.md).
+
+### Existing Feedback demonstration
+
 The Feedback API and test project are set up for
 [issue #1](https://github.com/Web-III-Team/Web_III_FinalProject/issues/1).
 Issue #1 now targets a small, development-only demonstration of the AI-assisted
