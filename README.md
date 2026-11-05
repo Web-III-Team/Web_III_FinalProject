@@ -7,7 +7,9 @@ John Abbott Club Events: six planned services described in
 
 ### Milestone 3: Registration and Attendance foundation
 
-Dylan's services now have separate Domain, Data, and API projects, plus a React/TypeScript client in `src/ClubEvents.Client`. Only public process-health endpoints are implemented; registration, check-in, authentication, entities, and database migrations are still upcoming. EF Core contexts own separate schemas and migration-history tables, but no database connection is made during startup.
+Dylan's services now have separate Domain, Data, and API projects, plus a React/TypeScript client in `src/ClubEvents.Client`. Public process-health endpoints and protected caller-access endpoints are implemented. Registration, check-in, entities, and database migrations are still upcoming. EF Core contexts own separate schemas and migration-history tables, but no database connection is made during startup.
+
+Authentication uses configurable JWT bearer validation and named role policies. No Supabase project exists yet: blank settings deny protected access and the client shows sign-in setup pending. Test-provider keys exist only in automated tests. See [security setup and verification](docs/sprints/milestone-3-dylan/security-setup.md) for fill-in-later settings, PKCE login wiring, permission mapping and remaining live checks. Latest suite: 106 passed, zero failed, four existing database tests skipped.
 
 After the build commands below, start each API in its own terminal:
 

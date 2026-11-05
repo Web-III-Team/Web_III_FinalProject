@@ -1,6 +1,7 @@
 # Draft API contracts and security decisions
 
 Status: proposal for Gate 1; not an implemented or team-approved contract.
+Security checkpoint: /health and /access are implemented. Business endpoints below remain proposals. Named operation permissions now use validated top-level user_role claims, not provider-issued scopes; see [exact policy mapping and setup](security-setup.md). Role checks do not replace future record ownership/event authorization.
 Owner: Dylan. Coordinate Event Planning with Felipe and Feedback consumers with Jaden.
 
 ## Boundaries
