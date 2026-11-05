@@ -16,6 +16,8 @@ Event Planning adds [create/read/edit draft contracts](docs/events-drafts.md),
 with ownership checks, Club Registry HTTP eligibility and versioned edits.
 Its [publication and cancellation operations](docs/events-lifecycle.md) enforce
 eligibility rechecks and atomic state transitions.
+Felipe's [React workspace](docs/clubs-events-client.md) provides club/event forms
+and Google/Microsoft PKCE sign-in wiring; live provider/database verification remains pending.
 Live provider/database verification, the remaining business features, and React integration
 remain future checkpoints.
 
