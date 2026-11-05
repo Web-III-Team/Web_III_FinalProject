@@ -13,7 +13,7 @@ Branch: `feature/milestone-3-layered-service-development`. Scope: Dylan's Regist
 - Registration unit: 2 passed; integration: 42 passed.
 - Attendance unit: 2 passed; integration: 37 passed.
 - Registration and Attendance API builds: zero warnings/errors. Client TypeScript and Vite build: passed. Vite reports a non-blocking bundle-size warning.
-- A whole-solution build did not return within the check window; the targeted service builds completed. The automated tests ran successfully outside the restricted sandbox.
+- Whole-solution build: succeeded with zero warnings/errors. The automated tests ran successfully outside the restricted sandbox.
 
 ## Integration before a pull request is considered ready
 
