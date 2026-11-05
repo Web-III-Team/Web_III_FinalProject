@@ -9,9 +9,16 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddServiceSecurity(builder.Configuration);
 builder.Services.AddHttpClient("EventPlanning", c => c.Timeout = TimeSpan.FromSeconds(5));
 builder.Services.AddScoped<RegistrationSettingsService>();
+builder.Services.AddSingleton(TimeProvider.System);
+builder.Services.AddScoped<EventRegistrationService>();
 if (builder.Environment.IsDevelopment() && builder.Configuration.GetValue<bool>("Registration:UseInMemory"))
+{
     builder.Services.AddSingleton<IRegistrationSettingsRepository, InMemoryRegistrationSettingsRepository>();
+    builder.Services.AddSingleton<IEventRegistrationRepository, InMemoryEventRegistrationRepository>();
+}
 else builder.Services.AddScoped<IRegistrationSettingsRepository, EfRegistrationSettingsRepository>();
+if (!(builder.Environment.IsDevelopment() && builder.Configuration.GetValue<bool>("Registration:UseInMemory")))
+    builder.Services.AddScoped<IEventRegistrationRepository, EfEventRegistrationRepository>();
 
 // The context is resolved only for persistence operations. Startup never migrates or connects.
 builder.Services.AddDbContext<RegistrationDbContext>(options =>
@@ -56,6 +63,32 @@ app.MapGet("/registration-events/{eventId:guid}", async (Guid eventId,
     return result is null ? Results.NotFound(new Registration.Api.Contracts.ApiErrorResponse(
         404, "Registration settings not found.", "registration_settings_not_found")) : Results.Ok(result);
 }).RequireAuthorization("registration.read");
+
+app.MapPost("/registrations", async (Registration.Api.Contracts.RegisterForEventRequest request,
+    System.Security.Claims.ClaimsPrincipal user, EventRegistrationService service, CancellationToken ct) =>
+{
+    var result = await service.RegisterAsync(request.EventId, Guid.Parse(user.FindFirst("sub")!.Value), ct);
+    return result.Error is { } error ? Results.Json(error, statusCode: error.Status)
+        : Results.Created($"/registrations/{result.Value!.Id}", result.Value);
+}).RequireAuthorization("registration.write");
+
+app.MapGet("/registrations/{id:guid}", async (Guid id, System.Security.Claims.ClaimsPrincipal user,
+    EventRegistrationService service, CancellationToken ct) =>
+{
+    var result = await service.GetAsync(id, ct);
+    if (result is null) return Results.NotFound(new Registration.Api.Contracts.ApiErrorResponse(
+        404, "Registration not found.", "registration_not_found"));
+    var own = result.StudentId.ToString() == user.FindFirst("sub")!.Value;
+    var staff = user.HasClaim("user_role", "staff") || user.HasClaim("user_role", "organizer");
+    return own || staff ? Results.Ok(result) : Results.Forbid();
+}).RequireAuthorization("registration.read");
+
+app.MapPost("/registrations/{id:guid}/cancel", async (Guid id,
+    System.Security.Claims.ClaimsPrincipal user, EventRegistrationService service, CancellationToken ct) =>
+{
+    var result = await service.CancelAsync(id, Guid.Parse(user.FindFirst("sub")!.Value), ct);
+    return result.Error is { } error ? Results.Json(error, statusCode: error.Status) : Results.Ok(result.Value);
+}).RequireAuthorization("registration.write");
 
 app.Run();
 
