@@ -10,22 +10,47 @@ using Venues.Domain.Services;
 var builder = WebApplication.CreateBuilder(args);
 
 // ── Authentication & Authorization ────────────────────────────────────────────
-var authority = builder.Configuration["Auth:Authority"] ?? string.Empty;
-var audience  = builder.Configuration["Auth:Audience"]  ?? "authenticated";
+var authority = builder.Configuration["Auth:Authority"]?.Trim().TrimEnd('/') ?? string.Empty;
+var audience  = builder.Configuration["Auth:Audience"]?.Trim()               ?? "authenticated";
+var configured = Uri.TryCreate(authority, UriKind.Absolute, out var authorityUri)
+    && authorityUri.Scheme == Uri.UriSchemeHttps
+    && !string.IsNullOrWhiteSpace(audience);
 
 builder.Services.AddAuthentication("Bearer")
     .AddJwtBearer("Bearer", options =>
     {
-        options.Authority = authority;
-        options.Audience  = audience;
-        options.RequireHttpsMetadata = !builder.Environment.IsDevelopment();
+        options.MapInboundClaims      = false;
+        options.IncludeErrorDetails   = false;
+        options.RequireHttpsMetadata  = true;
         options.TokenValidationParameters = new()
         {
             ValidateIssuer           = true,
             ValidateAudience         = true,
             ValidateLifetime         = true,
             ValidateIssuerSigningKey = true,
+            RequireSignedTokens      = true,
+            RequireExpirationTime    = true,
+            ClockSkew                = TimeSpan.FromSeconds(30),
+            NameClaimType            = "sub",
+            RoleClaimType            = "user_role",
         };
+        if (configured)
+        {
+            options.Authority = authority;
+            options.Audience  = audience;
+        }
+        else
+        {
+            // Fail every protected request explicitly when provider is unconfigured.
+            options.Events = new Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents
+            {
+                OnMessageReceived = ctx =>
+                {
+                    ctx.Fail("Authentication provider is not configured.");
+                    return Task.CompletedTask;
+                }
+            };
+        }
     });
 
 builder.Services.AddAuthorizationBuilder()

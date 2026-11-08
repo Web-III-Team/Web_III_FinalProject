@@ -29,7 +29,9 @@ public sealed class AuthenticatedWebApplicationFactory : WebApplicationFactory<P
             // Override JWT validation to use our self-signed test key
             services.PostConfigure<JwtBearerOptions>(JwtBearerDefaults.AuthenticationScheme, options =>
             {
-                options.Authority = null; // disable OIDC discovery
+                options.Authority             = null;  // disable OIDC discovery
+                options.RequireHttpsMetadata  = false; // test host uses HTTP
+                options.Events                = null;  // clear any fail-fast handler set when Authority is blank
                 options.TokenValidationParameters = new TokenValidationParameters
                 {
                     ValidateIssuer           = true,
@@ -38,7 +40,11 @@ public sealed class AuthenticatedWebApplicationFactory : WebApplicationFactory<P
                     ValidAudience            = TestJwtFactory.Audience,
                     ValidateLifetime         = true,
                     ValidateIssuerSigningKey = true,
+                    RequireSignedTokens      = true,
+                    RequireExpirationTime    = true,
                     IssuerSigningKey         = TestJwtFactory.PublicKey,
+                    NameClaimType            = "sub",
+                    RoleClaimType            = "user_role",
                 };
             });
         });
