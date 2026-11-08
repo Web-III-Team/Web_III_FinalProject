@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react';
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, NavLink, Navigate } from 'react-router-dom';
 import { supabase } from './api/supabaseClient';
-import { LoginButton } from './components/LoginButton';
+import { LoginPage } from './pages/LoginPage';
 import { RoomsPage } from './pages/RoomsPage';
 import { BookingFormPage } from './pages/BookingFormPage';
 import { BookingDetailPage } from './pages/BookingDetailPage';
 import type { Session } from '@supabase/supabase-js';
+import './styles.css';
 
 export default function App() {
   const [session, setSession] = useState<Session | null>(null);
@@ -20,31 +21,73 @@ export default function App() {
     return () => subscription.unsubscribe();
   }, []);
 
-  if (loading) return <p>Loading…</p>;
+  if (loading) {
+    return (
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100vh' }}>
+        <div className="loading"><div className="spinner" />Loading…</div>
+      </div>
+    );
+  }
 
   return (
     <BrowserRouter>
-      <header style={{ padding: '0.75rem 1.5rem', borderBottom: '1px solid #ddd', display: 'flex', alignItems: 'center', gap: '1rem' }}>
-        <strong>Venue Booking</strong>
-        <Link to="/">Rooms</Link>
-        {session
-          ? <button onClick={() => supabase.auth.signOut()} style={{ marginLeft: 'auto' }}>Sign Out</button>
-          : <div style={{ marginLeft: 'auto' }}><LoginButton /></div>}
-      </header>
-      <main style={{ padding: '1.5rem' }}>
-        {!session ? (
-          <div>
-            <p>Please sign in to view rooms and manage bookings.</p>
-            <LoginButton />
-          </div>
-        ) : (
+      <div className="app-shell">
+        {/* Top bar */}
+        <header className="topbar">
+          <span className="topbar-logo">JAC Club Events</span>
+          <span className="topbar-service">/ Venue Booking</span>
+          <span className="topbar-spacer" />
+          {session && (
+            <div className="topbar-user">
+              <span>{session.user.email}</span>
+              <button
+                className="btn btn-ghost"
+                style={{ color: 'rgba(255,255,255,0.7)', borderColor: 'rgba(255,255,255,0.2)', padding: '0.3rem 0.75rem', fontSize: '0.8rem' }}
+                onClick={() => supabase.auth.signOut()}
+              >
+                Sign out
+              </button>
+            </div>
+          )}
+        </header>
+
+        {/* Sidebar nav */}
+        <nav className="sidebar">
+          {session ? (
+            <>
+              <div className="nav-label">Venues</div>
+              <NavLink to="/rooms" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
+                Rooms
+              </NavLink>
+              <NavLink to="/book" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
+                New booking
+              </NavLink>
+            </>
+          ) : (
+            <div className="nav-label" style={{ marginTop: '1rem' }}>Not signed in</div>
+          )}
+        </nav>
+
+        {/* Main content */}
+        <main className="main-content">
           <Routes>
-            <Route path="/"               element={<RoomsPage />} />
-            <Route path="/book"           element={<BookingFormPage />} />
-            <Route path="/bookings/:id"   element={<BookingDetailPage />} />
+            {!session ? (
+              <>
+                <Route path="/login" element={<LoginPage />} />
+                <Route path="*" element={<Navigate to="/login" replace />} />
+              </>
+            ) : (
+              <>
+                <Route path="/"              element={<Navigate to="/rooms" replace />} />
+                <Route path="/rooms"         element={<RoomsPage />} />
+                <Route path="/book"          element={<BookingFormPage />} />
+                <Route path="/bookings/:id"  element={<BookingDetailPage />} />
+                <Route path="*"              element={<Navigate to="/rooms" replace />} />
+              </>
+            )}
           </Routes>
-        )}
-      </main>
+        </main>
+      </div>
     </BrowserRouter>
   );
 }
