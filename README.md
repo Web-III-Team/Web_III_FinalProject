@@ -5,6 +5,26 @@ John Abbott Club Events: six planned services described in
 
 ## Current implementation
 
+### Milestone 3: Registration and Attendance
+
+Dylan's Registration and Attendance work uses separate Domain, Data, and API projects with a React/TypeScript client in `src/ClubEvents.Client`. Registration now supports event settings, sign-up, and cancellation. Attendance business operations arrive in the stacked follow-up PR. Authentication uses validated bearer tokens and named role policies. See [the sprint record](docs/sprints/milestone-3-dylan/README.md) for agents, skills, stories, validation, and remaining integration gates.
+Felipe's [Club Registry and Event Planning foundation](docs/clubs-events-setup.md)
+adds separate Domain/Data/Api projects and independently runnable health endpoints
+for Clubs (5101) and Events (5102), tracked in [issue #23](https://github.com/Web-III-Team/Web_III_FinalProject/issues/23).
+These hosts provide liveness and [bearer-token policy checks](docs/clubs-events-security.md).
+Club Registry now includes [create/retrieve operations and a generated EF migration](docs/clubs-create-read.md).
+Its [management contracts](docs/clubs-organizers-status.md) add organizer assignments,
+active/inactive status and eligibility lookup for Event Planning.
+Event Planning adds [create/read/edit draft contracts](docs/events-drafts.md),
+with ownership checks, Club Registry HTTP eligibility and versioned edits.
+Its [publication and cancellation operations](docs/events-lifecycle.md) enforce
+eligibility rechecks and atomic state transitions.
+Felipe's [React workspace](docs/clubs-events-client.md) provides club/event forms
+and Google/Microsoft PKCE sign-in wiring; live provider/database verification remains pending.
+Live provider/database verification, the remaining business features, and React integration
+remain future checkpoints.
+
+
 The Feedback API and test project are set up for
 [issue #1](https://github.com/Web-III-Team/Web_III_FinalProject/issues/1).
 Issue #1 now targets a small, development-only demonstration of the AI-assisted
