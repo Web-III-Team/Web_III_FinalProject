@@ -45,3 +45,7 @@ peer-review and deployment gates remain applicable; merging is not a claim of
 production readiness. The old Feedback demo is preserved historical scope,
 not an extra service or a database-failure fallback. Earlier milestone and
 fresh-session review records remain historical records, not new validation results.
+
+## Review-process correction
+
+This integration was pushed directly to Milestone3 at the user's request. It did not follow the assignment's required pre-merge peer-approval sequence. Dylan subsequently reported broad team security review; this is a reported team attestation, not a recorded pre-merge PR approval. See [the team review and security record](milestone-3-team-review.md) for evidence and outstanding formal signoff.

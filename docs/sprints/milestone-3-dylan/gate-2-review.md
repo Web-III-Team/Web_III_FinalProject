@@ -9,3 +9,7 @@ Date recorded: November 5, 2026. Reviewer: Dylan Massouras (service owner). Scop
 **Still unverified:** The hosted database migrations have not been applied; Web3Proj had no application users at the last project check; a real Supabase login and browser-to-API flow have not been verified; and Felipe's Event Planning contract has not been tested live. These remain acceptance/integration work and are not claimed as passed by this Gate 2 record.
 
 Gate 3 requires a different teammate's PR review and approval, including reviewer name, date, and PR link. This record does not provide peer signoff.
+
+## November 9 follow-up
+
+Dylan reported that all teammates broadly reviewed security. See [the team review record](../../milestone-3-team-review.md). This adds a reported team attestation; it does not backdate peer approval or certify unverified security checks.

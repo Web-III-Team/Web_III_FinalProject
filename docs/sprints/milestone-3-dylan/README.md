@@ -1,7 +1,7 @@
 # Milestone 3 sprint draft — Dylan
 
 Scope: Registration and Attendance only. Owner: Dylan.
-Status: published GitHub issue backlog and implemented local service flows. Dylan's [Gate 2 review](gate-2-review.md) is recorded; live integration and teammate approval remain pending. See [published issue index](published-backlog.md). GitHub Projects board setup is still outstanding.
+Status: published GitHub issue backlog and implemented local service flows. Dylan's [Gate 2 review](gate-2-review.md) is recorded; live integration and formal teammate PR-approval evidence remain pending. Dylan reports broad team security review; see [the attestation and merge exception](../../milestone-3-team-review.md). See [published issue index](published-backlog.md). GitHub Projects board setup is still outstanding.
 Branch: `feature/milestone-3-layered-service-development`, created from local `main`.
 
 ## Epic M3-DYLAN — GitHub #16
@@ -34,8 +34,7 @@ Review [proposed contracts and unresolved decisions](contracts.md) at Gate 1. Sp
 - [ ] React build and key success/error interactions verified.
 - [ ] Local human diff/security review plus read-only agent review; critical findings resolved.
 - [ ] Another teammate approves the PR; record name/date and evidence, never invented signoff.
-- [ ] Contribution to the team's 2–3 page architecture/reflection report under Docs, including security flow, policy mapping, allocation and agent corrections.
+- [x] Team architecture/reflection report completed with all three owners; see [report](../../architecture-reflection.md).
 - [ ] Repository, published board/export, implementation PRs, and milestone PR linked.
 
-The assignment requires an Azure DevOps milestone PR targeting the integration branch, with work-item link, milestone title, change summary, validation and human signoff. Keep the milestone branch after merge and submit the PR link on Lea. GitHub tracking is allowed; GitHub-only PR submission needs instructor confirmation. Publication is recorded in published-backlog.md. No branch push or PR creation has been performed.
-
+The assignment requires an Azure DevOps milestone PR targeting the integration branch, with work-item link, milestone title, change summary, validation and human signoff. Keep the milestone branch after merge and submit the PR link on Lea. GitHub tracking is allowed; GitHub-only PR submission needs instructor confirmation. Publication is recorded in published-backlog.md. Implementation PR #30 merged; #31 was closed as redundant. The November 9 integration was pushed directly to Milestone3; the review record documents that process deviation.

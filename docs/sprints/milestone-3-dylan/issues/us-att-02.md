@@ -1,6 +1,6 @@
 # Draft issue: Check in a registered attendee
 
-Local ID: US-ATT-02. Status: Published, open, not started.
+Local ID: US-ATT-02. Status: Implemented and merged; live integration and formal peer-signoff evidence remain pending (updated November 9, 2026).
 Owner: Dylan. Parent: #16. Published issue: [#20](https://github.com/Web-III-Team/Web_III_FinalProject/issues/20).
 User story and acceptance criteria: [story](../user-stories/us-att-02.md).
 Dependencies: M3-DYLAN-01, M3-DYLAN-02; US-ATT-01 and agreed Registration eligibility contract.
@@ -13,7 +13,7 @@ Dependencies: M3-DYLAN-01, M3-DYLAN-02; US-ATT-01 and agreed Registration eligib
 - [ ] US-ATT-02-T4: Frontend: implement staff check-in form and attendance result. Estimate: 2–4 hours.
 - [ ] US-ATT-02-T5: Tests: cover wrong event, cancelled registration, outage/no write, concurrent duplicate check-in and close race. Estimate: 2–4 hours.
 
-## R-PIV and human gate record
+## Original planning checklist and gate placeholders
 
 - Research: pending; record existing code, constraints, and dependency contracts.
 - File-by-file plan: pending; Domain -> Data -> API -> frontend -> tests.
@@ -25,3 +25,7 @@ Dependencies: M3-DYLAN-01, M3-DYLAN-02; US-ATT-01 and agreed Registration eligib
 - Gate 3 other teammate approval: pending (reviewer/date/PR URL).
 
 Done only after all linked acceptance criteria and tasks pass, evidence is attached, and another teammate approves the PR.
+
+## Current implementation and review evidence — November 9
+
+The feature is implemented and merged into Milestone3 via PR #30; PR #31 was closed as redundant. See [service readiness](../service-readiness.md) for implemented backend/frontend behavior and [combined validation](../../../milestone-3-integration.md) for 436 backend tests passed, 16 skipped, and 45 client tests passed. The original unchecked task/gate entries are not a claim that code is absent: full task acceptance, live database/identity-provider verification and formal peer signoff remain distinct from implementation. Dylan's local review is recorded in [Gate 2](../gate-2-review.md). His later broad team security-review attestation and the direct-merge process exception are recorded in [the team review](../../../milestone-3-team-review.md). No missing plan approval or individual signature has been invented.
