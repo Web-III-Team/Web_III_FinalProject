@@ -1,51 +1,24 @@
--- Run explicitly as the Feedback schema owner/deployment administrator.
--- Requires CREATE on the database and CREATEROLE for the initial reader role.
--- Repeatable setup for a fresh service, not a migration of incompatible tables.
-BEGIN;
-
-DO $$
-BEGIN
-    IF NOT EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'feedback_reader') THEN
-        CREATE ROLE feedback_reader NOLOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE
-            NOREPLICATION NOBYPASSRLS;
-    END IF;
-END $$;
+-- Event Feedback Service — Supabase PostgreSQL schema
+-- Run this in the Supabase SQL Editor for your project.
+-- Schema is isolated to 'feedback'; no cross-service foreign keys.
 
 CREATE SCHEMA IF NOT EXISTS feedback;
-REVOKE ALL ON SCHEMA feedback FROM PUBLIC;
-REVOKE ALL ON SCHEMA feedback FROM feedback_reader;
 
-CREATE TABLE IF NOT EXISTS feedback.submission (
-    id uuid PRIMARY KEY CHECK (id <> '00000000-0000-0000-0000-000000000000'::uuid),
-    event_id uuid NOT NULL CHECK (event_id <> '00000000-0000-0000-0000-000000000000'::uuid),
-    attendance_id uuid NOT NULL UNIQUE CHECK (attendance_id <> '00000000-0000-0000-0000-000000000000'::uuid),
-    rating integer NOT NULL CHECK (rating BETWEEN 1 AND 5),
-    comment text NULL CHECK (char_length(comment) <= 1000),
-    submitted_at timestamptz NOT NULL DEFAULT CURRENT_TIMESTAMP
+-- ── Feedback Submissions ──────────────────────────────────────────────────────
+CREATE TABLE IF NOT EXISTS feedback.feedback_submissions (
+    id              UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    event_id        UUID NOT NULL,          -- reference only, no FK to events service
+    attendance_id   UUID NOT NULL UNIQUE,   -- one submission per attendance record
+    rating          INTEGER NOT NULL CHECK (rating BETWEEN 1 AND 5),
+    comment         VARCHAR(1000),
+    submitted_at    TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
-CREATE INDEX IF NOT EXISTS ix_submission_event_id ON feedback.submission (event_id);
+CREATE INDEX IF NOT EXISTS idx_feedback_event
+    ON feedback.feedback_submissions (event_id);
 
-REVOKE ALL ON ALL TABLES IN SCHEMA feedback FROM PUBLIC, feedback_reader;
-REVOKE ALL ON ALL SEQUENCES IN SCHEMA feedback FROM PUBLIC, feedback_reader;
-ALTER DEFAULT PRIVILEGES IN SCHEMA feedback REVOKE ALL ON TABLES FROM PUBLIC;
-ALTER DEFAULT PRIVILEGES IN SCHEMA feedback REVOKE ALL ON SEQUENCES FROM PUBLIC;
+-- ── Row Level Security ────────────────────────────────────────────────────────
+ALTER TABLE feedback.feedback_submissions ENABLE ROW LEVEL SECURITY;
 
--- Remove common Supabase API-role grants if present; this schema is accessed by SQL only.
-DO $$
-DECLARE api_role text;
-BEGIN
-    FOREACH api_role IN ARRAY ARRAY['anon', 'authenticated', 'service_role'] LOOP
-        IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = api_role) THEN
-            EXECUTE format('REVOKE ALL ON SCHEMA feedback FROM %I', api_role);
-            EXECUTE format('REVOKE ALL ON ALL TABLES IN SCHEMA feedback FROM %I', api_role);
-            EXECUTE format('REVOKE ALL ON ALL SEQUENCES IN SCHEMA feedback FROM %I', api_role);
-            EXECUTE format('ALTER DEFAULT PRIVILEGES IN SCHEMA feedback REVOKE ALL ON TABLES FROM %I', api_role);
-            EXECUTE format('ALTER DEFAULT PRIVILEGES IN SCHEMA feedback REVOKE ALL ON SEQUENCES FROM %I', api_role);
-        END IF;
-    END LOOP;
-END $$;
-
-GRANT USAGE ON SCHEMA feedback TO feedback_reader;
-GRANT SELECT ON feedback.submission TO feedback_reader;
-COMMIT;
+CREATE POLICY "service_role_all_feedback"
+    ON feedback.feedback_submissions FOR ALL TO service_role USING (true) WITH CHECK (true);
