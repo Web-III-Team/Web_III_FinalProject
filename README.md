@@ -2,14 +2,22 @@
 
 Six microservices for managing club events at John Abbott College.
 
-## Milestone 3 Services (Jaden Mayoff)
+## Milestone 3 Services
+
+### Jaden Mayoff
 
 | Service | Port | Branch | PR |
 |---|---|---|---|
 | **Venue Booking** | 5103 (HTTPS) | `jaden/venue-booking` | [#5](https://github.com/Web-III-Team/Web_III_FinalProject/pull/5) |
 | **Event Feedback** | 5106 (HTTPS) | `jaden/event-feedback` | [#6](https://github.com/Web-III-Team/Web_III_FinalProject/pull/6) |
 
-Both services target the `Milestone3` branch.
+### Dylan
+
+Dylan's Registration and Attendance work uses separate Domain, Data, and API projects with a React/TypeScript client in `src/ClubEvents.Client`. Registration supports event settings, sign-up, and cancellation. Attendance business operations are in the stacked follow-up PR. Authentication uses validated bearer tokens and named role policies. See [the sprint record](docs/sprints/milestone-3-dylan/README.md) for agents, skills, stories, validation, and remaining integration gates.
+
+### Felipe
+
+Felipe's [Club Registry and Event Planning foundation](docs/clubs-events-setup.md) adds separate Domain/Data/Api projects and independently runnable health endpoints for Clubs (5101) and Events (5102). Club Registry includes create/retrieve operations and a generated EF migration, plus [management contracts](docs/clubs-organizers-status.md) for organizer assignments, active/inactive status, and eligibility lookup for Event Planning. Event Planning adds [create/read/edit draft contracts](docs/events-drafts.md) with ownership checks, Club Registry HTTP eligibility and versioned edits, plus [publication and cancellation operations](docs/events-lifecycle.md). Felipe's [React workspace](docs/clubs-events-client.md) provides club/event forms and Google/Microsoft PKCE sign-in wiring.
 
 ---
 
@@ -23,7 +31,7 @@ Both services target the `Milestone3` branch.
 
 ## Quick Start — Development (In-Memory, No Database Needed)
 
-Both services ship with an in-memory repository mode that requires no database connection.
+Both of Jaden's services ship with an in-memory repository mode that requires no database connection.
 
 ### 1. Clone and restore
 
@@ -59,25 +67,21 @@ In-memory mode is on by default (`Feedback:UseInMemory: true` in `appsettings.De
 
 ### 4. Run the React Clients
 
-**Venues Client (port 5173):**
-
 ```sh
+# Venue Booking client
 cd src/Venues.Client
-cp .env.example .env.local   # fill in VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY
+cp .env.local.example .env.local   # fill in VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY, VITE_API_URL
 npm install
 npm run dev
-```
+# → http://localhost:5173
 
-**Feedback Client (port 5174):**
-
-```sh
+# Event Feedback client
 cd src/Feedback.Client
-cp .env.example .env.local   # fill in VITE_FEEDBACK_API_URL, VITE_SUPABASE_URL, VITE_SUPABASE_ANON_KEY
+cp .env.local.example .env.local
 npm install
 npm run dev
+# → http://localhost:5174
 ```
-
-> **Note:** The public summary page (`/summary`) works without signing in. All other pages require a Supabase OAuth login (Google or Microsoft).
 
 ---
 
@@ -164,19 +168,49 @@ See [`docs/architecture-reflection.md`](docs/architecture-reflection.md) for a d
 ```
 ClubEvents.slnx
 ├── src/
-│   ├── Feedback.Domain/      # Domain entities, interfaces
-│   ├── Feedback.Data/        # EF Core, repositories
+│   ├── Attendance.Api/       # Dylan — Attendance API
+│   ├── Attendance.Data/
+│   ├── Attendance.Domain/
+│   ├── Clubs.Api/            # Felipe — Club Registry API (port 5101)
+│   ├── Clubs.Data/
+│   ├── Clubs.Domain/
+│   ├── Events.Api/           # Felipe — Event Planning API (port 5102)
+│   ├── Events.Data/
+│   ├── Events.Domain/
+│   ├── Feedback.Domain/      # Jaden — Event Feedback
+│   ├── Feedback.Data/
 │   ├── Feedback.Api/         # Minimal API (port 5106)
 │   ├── Feedback.Client/      # React client (port 5174)
-│   ├── Venues.Domain/        # Domain entities, interfaces
-│   ├── Venues.Data/          # EF Core, repositories
+│   ├── Registration.Api/     # Dylan — Registration API
+│   ├── Registration.Data/
+│   ├── Registration.Domain/
+│   ├── Venues.Domain/        # Jaden — Venue Booking
+│   ├── Venues.Data/
 │   ├── Venues.Api/           # Minimal API (port 5103)
 │   └── Venues.Client/        # React client (port 5173)
 ├── tests/
-│   ├── Feedback.Api.Tests/   # Legacy integration tests
-│   ├── Feedback.UnitTests/   # Domain + repository + endpoint tests
-│   └── Venues.UnitTests/     # Domain + repository + endpoint tests
+│   ├── Attendance.IntegrationTests/
+│   ├── Attendance.UnitTests/
+│   ├── Clubs.IntegrationTests/
+│   ├── Clubs.UnitTests/
+│   ├── Events.IntegrationTests/
+│   ├── Events.UnitTests/
+│   ├── Feedback.Api.Tests/
+│   ├── Feedback.UnitTests/
+│   ├── Registration.IntegrationTests/
+│   ├── Registration.UnitTests/
+│   └── Venues.UnitTests/
 └── database/
     ├── feedback/             # schema.sql + README
     └── venues/               # schema.sql + README
 ```
+
+## Fictional sample data (Feedback.Api demo mode)
+
+`DevelopmentFeedbackRepository` implements `IFeedbackRepository` with fixed, nonpersistent records. It does not read or seed a database or call other services.
+
+| Event ID | Ratings | Count | Average | Counts for 1, 2, 3, 4, 5 |
+|---|---|---|---|---|
+| `11111111-1111-4111-8111-111111111111` | 5, 5, 3 | 3 | 13/3 | 0, 0, 1, 0, 2 |
+| `22222222-2222-4222-8222-222222222222` | 1 | 1 | 1 | 1, 0, 0, 0, 0 |
+| Any unknown valid UUID | none | 0 | null | 0, 0, 0, 0, 0 |

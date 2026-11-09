@@ -1,10 +1,35 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/Attendance.Api/Attendance.Api.csproj" />
+    <Project Path="src/Attendance.Data/Attendance.Data.csproj" />
+    <Project Path="src/Attendance.Domain/Attendance.Domain.csproj" />
+    <Project Path="src/Clubs.Api/Clubs.Api.csproj" />
+    <Project Path="src/Clubs.Data/Clubs.Data.csproj" />
+    <Project Path="src/Clubs.Domain/Clubs.Domain.csproj" />
+    <Project Path="src/Events.Api/Events.Api.csproj" />
+    <Project Path="src/Events.Data/Events.Data.csproj" />
+    <Project Path="src/Events.Domain/Events.Domain.csproj" />
     <Project Path="src/Feedback.Domain/Feedback.Domain.csproj" />
     <Project Path="src/Feedback.Data/Feedback.Data.csproj" />
     <Project Path="src/Feedback.Api/Feedback.Api.csproj" />
+    <Project Path="src/Registration.Api/Registration.Api.csproj" />
+    <Project Path="src/Registration.Data/Registration.Data.csproj" />
+    <Project Path="src/Registration.Domain/Registration.Domain.csproj" />
+    <Project Path="src/Venues.Domain/Venues.Domain.csproj" />
+    <Project Path="src/Venues.Data/Venues.Data.csproj" />
+    <Project Path="src/Venues.Api/Venues.Api.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/Attendance.IntegrationTests/Attendance.IntegrationTests.csproj" />
+    <Project Path="tests/Attendance.UnitTests/Attendance.UnitTests.csproj" />
+    <Project Path="tests/Clubs.IntegrationTests/Clubs.IntegrationTests.csproj" />
+    <Project Path="tests/Clubs.UnitTests/Clubs.UnitTests.csproj" />
+    <Project Path="tests/Events.IntegrationTests/Events.IntegrationTests.csproj" />
+    <Project Path="tests/Events.UnitTests/Events.UnitTests.csproj" />
+    <Project Path="tests/Feedback.Api.Tests/Feedback.Api.Tests.csproj" />
     <Project Path="tests/Feedback.UnitTests/Feedback.UnitTests.csproj" />
+    <Project Path="tests/Registration.IntegrationTests/Registration.IntegrationTests.csproj" />
+    <Project Path="tests/Registration.UnitTests/Registration.UnitTests.csproj" />
+    <Project Path="tests/Venues.UnitTests/Venues.UnitTests.csproj" />
   </Folder>
 </Solution>
