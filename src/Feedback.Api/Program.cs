@@ -58,7 +58,8 @@ builder.Services.AddAuthorizationBuilder()
         policy.RequireAuthenticatedUser()
               .RequireClaim("user_role", "student", "organizer", "staff"))
     .AddPolicy("AuthenticatedRead", policy =>
-        policy.RequireAuthenticatedUser());
+        policy.RequireAuthenticatedUser()
+              .RequireClaim("user_role", "student", "organizer", "staff"));
 
 // ── Persistence ───────────────────────────────────────────────────────────────
 var useInMemory = builder.Configuration.GetValue<bool>("Feedback:UseInMemory");

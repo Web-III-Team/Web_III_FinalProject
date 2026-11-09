@@ -2,6 +2,11 @@
 
 Six microservices for managing club events at John Abbott College.
 
+Milestone 3 branch integration and validation are recorded in
+[the integration report](docs/milestone-3-integration.md). The original issue #1
+sample-only Feedback demo is preserved separately in
+[`src/Feedback.Demo`](src/Feedback.Demo/README.md); it is not the active Milestone 3 API.
+
 ## Milestone 3 Services
 
 ### Jaden Mayoff
@@ -13,7 +18,7 @@ Six microservices for managing club events at John Abbott College.
 
 ### Dylan
 
-Dylan's Registration and Attendance work uses separate Domain, Data, and API projects with a React/TypeScript client in `src/ClubEvents.Client`. Registration supports event settings, sign-up, and cancellation. Attendance business operations are in the stacked follow-up PR. Authentication uses validated bearer tokens and named role policies. See [the sprint record](docs/sprints/milestone-3-dylan/README.md) for agents, skills, stories, validation, and remaining integration gates.
+Dylan's Registration and Attendance work uses separate Domain, Data, and API projects with a React/TypeScript client in `src/ClubEvents.Client`. Registration supports event settings, sign-up, and cancellation. Attendance business operations are included in Milestone3. Authentication uses validated bearer tokens and named role policies. See [the sprint record](docs/sprints/milestone-3-dylan/README.md) for agents, skills, stories, validation, and remaining integration gates.
 
 ### Felipe
 

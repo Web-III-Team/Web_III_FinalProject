@@ -12,6 +12,7 @@
     <Project Path="src/Feedback.Domain/Feedback.Domain.csproj" />
     <Project Path="src/Feedback.Data/Feedback.Data.csproj" />
     <Project Path="src/Feedback.Api/Feedback.Api.csproj" />
+    <Project Path="src/Feedback.Demo/Feedback.Demo.csproj" />
     <Project Path="src/Registration.Api/Registration.Api.csproj" />
     <Project Path="src/Registration.Data/Registration.Data.csproj" />
     <Project Path="src/Registration.Domain/Registration.Domain.csproj" />

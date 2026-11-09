@@ -31,7 +31,7 @@ public sealed class AuthenticatedWebApplicationFactory : WebApplicationFactory<P
             {
                 options.Authority             = null; // disable OIDC discovery
                 options.RequireHttpsMetadata  = false;
-                options.Events                = null; // remove any fail-fast from unconfigured state
+                options.Events                = new JwtBearerEvents(); // remove any fail-fast from unconfigured state
                 options.TokenValidationParameters = new TokenValidationParameters
                 {
                     ValidateIssuer           = true,

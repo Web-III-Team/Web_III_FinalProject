@@ -31,7 +31,7 @@ public sealed class AuthenticatedWebApplicationFactory : WebApplicationFactory<P
             {
                 options.Authority             = null;  // disable OIDC discovery
                 options.RequireHttpsMetadata  = false; // test host uses HTTP
-                options.Events                = null;  // clear any fail-fast handler set when Authority is blank
+                options.Events                = new JwtBearerEvents();  // clear any fail-fast handler set when Authority is blank
                 options.TokenValidationParameters = new TokenValidationParameters
                 {
                     ValidateIssuer           = true,
