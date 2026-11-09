@@ -219,3 +219,8 @@ ClubEvents.slnx
 | `11111111-1111-4111-8111-111111111111` | 5, 5, 3 | 3 | 13/3 | 0, 0, 1, 0, 2 |
 | `22222222-2222-4222-8222-222222222222` | 1 | 1 | 1 | 1, 0, 0, 0, 0 |
 | Any unknown valid UUID | none | 0 | null | 0, 0, 0, 0, 0 |
+
+## Milestone 3 report and review evidence
+
+- [Team architecture and reflection](docs/architecture-reflection.md) ([three-page PDF](output/pdf/milestone-3-team-report.pdf)).
+- [Team security-review attestation and merge-process exception](docs/milestone-3-team-review.md).
