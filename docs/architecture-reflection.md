@@ -1,6 +1,6 @@
 # Milestone 3 — Architecture & Reflection
 
-**Team:** Dylan, Felipe, Jaden (Mayoff)  
+**Team:** Dylan, Felipe, Jaden  
 **Date:** November 2026
 
 ---
