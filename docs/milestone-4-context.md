@@ -21,7 +21,9 @@ clients, all secured with Supabase Auth JWT bearer tokens.
 
 ## Milestone 4 scope and team split
 
-Full split with acceptance criteria: [`docs/milestone-4-work-split.md`](milestone-4-work-split.md).
+Full split with tasks and acceptance criteria: [`docs/milestone-4-work-split.md`](milestone-4-work-split.md).
+That file is the source of truth: each `M4-xx` item is one GitHub issue and each `M4-xx.y` task is a
+sub-issue. Reference the issue number in commits and PRs (e.g. `Refs #45`).
 
 | ID | Work item | Owner | Size |
 |---|---|---|---|
@@ -31,7 +33,7 @@ Full split with acceptance criteria: [`docs/milestone-4-work-split.md`](mileston
 | M4-04 | Cross-device E2E test (`tests/Profile.E2ETests`) + manual demo steps | Dylan | M |
 | M4-05 | Threat model + configuration & secrets (`docs/threat-model.md`) | Dylan | M |
 | M4-06 | Security audit of all services + authorization tests (`docs/security-audit.md`) | Felipe | M |
-| M4-07 | Contract tests for service-to-service calls | Felipe | M |
+| M4-07 | Contract tests for the five service-to-service calls (Feedback → Attendance is Jaden's) | Felipe | M |
 | M4-08 | GitHub Projects board + final milestone PR | Felipe | S |
 | M4-09 | Authentication tests for each person's own services | Everyone | S each |
 
