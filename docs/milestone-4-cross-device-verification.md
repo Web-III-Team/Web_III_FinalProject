@@ -140,3 +140,11 @@ gates. Local dependency integration does not provide either signoff.
   included in ClubEvents.slnx. Tests remain offline and use no real credentials.
 - Documented CORS origin mismatch as a local configuration requirement, not a
   successful live browser check. Historical documents retain their dated scope.
+
+## Actual readiness inspection — November 22
+
+See [live-readiness evidence](milestone-4-live-readiness.md). Local HTTP/CORS checks
+and signed-out browser UI passed; its screenshot is captured. Hosted metadata
+showed no profile table or profile-pictures bucket, and Profile server credentials
+were absent locally. This evidence does not complete the real two-browser
+persistent-storage journey or task #58.
