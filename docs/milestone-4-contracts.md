@@ -33,12 +33,14 @@ fixes them. Nothing in this PR changes code.
 
 | Method & route | Policy | Request | Success | Errors |
 |---|---|---|---|---|
-| `GET /profiles/{userId}` | `ProfileOwner` | — | 200 `ProfileResponse` | 400 `invalid_user_id`, 401, 403, 404 `profile_not_found` |
-| `PUT /profiles/{userId}/picture` | `ProfileOwner` | `multipart/form-data`, one part named `file` | 200 `ProfileResponse` | 400 `invalid_user_id` / `missing_file` / `unsupported_format` / `invalid_image`, 401, 403, 413 `file_too_large`, 503 `storage_unavailable` |
-| `GET /profiles/{userId}/picture` | `ProfileOwner` | — | 200 image bytes | 400 `invalid_user_id`, 401, 403, 404 `picture_not_found`, 503 `storage_unavailable` |
+| `GET /profiles/{userId}` | `ProfileOwner` | — | 200 `ProfileResponse` | 401, 403, 404 `profile_not_found`, 503 `storage_unavailable` |
+| `PUT /profiles/{userId}/picture` | `ProfileOwner` | `multipart/form-data`, one part named `file` | 200 `ProfileResponse` | 400 `missing_file` / `unsupported_format` / `invalid_image`, 401, 403, 413 `file_too_large`, 503 `storage_unavailable` |
+| `GET /profiles/{userId}/picture` | `ProfileOwner` | — | 200 image bytes | 401, 403, 404 `picture_not_found`, 503 `storage_unavailable` |
 | `GET /health` | public | — | 200 `{ service, status }` | — |
 
-`PUT` creates the profile on first upload, so there is no separate create route.
+`PUT` creates the profile on first upload, so there is no separate create route. `{userId}` has a `guid` route
+constraint, so a malformed ID doesn't match any route and returns a plain 404. A database failure and a
+Storage failure return the same 503 body, so callers can't tell which dependency failed.
 
 ### 1.3 Response shapes
 
@@ -104,20 +106,23 @@ to the codes above. A rejected upload never touches storage or the database.
 ```csharp
 public interface IProfileRepository
 {
-    Task<Profile?> GetAsync(Guid userId, CancellationToken ct);
-    Task SaveAsync(Profile profile, CancellationToken ct);           // insert or update
+    Task<UserProfile?> GetAsync(Guid userId, CancellationToken ct);
+    Task SaveAsync(UserProfile profile, CancellationToken ct);       // insert or update
 }
 
 public interface IProfileImageStore
 {
-    Task UploadAsync(string objectKey, Stream content, string contentType, CancellationToken ct);
-    Task<Stream?> OpenReadAsync(string objectKey, CancellationToken ct);  // null when missing
-    Task DeleteAsync(string objectKey, CancellationToken ct);
+    Task UploadAsync(string objectKey, ReadOnlyMemory<byte> content, string contentType, CancellationToken ct);
+    Task<byte[]?> ReadAsync(string objectKey, CancellationToken ct); // null when missing
+    Task DeleteAsync(string objectKey, CancellationToken ct);        // missing object is not an error
 }
 // Implementations: EfProfileRepository, InMemoryProfileRepository,
-//                  SupabaseProfileImageStore, InMemoryProfileImageStore (test fake, can be told to fail)
-// Store failures surface as ProfileStorageUnavailableException.
+//                  SupabaseProfileImageStore, InMemoryProfileImageStore (dev/test fake, can be told to fail)
+// Failures surface as ProfileRepositoryUnavailableException / ProfileStorageUnavailableException.
 ```
+
+The domain entity is `UserProfile` (a class named `Profile` would clash with the `Profile.*` namespaces).
+Images are at most 2 MB, so the store works with byte arrays rather than streams.
 
 ### 1.8 Client usage (for M4-03 and M4-04)
 
