@@ -19,6 +19,9 @@
     <Project Path="src/Venues.Domain/Venues.Domain.csproj" />
     <Project Path="src/Venues.Data/Venues.Data.csproj" />
     <Project Path="src/Venues.Api/Venues.Api.csproj" />
+    <Project Path="src/Profile.Domain/Profile.Domain.csproj" />
+    <Project Path="src/Profile.Data/Profile.Data.csproj" />
+    <Project Path="src/Profile.Api/Profile.Api.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Attendance.IntegrationTests/Attendance.IntegrationTests.csproj" />
@@ -32,5 +35,7 @@
     <Project Path="tests/Registration.IntegrationTests/Registration.IntegrationTests.csproj" />
     <Project Path="tests/Registration.UnitTests/Registration.UnitTests.csproj" />
     <Project Path="tests/Venues.UnitTests/Venues.UnitTests.csproj" />
+    <Project Path="tests/Profile.UnitTests/Profile.UnitTests.csproj" />
+    <Project Path="tests/Profile.IntegrationTests/Profile.IntegrationTests.csproj" />
   </Folder>
 </Solution>
