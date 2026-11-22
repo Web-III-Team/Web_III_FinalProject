@@ -167,3 +167,15 @@ of localhost HTTP. These are review items, not silently accepted mitigations.
 - Felipe accuracy review: pending (name/date/commit/PR evidence).
 - Each PR needs another teammate's approval before merge. No pre-merge signoff is
   invented or inherited from Milestone 3's informal review statement.
+
+## November 22 Profile dependency update
+
+After this model's original baseline, Jaden's Profile implementation at `b5aef9d`
+was locally integrated into Dylan's working branch. The backend is now available
+locally, and `tests/Profile.E2ETests` contains three passing API-level journey cases
+using separately issued test tokens and shared in-memory stores. This does not
+verify live storage or persistent device access. The original table remains a
+record of its baseline; the [journey record](milestone-4-cross-device-verification.md)
+updates T03/T07/T09/T11 verification scope. Formal peer review and real manual
+checks remain pending. Profile.Api's default origin is 5177; the actual client
+runs on 5175 and requires the documented CORS override.
