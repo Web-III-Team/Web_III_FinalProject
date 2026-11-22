@@ -14,7 +14,8 @@ builder.Services.AddSwaggerGen(options => options.SwaggerDoc("v1", new OpenApiIn
     Title = "Club Events Registration API", Version = "v1",
     Description = "Registration setup, signup and cancellation. Protected operations require a validated bearer token with a trusted user_role claim."
 }));
-builder.Services.AddHttpClient("EventPlanning", c => c.Timeout = TimeSpan.FromSeconds(5));
+builder.Services.AddHttpClient("EventPlanning", c => c.Timeout = TimeSpan.FromSeconds(5))
+    .ConfigurePrimaryHttpMessageHandler(() => new HttpClientHandler { AllowAutoRedirect = false });
 builder.Services.AddScoped<RegistrationSettingsService>();
 builder.Services.AddSingleton(TimeProvider.System);
 builder.Services.AddScoped<EventRegistrationService>();
@@ -60,9 +61,11 @@ app.MapGet("/access", (System.Security.Claims.ClaimsPrincipal user) =>
     .WithName("RegistrationAccess").WithSummary("List validated caller permissions");
 
 app.MapPost("/registration-events", async (Registration.Api.Contracts.ConfigureRegistrationRequest request,
-    RegistrationSettingsService service, CancellationToken ct) =>
+    RegistrationSettingsService service, HttpRequest http, CancellationToken ct) =>
 {
-    var result = await service.ConfigureAsync(request, ct);
+    var token = http.Headers.Authorization.ToString();
+    if (!token.StartsWith("Bearer ", StringComparison.OrdinalIgnoreCase)) return Results.Unauthorized();
+    var result = await service.ConfigureAsync(request, token[7..].Trim(), ct);
     return result.Error is { } error
         ? Results.Json(error, statusCode: error.Status)
         : Results.Created($"/registration-events/{request.EventId}", result.Value);
@@ -70,10 +73,10 @@ app.MapPost("/registration-events", async (Registration.Api.Contracts.ConfigureR
     .WithName("ConfigureRegistration").WithSummary("Configure signups for a published event")
     .WithDescription("Requires registration.manage. Event Planning must confirm a published event; dependency outages return 503 without writing.")
     .Produces<RegistrationSettingsResponse>(201).Produces<ApiErrorResponse>(400)
-    .Produces<ApiErrorResponse>(409).Produces<ApiErrorResponse>(503);
+    .Produces<ApiErrorResponse>(409).Produces<ApiErrorResponse>(503).Produces<ApiErrorResponse>(403);
 
 app.MapGet("/registration-events/{eventId:guid}", async (Guid eventId,
-    RegistrationSettingsService service, CancellationToken ct) =>
+    RegistrationSettingsService service, HttpRequest http, CancellationToken ct) =>
 {
     var result = await service.GetAsync(eventId, ct);
     return result is null ? Results.NotFound(new Registration.Api.Contracts.ApiErrorResponse(

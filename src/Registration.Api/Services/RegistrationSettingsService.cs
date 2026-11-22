@@ -1,4 +1,5 @@
 using System.Net;
+using System.Net.Http.Headers;
 using System.Net.Http.Json;
 using Registration.Api.Contracts;
 using Registration.Domain.Entities;
@@ -12,7 +13,7 @@ public sealed class RegistrationSettingsService(
     IConfiguration config)
 {
     public async Task<(RegistrationSettingsResponse? Value, ApiErrorResponse? Error)> ConfigureAsync(
-        ConfigureRegistrationRequest request, CancellationToken ct)
+        ConfigureRegistrationRequest request, string accessToken, CancellationToken ct)
     {
         RegistrationSettings settings;
         try { settings = new(request.EventId, request.Capacity, request.OpensAt, request.ClosesAt); }
@@ -20,6 +21,8 @@ public sealed class RegistrationSettingsService(
 
         var baseUrl = config["EventPlanning:BaseUrl"];
         if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var uri) ||
+            !string.IsNullOrEmpty(uri.UserInfo) || !string.IsNullOrEmpty(uri.Query) ||
+            !string.IsNullOrEmpty(uri.Fragment) ||
             (uri.Scheme != Uri.UriSchemeHttps &&
              !(uri.Scheme == Uri.UriSchemeHttp && uri.Host == "localhost")))
             return (null, new(503, "Event Planning is not configured.", "dependency_unavailable"));
@@ -27,13 +30,19 @@ public sealed class RegistrationSettingsService(
         {
             using var client = clients.CreateClient("EventPlanning");
             client.BaseAddress = uri;
-            using var response = await client.GetAsync($"/events/{request.EventId}", ct);
+            using var lookup = new HttpRequestMessage(HttpMethod.Get, $"/events/{request.EventId}");
+            lookup.Headers.Authorization = new AuthenticationHeaderValue("Bearer", accessToken);
+            using var response = await client.SendAsync(lookup, ct);
             if (response.StatusCode == HttpStatusCode.NotFound)
                 return (null, new(400, "Event does not exist.", "event_not_found"));
+            if (response.StatusCode is HttpStatusCode.Unauthorized or HttpStatusCode.Forbidden)
+                return (null, new(403, "Event Planning access denied.", "event_access_denied"));
             if (!response.IsSuccessStatusCode)
                 return (null, new(503, "Event Planning is unavailable.", "dependency_unavailable"));
             var eventInfo = await response.Content.ReadFromJsonAsync<EventStatus>(cancellationToken: ct);
-            if (eventInfo?.Id != request.EventId || !string.Equals(eventInfo.Status, "published", StringComparison.OrdinalIgnoreCase))
+            if (eventInfo?.Id != request.EventId || string.IsNullOrWhiteSpace(eventInfo.Status))
+                return (null, new(503, "Event Planning is unavailable.", "dependency_unavailable"));
+            if (!string.Equals(eventInfo.Status, "published", StringComparison.OrdinalIgnoreCase))
                 return (null, new(400, "Event must be published.", "event_not_published"));
         }
         catch (OperationCanceledException) when (ct.IsCancellationRequested) { throw; }

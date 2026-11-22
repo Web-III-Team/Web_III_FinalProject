@@ -19,7 +19,7 @@ public sealed class RegistrationSettingsServiceTests
     {
         var repo = new InMemoryRegistrationSettingsRepository();
         var service = Make(repo, null, null);
-        var result = await service.ConfigureAsync(Request, default);
+        var result = await service.ConfigureAsync(Request, "test-token", default);
         Assert.Equal(503, result.Error?.Status);
         Assert.Null(await repo.GetAsync(EventId, default));
     }
@@ -28,7 +28,7 @@ public sealed class RegistrationSettingsServiceTests
     {
         var repo = new InMemoryRegistrationSettingsRepository();
         var service = Make(repo, HttpStatusCode.OK, "draft");
-        var result = await service.ConfigureAsync(Request, default);
+        var result = await service.ConfigureAsync(Request, "test-token", default);
         Assert.Equal(400, result.Error?.Status);
         Assert.Null(await repo.GetAsync(EventId, default));
     }
@@ -37,8 +37,8 @@ public sealed class RegistrationSettingsServiceTests
     {
         var repo = new InMemoryRegistrationSettingsRepository();
         var service = Make(repo, HttpStatusCode.OK, "published");
-        var first = await service.ConfigureAsync(Request, default);
-        var second = await service.ConfigureAsync(Request, default);
+        var first = await service.ConfigureAsync(Request, "test-token", default);
+        var second = await service.ConfigureAsync(Request, "test-token", default);
         Assert.Null(first.Error);
         Assert.Equal(2, first.Value?.RemainingCapacity);
         Assert.Equal(409, second.Error?.Status);
@@ -48,7 +48,7 @@ public sealed class RegistrationSettingsServiceTests
     {
         var repo = new InMemoryRegistrationSettingsRepository();
         var service = Make(repo, HttpStatusCode.ServiceUnavailable, null);
-        var result = await service.ConfigureAsync(Request, default);
+        var result = await service.ConfigureAsync(Request, "test-token", default);
         Assert.Equal(503, result.Error?.Status);
         Assert.Null(await repo.GetAsync(EventId, default));
     }
