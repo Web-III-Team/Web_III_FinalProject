@@ -122,10 +122,10 @@ Supabase must use asymmetric JWT signing keys (JWKS at `/auth/v1/.well-known/jwk
 cannot verify tokens signed with the legacy shared HS256 secret.
 
 ### Named auth policies
-- `OrganizerWrite` → `user_role` is `organizer` or `staff`
-- `AuthenticatedRead` → any authenticated user
-- `StudentSubmit` → `user_role` is `student`, `organizer`, or `staff`
-- `ProfileOwner` (new) → authenticated and `sub` equals the route `{userId}`
+Policy names differ per service (`OrganizerWrite`, `ClubsAdmin`, `EventsWrite`, `registration.manage`, …).
+The full list of policies and every endpoint's policy is in `docs/milestone-4-contracts.md` §2.
+New for M4: `ProfileOwner` → authenticated and `sub` equals the route `{userId}`.
+Service-to-service calls forward the caller's bearer token (§3 of the same file).
 
 ### Security constraints (never violate these)
 - **Never** put secrets, connection strings, or service-role keys in source control or client code.
