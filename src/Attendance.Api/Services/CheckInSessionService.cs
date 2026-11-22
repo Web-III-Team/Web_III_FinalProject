@@ -8,7 +8,7 @@ using Attendance.Domain.Services;
 namespace Attendance.Api.Services;
 
 public sealed class CheckInSessionService(ICheckInSessionRepository repository, IHttpClientFactory clients,
-    IConfiguration config, TimeProvider clock)
+    IConfiguration config, TimeProvider clock, IHostEnvironment environment)
 {
     public async Task<(SessionResponse? Value, ApiErrorResponse? Error)> OpenAsync(Guid eventId, string accessToken, CancellationToken ct)
     {
@@ -17,7 +17,8 @@ public sealed class CheckInSessionService(ICheckInSessionRepository repository, 
         if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var uri) ||
             !string.IsNullOrEmpty(uri.UserInfo) || !string.IsNullOrEmpty(uri.Query) ||
             !string.IsNullOrEmpty(uri.Fragment) ||
-            (uri.Scheme != Uri.UriSchemeHttps && !(uri.Scheme == Uri.UriSchemeHttp && uri.Host == "localhost")))
+            (uri.Scheme != Uri.UriSchemeHttps && !(uri.Scheme == Uri.UriSchemeHttp && uri.IsLoopback
+                 && (environment.IsDevelopment() || environment.IsEnvironment("Testing")))))
             return (null, new(503, "Event Planning is not configured.", "dependency_unavailable"));
         try
         {

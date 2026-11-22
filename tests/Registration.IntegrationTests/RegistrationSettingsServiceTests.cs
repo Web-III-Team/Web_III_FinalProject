@@ -57,7 +57,7 @@ public sealed class RegistrationSettingsServiceTests
     {
         var config = new ConfigurationBuilder().AddInMemoryCollection(new Dictionary<string, string?>
         { ["EventPlanning:BaseUrl"] = status is null ? null : "http://localhost:5102" }).Build();
-        return new(repo, new FakeFactory(status, eventStatus), config);
+        return new(repo, new FakeFactory(status, eventStatus), config, new TestHostEnvironment { EnvironmentName = "Development" });
     }
     private sealed class FakeFactory(HttpStatusCode? status, string? eventStatus) : IHttpClientFactory
     {

@@ -10,7 +10,7 @@ namespace Registration.Api.Services;
 public sealed class RegistrationSettingsService(
     IRegistrationSettingsRepository repository,
     IHttpClientFactory clients,
-    IConfiguration config)
+    IConfiguration config, IHostEnvironment environment)
 {
     public async Task<(RegistrationSettingsResponse? Value, ApiErrorResponse? Error)> ConfigureAsync(
         ConfigureRegistrationRequest request, string accessToken, CancellationToken ct)
@@ -24,7 +24,8 @@ public sealed class RegistrationSettingsService(
             !string.IsNullOrEmpty(uri.UserInfo) || !string.IsNullOrEmpty(uri.Query) ||
             !string.IsNullOrEmpty(uri.Fragment) ||
             (uri.Scheme != Uri.UriSchemeHttps &&
-             !(uri.Scheme == Uri.UriSchemeHttp && uri.Host == "localhost")))
+             !(uri.Scheme == Uri.UriSchemeHttp && uri.IsLoopback
+                 && (environment.IsDevelopment() || environment.IsEnvironment("Testing")))))
             return (null, new(503, "Event Planning is not configured.", "dependency_unavailable"));
         try
         {

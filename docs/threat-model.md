@@ -179,3 +179,11 @@ record of its baseline; the [journey record](milestone-4-cross-device-verificati
 updates T03/T07/T09/T11 verification scope. Formal peer review and real manual
 checks remain pending. Profile.Api's default origin is 5177; the actual client
 runs on 5175 and requires the documented CORS override.
+
+## Review correction — November 22
+
+The later review checkpoint fixed the Event Planning loopback-HTTP exception in
+Registration/Attendance: it is now restricted to Development/Testing. See
+[the review record](milestone-4-dylan-review.md) and the services' DependencyAddressTests.
+Those tests passed; the earlier residual-risk statements remain dated baseline
+observations. This is not a claim that every other consumer's URL handling was audited.
