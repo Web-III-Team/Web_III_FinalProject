@@ -1,5 +1,7 @@
 # M4-04 — Cross-device Profile journey
 
+> **Current manual-test status (reported November 22):** Dylan confirms the two-browser behavior checklist passed: independent sign-ins, upload/replacement visibility, cross-user denial and isolated sign-out. The demo is **no longer skipped**. Storage mode, tested revision and screenshot artifacts were not supplied. See [human test record](milestone-4-human-demo-record.md). Earlier skipped/unexecuted statements below describe previous checkpoints only. The 16 automated database skips remain unchanged.
+
 Owner: Dylan. Date: November 22, 2026. Issue #36; tasks #56, #57, #58.
 Working branch: `codex/m4-dylan-security`.
 
