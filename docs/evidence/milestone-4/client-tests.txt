@@ -1,0 +1,25 @@
+
+> club-events-client@0.1.0 test
+> node --test tests/*.test.mjs && vitest run
+
+✔ consent accepts only the exact callback origin and path (1.5576ms)
+✔ public client uses code flow, random state and S256 PKCE without a secret (7.6842ms)
+✔ callback with unknown state is rejected before exchanging a code (1.3105ms)
+✔ callback without state is rejected (0.341ms)
+✔ denied authorization is rejected and its state cannot be reused (2.2846ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 158.8682
+
+ RUN  v5.1.0 <workspace>/src/ClubEvents.Client
+
+
+ Test Files  4 passed (4)
+      Tests  30 passed (30)
+   Start at  22:11:00
+   Duration  4.12s (environment 69%, import 15%, tests 15%, transform 1%)
