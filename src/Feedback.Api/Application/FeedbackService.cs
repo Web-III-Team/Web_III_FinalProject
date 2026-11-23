@@ -1,4 +1,5 @@
 using Feedback.Api.Contracts;
+using Feedback.Api.Integration;
 using Feedback.Domain.Entities;
 using Feedback.Domain.Services;
 
@@ -10,21 +11,20 @@ namespace Feedback.Api.Application;
 public sealed class FeedbackService
 {
     private readonly IFeedbackRepository _repo;
-    private readonly IHttpClientFactory _httpClientFactory;
-    private readonly ILogger<FeedbackService> _logger;
+    private readonly IAttendanceVerifier _attendance;
 
-    public FeedbackService(
-        IFeedbackRepository repo,
-        IHttpClientFactory httpClientFactory,
-        ILogger<FeedbackService> logger)
+    public FeedbackService(IFeedbackRepository repo, IAttendanceVerifier attendance)
     {
-        _repo              = repo;
-        _httpClientFactory = httpClientFactory;
-        _logger            = logger;
+        _repo       = repo;
+        _attendance = attendance;
     }
 
+    /// <summary>
+    /// Submits feedback for the caller. <paramref name="studentId"/> and <paramref name="bearerToken"/> come from
+    /// the validated request token, never from the request body.
+    /// </summary>
     public async Task<(FeedbackResponse? result, string? errorCode, string? errorTitle)> SubmitAsync(
-        SubmitFeedbackRequest req, CancellationToken ct)
+        SubmitFeedbackRequest req, Guid studentId, string bearerToken, CancellationToken ct)
     {
         // Validate inputs
         if (req.EventId == Guid.Empty)
@@ -36,12 +36,20 @@ public sealed class FeedbackService
         if (req.Comment?.Length > 1000)
             return (null, "comment_too_long", "Comment must be 1000 characters or fewer");
 
-        // Check attendance exists via REST (503 if unavailable)
-        var attendanceOk = await VerifyAttendanceAsync(req.AttendanceId, req.EventId, ct);
-        if (attendanceOk is null)
-            return (null, "dependency_unavailable", "Attendance service is unavailable");
-        if (!attendanceOk.Value)
-            return (null, "attendance_not_found", "Attendance record not found or does not match event");
+        // The caller must have attended this event: checked with Attendance using the caller's own token.
+        if (studentId == Guid.Empty)
+            return (null, "attendance_forbidden", "You can only leave feedback for your own attendance");
+        switch (await _attendance.VerifyAsync(req.AttendanceId, req.EventId, studentId, bearerToken, ct))
+        {
+            case AttendanceCheck.Verified:
+                break;
+            case AttendanceCheck.Forbidden:
+                return (null, "attendance_forbidden", "You can only leave feedback for your own attendance");
+            case AttendanceCheck.Unavailable:
+                return (null, "dependency_unavailable", "Attendance service is unavailable");
+            default:
+                return (null, "attendance_not_found", "Attendance record not found or does not match event");
+        }
 
         var submission = new FeedbackSubmission(
             Guid.NewGuid(), req.EventId, req.AttendanceId, req.Rating, req.Comment);
@@ -80,34 +88,6 @@ public sealed class FeedbackService
             submissions.Count,
             avg,
             counts);
-    }
-
-    /// <summary>
-    /// Returns true if attendance exists, false if not found, null if service unreachable.
-    /// </summary>
-    private async Task<bool?> VerifyAttendanceAsync(Guid attendanceId, Guid eventId, CancellationToken ct)
-    {
-        var attendanceUrl = Environment.GetEnvironmentVariable("ATTENDANCE_API_URL");
-        if (string.IsNullOrWhiteSpace(attendanceUrl))
-        {
-            _logger.LogWarning("ATTENDANCE_API_URL not configured; skipping attendance verification in dev mode.");
-            return true; // Allow in dev/in-memory mode
-        }
-
-        try
-        {
-            var client = _httpClientFactory.CreateClient("AttendanceApi");
-            var res = await client.GetAsync($"{attendanceUrl}/attendance/{attendanceId}", ct);
-            if (res.StatusCode == System.Net.HttpStatusCode.NotFound) return false;
-            if (!res.IsSuccessStatusCode) return null;
-            // Could deserialize to verify eventId matches, simplified here
-            return true;
-        }
-        catch (Exception ex)
-        {
-            _logger.LogError(ex, "Attendance API unreachable");
-            return null;
-        }
     }
 
     private static FeedbackResponse MapResponse(Domain.Entities.FeedbackSubmission f)

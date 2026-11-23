@@ -144,7 +144,7 @@ from user-editable metadata. Valid values: `student`, `organizer`, `staff`.
 
 | Service | Policy | Requires |
 |---|---|---|
-| Venues | `AuthenticatedRead` | Authenticated (**no role check**, see F4) |
+| Venues | `AuthenticatedRead` | Member (role check added for F4) |
 | Venues | `OrganizerWrite` | `organizer` or `staff` |
 | Feedback | `AuthenticatedRead` | Member |
 | Feedback | `StudentSubmit` | Member |
@@ -158,8 +158,8 @@ from user-editable metadata. Valid values: `student`, `organizer`, `staff`.
 | Attendance | `attendance.write`, `.manage` | `organizer` or `staff` + GUID `sub` |
 | Profile | `ProfileOwner` | Authenticated + GUID `sub` equal to route `{userId}` |
 
-Registration and Attendance also set a **fallback policy** (member + GUID `sub`), so a new endpoint without a
-policy is still protected. The other services don't (see F5).
+Registration, Attendance, Venues, Feedback, and Profile set a **fallback policy**, so a new endpoint without a
+policy is still protected. Clubs and Events don't yet (see F5).
 
 ### 2.2 Every endpoint
 
@@ -169,9 +169,9 @@ policy is still protected. The other services don't (see F5).
 | Venues | `POST /venue-bookings` | `OrganizerWrite` | — |
 | Venues | `GET /venue-bookings/{id}` | `AuthenticatedRead` | — |
 | Venues | `POST /venue-bookings/{id}/cancel` | `OrganizerWrite` | — |
-| Feedback | `POST /feedback` | `StudentSubmit` | Attendance lookup (see F3) |
+| Feedback | `POST /feedback` | `StudentSubmit` | Attendance record must exist, match the event, and belong to the token `sub` (forwarded-token lookup, C5) |
 | Feedback | `GET /feedback/{id}` | `AuthenticatedRead` | None (see F6) |
-| Feedback | `GET /events/{eventId}/feedback-summary` | **Public** (intentional) | — |
+| Feedback | `GET /events/{eventId}/feedback-summary` | **Public** (`AllowAnonymous`, intentional) | — |
 | Clubs | `GET /health` | Public | — |
 | Clubs | `GET /access` | `ClubsRead` | — |
 | Clubs | `POST /access` | `ClubsAdmin` | — |
@@ -227,8 +227,8 @@ Consumer rules:
 - Provider 404 → the consumer's own not-found/validation error (400 or 404).
 - Provider 401/403 → the consumer returns 403 (the caller lacks access), not 503.
 - Error responses never include the provider's URL, response body, or exception text.
-- Timeout: a short explicit timeout on every client. Registration and Attendance use 5 s, Events uses 10 s.
-  Feedback's `AttendanceApi` client has none and falls back to the 100 s default (part of F3).
+- Timeout: a short explicit timeout on every client. Registration, Attendance, and Feedback use 5 s; Events
+  uses 10 s.
 
 ### 3.2 Calls
 
@@ -238,7 +238,7 @@ Consumer rules:
 | C2 | Registration → Events | `GET /events/{eventId}` (config `EventPlanning:BaseUrl`) | `id`, `status` | **No** | Yes | ❌ F1 |
 | C3 | Attendance → Events | `GET /events/{eventId}` (config `EventPlanning:BaseUrl`) | `id`, `status` | **No** | Yes | ❌ F2 |
 | C4 | Attendance → Registration | `GET /registrations/{registrationId}` (config `Registration:BaseUrl`) | `id`, `eventId`, `studentId`, `status` | Yes | Yes | ✅ Meets standard |
-| C5 | Feedback → Attendance | `GET /attendance/{attendanceId}` (env var `ATTENDANCE_API_URL`) | Status code only | **No** | **No** | ❌ F3 |
+| C5 | Feedback → Attendance | `GET /attendance/{attendanceId}` (config `Services:Attendance:BaseUrl`) | `id`, `eventId`, `studentId` (all required; must match the request and token `sub`) | Yes | Yes | ✅ Fixed (F3) |
 
 Provider response types: C1 `ClubEligibilityResponse(ClubId, OrganizerId, IsActive, IsOrganizer)`;
 C2/C3 `EventResponse(Id, ClubId, OrganizerId, Title, Description, StartsAt, EndsAt, Status, Version)`;
@@ -284,9 +284,10 @@ returns a body with missing or mismatched fields. C1–C4: Felipe (#67–#70). C
 | `Services:Clubs:BaseUrl` | Events | No | |
 | `EventPlanning:BaseUrl` | Registration, Attendance | No | |
 | `Registration:BaseUrl` | Attendance | No | |
-| `ATTENDANCE_API_URL` (env var) | Feedback | No | Inconsistent with the others (F3) |
+| `Services:Attendance:BaseUrl` | Feedback | No | Replaces the old `ATTENDANCE_API_URL` env var (F3) |
+| `Feedback:AllowUnverifiedAttendance` | Feedback | No | Development-only opt-in to skip the Attendance check; ignored elsewhere |
 | `Client:AllowedOrigins` | Registration, Attendance | No | CORS |
-| `Cors:AllowedOrigins` | Profile | No | New |
+| `Cors:AllowedOrigins` | Profile, Venues, Feedback | No | CORS (Venues and Feedback added for F8) |
 | `*:UseInMemory` | Venues, Feedback, Registration, Attendance | No | Development only |
 
 ### 4.3 Client values
@@ -315,12 +316,12 @@ Real `.env.local` files are git-ignored (`.env.*` with `!.env.example`).
 |---|---|---|---|---|
 | F1 | Registration → Events doesn't forward the token. `GET /events/{id}` requires `EventsRead`, so the call gets 401 and `POST /registration-events` always returns 503 against a real Events API | High (feature broken) | Dylan | #68 |
 | F2 | Attendance → Events doesn't forward the token, so `POST /check-in-sessions` always returns 503 against a real Events API | High (feature broken) | Dylan | #69 |
-| F3 | Feedback → Attendance skips verification and returns "allowed" when `ATTENDANCE_API_URL` is unset, in any environment. It also sends no token, doesn't check the record's `eventId`, and doesn't tie the record to the submitting student | High (fails open) | Jaden | #71 |
-| F4 | Venues `AuthenticatedRead` accepts a signed-in user with no `user_role`; every other read policy requires a member role | Low | Jaden | #63 (audit) |
-| F5 | Venues, Feedback, Clubs, and Events have no fallback authorization policy, so a new endpoint without a policy would be public | Medium | Each owner | #63 (audit) |
-| F6 | `GET /feedback/{id}` returns any feedback (rating and comment) to any member, with no ownership check | Low (no student ID is stored) | Jaden | #63 (audit) |
-| F7 | No API project has a `UserSecretsId`, so `dotnet user-secrets` can't be used as the documented local secret store | Medium | Each owner | #75–#81 (with each service's auth tests) |
-| F8 | Venues and Feedback have no CORS setup, so their clients can't call them cross-origin | Low (dev usability) | Jaden | #75, #76 |
+| F3 | Feedback → Attendance skips verification and returns "allowed" when `ATTENDANCE_API_URL` is unset, in any environment. It also sends no token, doesn't check the record's `eventId`, and doesn't tie the record to the submitting student | High (fails open) | Jaden | **Fixed** in #71: `HttpAttendanceVerifier` forwards the token, checks `eventId` and `studentId`, fails closed, 5 s timeout; skipping is a Development-only opt-in |
+| F4 | Venues `AuthenticatedRead` accepts a signed-in user with no `user_role`; every other read policy requires a member role | Low | Jaden | **Fixed** (Venues `AuthenticatedRead` now requires a member role) |
+| F5 | Venues, Feedback, Clubs, and Events have no fallback authorization policy, so a new endpoint without a policy would be public | Medium | Each owner | **Fixed** for Venues and Feedback (and Profile); Clubs and Events open in #63 |
+| F6 | `GET /feedback/{id}` returns any feedback (rating and comment) to any member, with no ownership check | Low (no student ID is stored) | Jaden | Open, #63 (audit) |
+| F7 | No API project has a `UserSecretsId`, so `dotnet user-secrets` can't be used as the documented local secret store | Medium | Each owner | **Fixed** for Venues, Feedback, Profile; others open in #78–#81 |
+| F8 | Venues and Feedback have no CORS setup, so their clients can't call them cross-origin | Low (dev usability) | Jaden | **Fixed** in #75, #76 (`Cors:AllowedOrigins`) |
 
 Each owner either fixes their finding in the linked issue or records it as Deferred with a reason in
 `docs/security-audit.md` (M4-06).

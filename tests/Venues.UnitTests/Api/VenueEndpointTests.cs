@@ -82,22 +82,38 @@ public sealed class VenueAuthTests : IClassFixture<AuthenticatedWebApplicationFa
         Assert.Equal(HttpStatusCode.Unauthorized, res.StatusCode);
     }
 
-    // ── AuthenticatedRead policy: any valid token is enough ──────────────────
+    // ── AuthenticatedRead policy: valid token with a member role (finding F4) ─
 
     [Fact]
-    public async Task GetRooms_ValidToken_NoRoleClaim_Returns200()
+    public async Task GetRooms_ValidToken_NoRoleClaim_Returns403()
     {
-        // GetRooms uses AuthenticatedRead — only requires a valid identity.
+        // AuthenticatedRead requires student, organizer or staff, like every other service's read policy.
         SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1")));
+        var res = await _client.GetAsync("/rooms");
+        Assert.Equal(HttpStatusCode.Forbidden, res.StatusCode);
+    }
+
+    [Fact]
+    public async Task GetRooms_ValidToken_StudentRole_Returns200()
+    {
+        SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1"), new Claim("user_role", "student")));
         var res = await _client.GetAsync("/rooms");
         Assert.Equal(HttpStatusCode.OK, res.StatusCode);
     }
 
     [Fact]
-    public async Task GetBooking_ValidToken_NoRoleClaim_Returns404NotForbidden()
+    public async Task GetBooking_ValidToken_NoRoleClaim_Returns403()
+    {
+        SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1")));
+        var res = await _client.GetAsync($"/venue-bookings/{Guid.NewGuid()}");
+        Assert.Equal(HttpStatusCode.Forbidden, res.StatusCode);
+    }
+
+    [Fact]
+    public async Task GetBooking_ValidToken_StudentRole_Returns404NotForbidden()
     {
         // 404 means auth passed — the booking ID just doesn't exist.
-        SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1")));
+        SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1"), new Claim("user_role", "student")));
         var res = await _client.GetAsync($"/venue-bookings/{Guid.NewGuid()}");
         Assert.Equal(HttpStatusCode.NotFound, res.StatusCode);
     }
