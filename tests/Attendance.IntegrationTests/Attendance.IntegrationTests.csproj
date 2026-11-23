@@ -17,4 +17,7 @@
     <ProjectReference Include="../../src/Events.Api/Events.Api.csproj" Aliases="EventsProvider" />
     <Using Include="Xunit" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Registration.Api/Registration.Api.csproj" Aliases="RegistrationProvider" />
+  </ItemGroup>
 </Project>
