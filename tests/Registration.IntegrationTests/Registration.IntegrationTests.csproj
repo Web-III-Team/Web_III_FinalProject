@@ -14,6 +14,7 @@
     </PackageReference>
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.11" />
     <ProjectReference Include="../../src/Registration.Api/Registration.Api.csproj" />
+    <ProjectReference Include="../../src/Events.Api/Events.Api.csproj" Aliases="EventsProvider" />
     <Using Include="Xunit" />
   </ItemGroup>
 </Project>
