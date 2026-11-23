@@ -37,6 +37,7 @@
     <Project Path="tests/Registration.UnitTests/Registration.UnitTests.csproj" />
     <Project Path="tests/Venues.UnitTests/Venues.UnitTests.csproj" />
     <Project Path="tests/Profile.UnitTests/Profile.UnitTests.csproj" />
+    <Project Path="tests/Profile.E2ETests/Profile.E2ETests.csproj" />
     <Project Path="tests/Profile.IntegrationTests/Profile.IntegrationTests.csproj" />
   </Folder>
 </Solution>

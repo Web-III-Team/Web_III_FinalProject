@@ -2,13 +2,13 @@ import { useEffect, useState } from 'react';
 import { useAuth } from './AuthProvider';
 import { getAccess, type ServiceName } from '../api/http';
 
-export default function AuthPanel({ service }: { service: ServiceName }) {
+export default function AuthPanel({ service }: { service?: ServiceName }) {
   const { configured, session, loading, error, signIn, signOut } = useAuth();
   const [access, setAccess] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
   const token = session?.access_token;
   useEffect(() => {
-    if (!token) { setAccess(null); return; }
+    if (!token || !service) { setAccess(null); return; }
     const controller = new AbortController();
     setAccess('Checking your permissions…');
     getAccess(service, token, controller.signal)
@@ -28,7 +28,7 @@ export default function AuthPanel({ service }: { service: ServiceName }) {
       {session ? <button className="secondary" disabled={loading} onClick={() => void signOut()}>Sign out</button> : <>
         <button className="secondary" disabled={!configured || loading} onClick={() => void signIn()}>Sign in to Club Events</button>
       </>}
-      {session && <button className="secondary" disabled={loading} onClick={() => setAttempt(value => value + 1)}>Check permissions</button>}
+      {session && service && <button className="secondary" disabled={loading} onClick={() => setAttempt(value => value + 1)}>Check permissions</button>}
     </div>
     {loading && <p role="status">Connecting…</p>}
     {error && <p className="auth-error" role="alert">{error}</p>}

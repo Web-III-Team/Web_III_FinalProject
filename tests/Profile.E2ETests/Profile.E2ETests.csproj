@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.11" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+    <Using Include="Xunit" />
+    <ProjectReference Include="../../src/Profile.Api/Profile.Api.csproj" />
+    <!-- Reuse the provider's test host/builders, not its test assembly or test cases. -->
+    <Compile Include="../Profile.IntegrationTests/ProfileApiFactory.cs" Link="Support/ProfileApiFactory.cs" />
+    <Compile Include="../Profile.IntegrationTests/TestJwtFactory.cs" Link="Support/TestJwtFactory.cs" />
+    <Compile Include="../Profile.UnitTests/Support/TestImages.cs" Link="Support/TestImages.cs" />
+    <Compile Include="../Profile.UnitTests/Support/TestDoubles.cs" Link="Support/TestDoubles.cs" />
+  </ItemGroup>
+</Project>
