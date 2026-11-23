@@ -195,3 +195,13 @@ Venue role/fallback/CORS controls and Profile backend are covered by the combine
 run recorded in [current status](milestone-4-dylan-status.md). This updates the
 older baseline findings; it does not verify live bucket/database/TLS or replace
 required peer accuracy review. Profile's local 5175 CORS mismatch is fixed and tested.
+
+## Hosted follow-up
+
+The [hosted verification record](milestone-4-hosted-profile-verification.md) confirms
+Profile schema/private bucket provisioning and SQL constraint checks. Real
+API/Storage credentials and two-browser login were unavailable; the user directed
+skipping that remaining demo if autonomous completion was not possible. No live
+journey success or course waiver is claimed. The provider security advisor also
+reported leaked-password protection disabled; its remediation and owner follow-up
+are recorded there.

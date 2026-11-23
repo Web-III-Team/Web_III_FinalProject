@@ -52,3 +52,14 @@ model accuracy reviews, independent PR signoffs, Dylan's review of Felipe's work
 and final board/milestone submission evidence remain human/team responsibilities.
 Do not close these gates based on local tests or closed PR status. All independent
 coding checkpoints above are committed, but full milestone completion is not claimed.
+
+## Latest hosted verification / user-directed deferral
+
+[Hosted setup evidence](milestone-4-hosted-profile-verification.md) now confirms
+the real Profile table, private bucket, RLS/browser-role restrictions and SQL
+constraint round trips. The earlier missing table/bucket observation is superseded.
+Server credentials and real authenticated browser/storage behavior remain unverified.
+The user directed skipping that live demo if it could not be completed autonomously;
+record it as skipped, not full #36/#58 completion. PRs #83 and #84 were reopened
+and merged into feature/milestone-4-security at the user's clarified direction;
+the earlier closed-without-merge status is historical.
