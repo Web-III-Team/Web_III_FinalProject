@@ -7,6 +7,7 @@ using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.TestHost;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Registration.Api.Contracts;
 
 namespace Registration.IntegrationTests;
 
@@ -43,6 +44,30 @@ public sealed class BusinessEndpointTests(SecurityHost tokens) : IClassFixture<S
         Assert.Equal(HttpStatusCode.ServiceUnavailable, response.StatusCode);
         Assert.Equal("dependency_unavailable", await Code(response));
         Assert.Equal(HttpStatusCode.NotFound, (await client.GetAsync($"/registration-events/{eventId}")).StatusCode);
+    }
+
+    [Fact]
+    public async Task Signup_NonMemberRole_Returns403AndPreservesCapacity()
+    {
+        var eventId = Guid.NewGuid();
+        using var host = Host((_, _) => "published");
+        using var client = host.CreateClient();
+        Authorize(client, tokens.Token(role: "organizer"));
+        using var configured = await client.PostAsJsonAsync("/registration-events", Settings(eventId, 1));
+        Assert.Equal(HttpStatusCode.Created, configured.StatusCode);
+        var settings = await configured.Content.ReadFromJsonAsync<RegistrationSettingsResponse>();
+        Assert.NotNull(settings);
+        Assert.Equal(1, settings.RemainingCapacity);
+
+        var request = new RegisterForEventRequest(eventId);
+        Authorize(client, tokens.Token(role: "guest"));
+        using var denied = await client.PostAsJsonAsync("/registrations", request);
+        Assert.Equal(HttpStatusCode.Forbidden, denied.StatusCode);
+
+        Authorize(client, tokens.Token(role: "student"));
+        Assert.Equal(settings, await client.GetFromJsonAsync<RegistrationSettingsResponse>($"/registration-events/{eventId}"));
+        using var created = await client.PostAsJsonAsync("/registrations", request);
+        Assert.Equal(HttpStatusCode.Created, created.StatusCode);
     }
 
     [Fact]

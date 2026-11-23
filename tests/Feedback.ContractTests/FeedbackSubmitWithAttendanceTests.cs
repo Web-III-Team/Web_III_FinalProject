@@ -93,6 +93,26 @@ public sealed class FeedbackSubmitWithAttendanceTests(FeedbackWithStubAttendance
     }
 
     [Fact]
+    public async Task Submit_NonMemberRole_Returns403WithoutVerifyingAttendanceOrStoringFeedback()
+    {
+        AttendanceReturnsOwnRecord();
+        var requestsBefore = factory.Attendance.Requests.Count;
+        var nonMember = FeedbackWithStubAttendanceFactory.Token(_student, role: "guest");
+
+        using var denied = await SubmitAsync(nonMember);
+
+        Assert.Equal(HttpStatusCode.Forbidden, denied.StatusCode);
+        Assert.Equal(requestsBefore, factory.Attendance.Requests.Count);
+        using var reader = factory.CreateClient();
+        var summary = await reader.GetFromJsonAsync<FeedbackSummaryResponse>($"/events/{_event}/feedback-summary");
+        Assert.NotNull(summary);
+        Assert.Equal(0, summary.ResponseCount);
+
+        using var created = await SubmitAsync();
+        Assert.Equal(HttpStatusCode.Created, created.StatusCode);
+    }
+
+    [Fact]
     public async Task Submit_SomeoneElsesAttendanceRecord_Returns400AttendanceNotFound()
     {
         factory.Attendance.ReturnsRecord(new ProviderContracts.AttendanceResponse(_attendance, _event, Guid.NewGuid(), Guid.NewGuid(), DateTimeOffset.UtcNow));
