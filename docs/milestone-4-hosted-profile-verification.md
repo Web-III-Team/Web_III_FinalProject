@@ -1,5 +1,7 @@
 # Hosted Profile verification checkpoint
 
+> **Current manual-test status (reported November 22):** Dylan confirms the two-browser behavior checklist passed: independent sign-ins, upload/replacement visibility, cross-user denial and isolated sign-out. The demo is **no longer skipped**. Storage mode, tested revision and screenshot artifacts were not supplied. See [human test record](milestone-4-human-demo-record.md). Earlier skipped/unexecuted statements below describe previous checkpoints only. The 16 automated database skips remain unchanged.
+
 Recorded November 22, 2026 (America/Toronto). Owner: Dylan. Refs #36 #58 #37.
 Project: Web3Proj, ref jzshpulziyufhaindhhg. No credentials included.
 

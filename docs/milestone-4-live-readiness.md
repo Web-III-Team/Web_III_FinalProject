@@ -1,5 +1,7 @@
 # Profile live-readiness checkpoint — November 22, 2026
 
+> **Current manual-test status (reported November 22):** Dylan confirms the two-browser behavior checklist passed: independent sign-ins, upload/replacement visibility, cross-user denial and isolated sign-out. The demo is **no longer skipped**. Storage mode, tested revision and screenshot artifacts were not supplied. See [human test record](milestone-4-human-demo-record.md). Earlier skipped/unexecuted statements below describe previous checkpoints only. The 16 automated database skips remain unchanged.
+
 Owner: Dylan. Refs #36 #58. PR #83. Scope: read-only hosted readiness,
 local API smoke checks and signed-out browser UI. No hosted schema/data changed.
 

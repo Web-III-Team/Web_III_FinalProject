@@ -1,5 +1,7 @@
 # Milestone 4 threat model and configuration
 
+> **Current manual-test status (reported November 22):** Dylan confirms the two-browser behavior checklist passed: independent sign-ins, upload/replacement visibility, cross-user denial and isolated sign-out. The demo is **no longer skipped**. Storage mode, tested revision and screenshot artifacts were not supplied. See [human test record](milestone-4-human-demo-record.md). Earlier skipped/unexecuted statements below describe previous checkpoints only. The 16 automated database skips remain unchanged.
+
 Owner: Dylan. Updated November 22, 2026. Work item #37; tasks #59–#62.
 Reviewers required: Jaden and Felipe. Status: draft for peer review.
 Code evidence: security checkpoint `c893574`, profile client `acd7ae2`,
