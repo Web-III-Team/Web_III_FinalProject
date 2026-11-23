@@ -42,17 +42,7 @@ public sealed class ClubsEventsHttpIntegrationTests(SecurityFactory factory):ICl
         });
         using var staff=clubs.CreateClient();staff.DefaultRequestHeaders.Authorization=new AuthenticationHeaderValue("Bearer",factory.Tokens.Create(role:"staff"));
         var eventsRepo=new LifecycleRepository();
-        using var events=factory.WithWebHostBuilder(builder=>
-        {
-            builder.ConfigureAppConfiguration((_,config)=>config.AddInMemoryCollection(new Dictionary<string,string?>{["Services:Clubs:BaseUrl"]="http://localhost"}));
-            builder.ConfigureTestServices(services=>
-            {
-                services.RemoveAll<IEventRepository>();services.AddSingleton<IEventRepository>(eventsRepo);
-                // Only the transport is replaced. The production adapter calls the real Clubs routes and JWT handler.
-                services.AddHttpClient<IClubEligibilityClient,HttpClubEligibilityClient>()
-                    .ConfigurePrimaryHttpMessageHandler(()=>clubs.Server.CreateHandler());
-            });
-        });
+        using var events = EventsHost(eventsRepo, () => clubs.Server.CreateHandler(), "http://localhost");
         using var organizer=events.CreateClient();organizer.DefaultRequestHeaders.Authorization=new AuthenticationHeaderValue("Bearer",factory.Tokens.Create(role:"organizer"));
         var start=new DateTimeOffset(2026,12,1,12,0,0,TimeSpan.Zero);
         using var created=await organizer.PostAsJsonAsync("/events",new{clubId=clubsRepo.Club.Id,organizerId=TestTokens.Subject,title="Real contract",startsAt=start,endsAt=start.AddHours(1)});
@@ -66,6 +56,95 @@ public sealed class ClubsEventsHttpIntegrationTests(SecurityFactory factory):ICl
         using var published=await organizer.PostAsJsonAsync($"/events/{id}/publish",new{version=1});Assert.Equal(HttpStatusCode.OK,published.StatusCode);
         using var result=JsonDocument.Parse(await published.Content.ReadAsStringAsync());Assert.Equal("published",result.RootElement.GetProperty("status").GetString());
         Assert.Equal(2,eventsRepo.Writes);Assert.Equal(3,clubsRepo.EligibilityCalls);
+    }
+
+    [Theory]
+    [InlineData(TransportFailure.Connection)]
+    [InlineData(TransportFailure.Timeout)]
+    [InlineData(TransportFailure.InvalidData)]
+    public async Task Publish_ClubDependencyFailure_ReturnsSafe503WithoutChangingDraft(TransportFailure failure)
+    {
+        const string clubsBaseUrl = "https://clubs.example.test";
+        var repository = new LifecycleRepository();
+        var draft = repository.Seed();
+        var handler = new ClubFailureHandler(failure, draft.ClubId, draft.OrganizerId);
+        using var events = EventsHost(repository, () => handler, clubsBaseUrl, TimeSpan.FromMilliseconds(100));
+        using var organizer = events.CreateClient();
+        organizer.DefaultRequestHeaders.Authorization =
+            new AuthenticationHeaderValue("Bearer", factory.Tokens.Create(role: "organizer"));
+
+        using var response = await organizer.PostAsJsonAsync($"/events/{draft.Id}/publish", new { version = draft.Version });
+
+        Assert.Equal(HttpStatusCode.ServiceUnavailable, response.StatusCode);
+        var raw = await response.Content.ReadAsStringAsync();
+        using var json = JsonDocument.Parse(raw);
+        var error = json.RootElement;
+        Assert.Equal(3, error.EnumerateObject().Count());
+        Assert.Equal(503, error.GetProperty("status").GetInt32());
+        Assert.Equal("Club Registry is unavailable", error.GetProperty("title").GetString());
+        Assert.Equal("dependency_unavailable", error.GetProperty("code").GetString());
+        Assert.DoesNotContain(clubsBaseUrl, raw, StringComparison.Ordinal);
+        Assert.DoesNotContain(ClubFailureHandler.InternalDiagnostic, raw, StringComparison.Ordinal);
+        Assert.Equal(1, handler.Calls);
+        Assert.Equal(0, repository.Writes);
+        var saved = await repository.GetAsync(draft.Id, CancellationToken.None);
+        Assert.NotNull(saved);
+        Assert.Equal(draft.Status, saved.Status);
+        Assert.Equal(draft.Version, saved.Version);
+    }
+
+    private WebApplicationFactory<Events.Api.Program> EventsHost(
+        LifecycleRepository repository,
+        Func<HttpMessageHandler> createHandler,
+        string clubsBaseUrl,
+        TimeSpan? timeout = null) =>
+        factory.WithWebHostBuilder(builder =>
+        {
+            builder.ConfigureAppConfiguration((_, config) => config.AddInMemoryCollection(
+                new Dictionary<string, string?> { ["Services:Clubs:BaseUrl"] = clubsBaseUrl }));
+            builder.ConfigureTestServices(services =>
+            {
+                services.RemoveAll<IEventRepository>();
+                services.AddSingleton<IEventRepository>(repository);
+                var clubsClient = services.AddHttpClient<IClubEligibilityClient, HttpClubEligibilityClient>()
+                    .ConfigurePrimaryHttpMessageHandler(createHandler);
+                if (timeout is { } duration)
+                    clubsClient.ConfigureHttpClient(client => client.Timeout = duration);
+            });
+        });
+
+    public enum TransportFailure
+    {
+        Connection,
+        Timeout,
+        InvalidData
+    }
+
+    private sealed class ClubFailureHandler(TransportFailure failure, Guid clubId, Guid organizerId) : HttpMessageHandler
+    {
+        public const string InternalDiagnostic = "synthetic internal Clubs diagnostic";
+        public int Calls { get; private set; }
+
+        protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            Calls++;
+            switch (failure)
+            {
+                case TransportFailure.Connection:
+                    throw new HttpRequestException(InternalDiagnostic);
+                case TransportFailure.Timeout:
+                    await Task.Delay(Timeout.InfiniteTimeSpan, cancellationToken);
+                    throw new InvalidOperationException("The test handler must be cancelled by the HTTP timeout.");
+                case TransportFailure.InvalidData:
+                    // The IDs match and the club is active, but the required organizer flag is absent.
+                    return new HttpResponseMessage(HttpStatusCode.OK)
+                    {
+                        Content = JsonContent.Create(new { clubId, organizerId, isActive = true, diagnostic = InternalDiagnostic })
+                    };
+                default:
+                    throw new ArgumentOutOfRangeException(nameof(failure));
+            }
+        }
     }
 
     private sealed class ClubRepository:IClubRepository

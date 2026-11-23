@@ -1,5 +1,6 @@
 using System.Net;
 using System.Net.Http.Json;
+using Clubs.Api.Contracts;
 using Events.Api.Integration;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.FileProviders;
@@ -20,9 +21,15 @@ public sealed class ClubEligibilityClientTests : IClassFixture<SecurityFactory>
     {
         var handler = new Handler(request =>
         {
-            Assert.Equal("Bearer", request.Headers.Authorization?.Scheme); Assert.Equal("test-token", request.Headers.Authorization?.Parameter);
-            Assert.Equal($"/clubs/{Club}/organizers/{Organizer}/eligibility", request.RequestUri?.AbsolutePath);
-            return new(HttpStatusCode.OK) { Content = JsonContent.Create(new { clubId = Club, organizerId = Organizer, isActive = active, isOrganizer = assigned }) };
+            Assert.Equal(HttpMethod.Get, request.Method);
+            Assert.Equal($"/clubs/{Club}/organizers/{Organizer}/eligibility", request.RequestUri?.PathAndQuery);
+            Assert.Null(request.Content);
+            Assert.Equal("Bearer", request.Headers.Authorization?.Scheme);
+            Assert.Equal("test-token", request.Headers.Authorization?.Parameter);
+            return new(HttpStatusCode.OK)
+            {
+                Content = JsonContent.Create(new ClubEligibilityResponse(Club, Organizer, active, assigned))
+            };
         });
         Assert.Equal(expected, await Client(handler).CheckAsync(Club, Organizer, "test-token", CancellationToken.None));
     }
