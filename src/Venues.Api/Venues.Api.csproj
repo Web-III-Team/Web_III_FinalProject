@@ -6,6 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
     <NoWarn>$(NoWarn);ASP0027</NoWarn>
+    <UserSecretsId>club-events-venues-api</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
