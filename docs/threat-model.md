@@ -187,3 +187,11 @@ Registration/Attendance: it is now restricted to Development/Testing. See
 [the review record](milestone-4-dylan-review.md) and the services' DependencyAddressTests.
 Those tests passed; the earlier residual-risk statements remain dated baseline
 observations. This is not a claim that every other consumer's URL handling was audited.
+
+## Latest code integration
+
+Jaden's latest work through b55b91e is now included. His Feedback verification,
+Venue role/fallback/CORS controls and Profile backend are covered by the combined
+run recorded in [current status](milestone-4-dylan-status.md). This updates the
+older baseline findings; it does not verify live bucket/database/TLS or replace
+required peer accuracy review. Profile's local 5175 CORS mismatch is fixed and tested.

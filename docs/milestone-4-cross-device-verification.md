@@ -148,3 +148,11 @@ and signed-out browser UI passed; its screenshot is captured. Hosted metadata
 showed no profile table or profile-pictures bucket, and Profile server credentials
 were absent locally. This evidence does not complete the real two-browser
 persistent-storage journey or task #58.
+
+## Current local CORS configuration
+
+The integration-completion checkpoint now includes localhost:5175 and localhost:5177
+in the Profile Development allowlist. The earlier process override is no longer
+required for the normal Development launch. Production origins still need explicit
+configuration. Hosted storage prerequisites remain unfulfilled; see
+[consolidated status](milestone-4-dylan-status.md).

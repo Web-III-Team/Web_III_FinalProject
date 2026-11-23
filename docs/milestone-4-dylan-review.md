@@ -42,3 +42,11 @@ include Jaden's locally integrated Profile backend; require its separate review
 and shared-branch integration before accepting this dependent work. Do not close
 issues solely because these checkpoints compile or offline tests pass. No merge
 is authorized or claimed by this review record.
+
+## Latest integration status
+
+Jaden's latest changes through b55b91e are now locally integrated and validated;
+the earlier b5aef9d-only limitation is historical. The Development CORS origin
+mismatch was fixed and tested. PRs #83/#84 were explicitly closed without merge
+at the user's request. See [current consolidated status](milestone-4-dylan-status.md)
+for 692 passing backend tests, 16 skips and remaining live/human gates.
