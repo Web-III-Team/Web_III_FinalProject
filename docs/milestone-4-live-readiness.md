@@ -58,3 +58,12 @@ acceptance remain pending. Prior automated results remain 593 backend passed /
 
 Independent review and merge are still pending. Hosted readiness inspection is
 not approval to apply schema, widen permissions or disclose privileged keys.
+
+## Superseding hosted setup result — November 22
+
+The Profile table/private bucket have now been provisioned and their permissions,
+limits and SQL constraints verified. See [hosted verification](milestone-4-hosted-profile-verification.md).
+The original missing-schema observation above is historical. Server secrets are
+still unavailable, and the user directed skipping the remaining real sign-in/
+two-browser demonstration if it could not be completed autonomously. That check
+is skipped, not passed; no course requirement is waived by this record.
