@@ -21,6 +21,7 @@ When asked to write or update tests, follow the R-PIV validate phase:
    - Valid token, wrong scope → 403 Forbidden
    - Valid token, correct scope → expected success response
    - Public endpoint → 200 without token
+   - Browser sign-out coverage → Open a protected page while signed in, complete logout through the app, and verify the same browser session must sign in again to reopen the page. If independent sessions are supported, verify the other session stays signed in.
 
 ## Test naming convention
 `MethodOrEndpoint_Scenario_ExpectedResult`

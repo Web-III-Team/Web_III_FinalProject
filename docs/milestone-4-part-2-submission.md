@@ -19,3 +19,7 @@ Pinning the merged integration revision mattered: historical feature evidence re
 Dylan's perspective is pending. Ask what helped, what was confusing or unnecessary, and what to change next time; do not invent his answer.
 
 GitHub review venue: [draft PR #96](https://github.com/Web-III-Team/Web_III_FinalProject/pull/96), opened 2026-11-30; not merged, teammate approval pending. This is not an Azure DevOps PR or a Lea submission.
+
+## Felipe’s Home Service Booking Platform review
+
+The [review record](milestone-4-home-service-booking-review.md) captures both peer commits, the 764 passing tests on the review branch, the rejected missing-feature candidate, and Felipe’s confirmation of the logout coverage gap. [Azure Boards Issue #62](https://dev.azure.com/2468641/Home%20Service%20Booking%20Platform/_workitems/edit/62) tracks the P2 follow-up. The [Testing Skill](../.github/skills/testing.md) now requires checking browser sign-out with the same signed-in session.
