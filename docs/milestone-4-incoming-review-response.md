@@ -36,3 +36,7 @@ Checked all current threat-model test-file links exist. Incoming receipt hashes 
 ## Checkpoint and next work
 
 This response fixes documentation/guidance and records honest dispositions; it is not completion of runtime security work. Next checkpoint: dimension-limit design/tests under #97, then upload-rate policy/tests under #98. Preserve each checkpoint commit and obtain teammate review through a PR targeting feature/milestone-4-security. Do not merge directly into integration or reinterpret this review as pre-merge approval.
+
+## Publication
+
+[Draft PR #100](https://github.com/Web-III-Team/Web_III_FinalProject/pull/100) targets feature/milestone-4-security. Documentation/evidence checkpoint commit: 0530ba4. Not merged; teammate review pending. #97 and #98 remain open runtime work.
