@@ -38,7 +38,7 @@ The threat model states: *"No secrets in the repo — verified by git log --all 
 - `src/CaseService.Api/appsettings.json` — `"Key": "missingpiece-dev-key"` committed
 - `src/ProgressService.Api/appsettings.json` — same value committed
 
-**Work item:** Reviewing team does not have write access to this repository. Full draft is below — please create this issue on your tracker and assign an owner. Do not assign one of your members on our behalf.
+**Work item filed:** https://github.com/MariyaBenlazrek/TheMissingPiece/issues/44
 
 ---
 
@@ -116,6 +116,18 @@ Format detection from bytes (PNG signature / JPEG SOI), 2 MB cap, structure vali
 | Interview | ✓ `AuthTests.cs` | n/a | — |
 | Progress | ✓ `AuthTests.cs` | n/a | — |
 | Platform | — | — | ✓ `PlayerJourneyTests` (E2E) |
+
+---
+
+## Inbound finding — their review of our repository
+
+The peer team reviewed our `feature/milestone-4-security` branch and filed one finding against our Profile service:
+
+**Title:** Reject profile-picture uploads whose dimensions exceed a documented limit  
+**Severity:** P2 — Profile picture  
+**Work item:** https://github.com/Web-III-Team/Web_III_FinalProject/issues/97 (assigned to DylanMassouras)
+
+`ProfileImageValidator` reads width and height from the PNG/JPEG header but only rejects zero dimensions. Files under 2 MB with arbitrarily large declared dimensions are accepted and stored. The finding is valid — our threat model does not document a dimension limit and no max-dimension rule exists in `ProfileImageRules`.
 
 ---
 
