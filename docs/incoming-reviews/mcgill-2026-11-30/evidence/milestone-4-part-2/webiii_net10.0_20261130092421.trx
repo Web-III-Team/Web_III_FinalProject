@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="fb96004b-a4ac-4f65-a37a-16325941fc78" name="owagb@KAIBACORP2 2026-11-30 09:24:17" runUser="KAIBACORP2\owagb" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-30T09:24:17.6636892-05:00" queuing="2026-11-30T09:24:17.6636898-05:00" start="2026-11-30T09:24:09.3044071-05:00" finish="2026-11-30T09:24:20.5840109-05:00" />
+  <TestSettings name="default" id="9c15b990-4845-4af1-bc5d-79f8b14095ae">
+    <Deployment runDeploymentRoot="owagb_KAIBACORP2_2026-11-30_09_24_17" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="d840e854-3908-4a71-8738-4b000d0a549b" testId="23b1e4b7-f36c-3f9f-1e47-d18cde046f58" testName="Clubs.UnitTests.ClubTests.Constructor_ExcessiveCompatibilityExpansion_RejectsInput" computerName="KAIBACORP2" duration="00:00:00.0335436" startTime="2026-11-30T09:24:17.3336516-05:00" endTime="2026-11-30T09:24:17.3340175-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d840e854-3908-4a71-8738-4b000d0a549b" />
+    <UnitTestResult executionId="acd340c7-d80c-4fab-9dbb-78bd7c6ffcb2" testId="8798d879-0fee-9fd8-d192-63c78f1d53e6" testName="Clubs.UnitTests.ClubTests.Constructor_NameLengthBoundary_Accepts100Rejects101" computerName="KAIBACORP2" duration="00:00:00.0321685" startTime="2026-11-30T09:24:17.4271340-05:00" endTime="2026-11-30T09:24:17.4424835-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="acd340c7-d80c-4fab-9dbb-78bd7c6ffcb2" />
+    <UnitTestResult executionId="8781e91c-f7e8-430a-bfaf-f75dd04032f4" testId="aefb4c41-3039-f66d-6d3a-59769ae7fb7c" testName="Clubs.UnitTests.ClubTests.Constructor_TurkishCurrentCulture_NormalizationRemainsInvariant" computerName="KAIBACORP2" duration="00:00:00.0376188" startTime="2026-11-30T09:24:17.3871353-05:00" endTime="2026-11-30T09:24:17.3875901-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8781e91c-f7e8-430a-bfaf-f75dd04032f4" />
+    <UnitTestResult executionId="ca23673e-2f10-4928-a629-43f5e2e84e2a" testId="5cbcb077-6198-15e9-c75b-accc8340a8c1" testName="Clubs.UnitTests.ClubManagementTests.SetActive_RepeatedChanges_PreserveClubIdentityAndName" computerName="KAIBACORP2" duration="00:00:00.0005854" startTime="2026-11-30T09:24:17.3873986-05:00" endTime="2026-11-30T09:24:17.3874825-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ca23673e-2f10-4928-a629-43f5e2e84e2a" />
+    <UnitTestResult executionId="e0ed24c5-4d38-46c8-9e84-9b62deb9a3a7" testId="8eb23fbd-f521-7b65-3d86-5bf987485593" testName="Clubs.UnitTests.ClubTests.Constructor_EmptyId_RejectsInput" computerName="KAIBACORP2" duration="00:00:00.0002240" startTime="2026-11-30T09:24:17.6266243-05:00" endTime="2026-11-30T09:24:17.6268538-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e0ed24c5-4d38-46c8-9e84-9b62deb9a3a7" />
+    <UnitTestResult executionId="d1b95642-e7f5-4f03-a0e7-56dc3ed0ac96" testId="116afc3d-0571-adae-2057-22f54bea566a" testName="Clubs.UnitTests.ClubTests.Constructor_MissingName_RejectsInput(name: &quot;&quot;)" computerName="KAIBACORP2" duration="00:00:00.0000215" startTime="2026-11-30T09:24:17.1266433-05:00" endTime="2026-11-30T09:24:17.1266792-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d1b95642-e7f5-4f03-a0e7-56dc3ed0ac96" />
+    <UnitTestResult executionId="0e31d194-06e6-4605-8f0e-1f82e5093046" testId="d87ac53b-4113-811a-a703-5f5443ff9a88" testName="Clubs.UnitTests.ClubManagementTests.OrganizerAssignment_ValidIds_PreservesBothReferences" computerName="KAIBACORP2" duration="00:00:00.0699690" startTime="2026-11-30T09:24:17.1234046-05:00" endTime="2026-11-30T09:24:17.3872171-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0e31d194-06e6-4605-8f0e-1f82e5093046" />
+    <UnitTestResult executionId="0ac83a76-d06b-43da-a4f1-6bdcb00a452d" testId="f1376d46-1f86-fdf3-61c7-c4601b09bda1" testName="Clubs.UnitTests.ClubManagementTests.OrganizerAssignment_EmptyReference_RejectsInput(emptyClub: True)" computerName="KAIBACORP2" duration="00:00:00.0003101" startTime="2026-11-30T09:24:17.0194816-05:00" endTime="2026-11-30T09:24:17.0195389-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0ac83a76-d06b-43da-a4f1-6bdcb00a452d" />
+    <UnitTestResult executionId="806a5e2a-6577-4936-bba7-54edfddfeee0" testId="b9de2c84-7142-4246-d928-a31992592292" testName="Clubs.UnitTests.ClubTests.Constructor_InternalControlCharacter_RejectsInput(name: &quot;Chess\tClub&quot;)" computerName="KAIBACORP2" duration="00:00:00.0002714" startTime="2026-11-30T09:24:17.1246795-05:00" endTime="2026-11-30T09:24:17.1249710-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="806a5e2a-6577-4936-bba7-54edfddfeee0" />
+    <UnitTestResult executionId="ef225128-3e30-4db3-b683-b72e0d1c399e" testId="39daf98e-a9e4-a692-331a-2e649a0687a6" testName="Clubs.UnitTests.ClubTests.Constructor_OuterWhitespace_TrimsBeforeValidation" computerName="KAIBACORP2" duration="00:00:00.0001637" startTime="2026-11-30T09:24:17.4860604-05:00" endTime="2026-11-30T09:24:17.4862251-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ef225128-3e30-4db3-b683-b72e0d1c399e" />
+    <UnitTestResult executionId="fcf95be4-98e3-4f69-bbc1-6b8711271f9b" testId="1e88df2e-3ea2-6d89-5bfe-0f692fbbc484" testName="Clubs.UnitTests.ClubTests.Constructor_MissingName_RejectsInput(name: null)" computerName="KAIBACORP2" duration="00:00:00.0001482" startTime="2026-11-30T09:24:17.1265285-05:00" endTime="2026-11-30T09:24:17.1265685-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fcf95be4-98e3-4f69-bbc1-6b8711271f9b" />
+    <UnitTestResult executionId="66f2f52d-b687-4e5e-bde6-f7ce55c13ec0" testId="b8a2e51b-5507-5758-5796-85cb9f5dd745" testName="Clubs.UnitTests.ClubTests.Constructor_MissingName_RejectsInput(name: &quot; \t\n&quot;)" computerName="KAIBACORP2" duration="00:00:00.0002847" startTime="2026-11-30T09:24:17.1260098-05:00" endTime="2026-11-30T09:24:17.1262826-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="66f2f52d-b687-4e5e-bde6-f7ce55c13ec0" />
+    <UnitTestResult executionId="a7277300-0859-415b-b555-06e41e4107db" testId="1f062a6e-9f5e-ec4c-ff04-3727b672910a" testName="Clubs.UnitTests.ClubTests.Constructor_InternalControlCharacter_RejectsInput(name: &quot;Chess\nClub&quot;)" computerName="KAIBACORP2" duration="00:00:00.0000328" startTime="2026-11-30T09:24:17.1254425-05:00" endTime="2026-11-30T09:24:17.1254827-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a7277300-0859-415b-b555-06e41e4107db" />
+    <UnitTestResult executionId="0f1e1b80-758a-4639-b6e3-4cc96b1d45cb" testId="c8020ce2-b590-0225-a738-85113c320878" testName="Clubs.UnitTests.ClubManagementTests.OrganizerAssignment_EmptyReference_RejectsInput(emptyClub: False)" computerName="KAIBACORP2" duration="00:00:00.2870227" startTime="2026-11-30T09:24:16.6971385-05:00" endTime="2026-11-30T09:24:16.8976158-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0f1e1b80-758a-4639-b6e3-4cc96b1d45cb" />
+    <UnitTestResult executionId="7ae0141c-0e9f-49e5-84d7-fd10db834ad8" testId="d4231047-2561-dea5-12ea-002a0d600b8d" testName="Clubs.UnitTests.ClubTests.Constructor_InvalidUnicode_RejectsInput" computerName="KAIBACORP2" duration="00:00:00.0268545" startTime="2026-11-30T09:24:17.3883219-05:00" endTime="2026-11-30T09:24:17.4268480-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7ae0141c-0e9f-49e5-84d7-fd10db834ad8" />
+    <UnitTestResult executionId="506bfd57-5845-4321-973b-891ae8e7d912" testId="5a686862-8d72-6a31-d391-caa2b6abe423" testName="Clubs.UnitTests.ClubTests.Constructor_ComposedAndDecomposedUnicode_ShareUniquenessKey" computerName="KAIBACORP2" duration="00:00:00.0011855" startTime="2026-11-30T09:24:17.3347065-05:00" endTime="2026-11-30T09:24:17.3868322-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="506bfd57-5845-4321-973b-891ae8e7d912" />
+    <UnitTestResult executionId="adfad330-37d8-46be-b7f2-acb6fe653640" testId="836971a6-1573-4711-6e9d-98ff8b4afb20" testName="Clubs.UnitTests.ClubTests.Constructor_ValidName_PreservesTrimmedDisplayAndStartsActive" computerName="KAIBACORP2" duration="00:00:00.0002191" startTime="2026-11-30T09:24:17.3880658-05:00" endTime="2026-11-30T09:24:17.3881573-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="adfad330-37d8-46be-b7f2-acb6fe653640" />
+    <UnitTestResult executionId="32f4a0e2-4f5d-4f64-a1ba-3e4e6cbd8af8" testId="43b8355a-c7be-dd25-0233-986f2634a6fc" testName="Clubs.UnitTests.ClubTests.Constructor_CaseAndCompatibilityVariants_ShareUniquenessKey" computerName="KAIBACORP2" duration="00:00:00.0001877" startTime="2026-11-30T09:24:17.3877953-05:00" endTime="2026-11-30T09:24:17.3878761-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="32f4a0e2-4f5d-4f64-a1ba-3e4e6cbd8af8" />
+    <UnitTestResult executionId="cff623c2-42aa-43c4-bbdc-e8664a2573f0" testId="b5a94a29-4e4a-e04f-3405-b5b50f108ed6" testName="Clubs.UnitTests.ClubTests.Constructor_InternalControlCharacter_RejectsInput(name: &quot;Chess\0Club&quot;)" computerName="KAIBACORP2" duration="00:00:00.2416937" startTime="2026-11-30T09:24:16.7202539-05:00" endTime="2026-11-30T09:24:16.7493652-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cff623c2-42aa-43c4-bbdc-e8664a2573f0" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Clubs.UnitTests.ClubManagementTests.OrganizerAssignment_EmptyReference_RejectsInput(emptyClub: True)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="f1376d46-1f86-fdf3-61c7-c4601b09bda1">
+      <Execution id="0ac83a76-d06b-43da-a4f1-6bdcb00a452d" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubManagementTests" name="OrganizerAssignment_EmptyReference_RejectsInput" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_CaseAndCompatibilityVariants_ShareUniquenessKey" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="43b8355a-c7be-dd25-0233-986f2634a6fc">
+      <Execution id="32f4a0e2-4f5d-4f64-a1ba-3e4e6cbd8af8" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_CaseAndCompatibilityVariants_ShareUniquenessKey" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_TurkishCurrentCulture_NormalizationRemainsInvariant" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="aefb4c41-3039-f66d-6d3a-59769ae7fb7c">
+      <Execution id="8781e91c-f7e8-430a-bfaf-f75dd04032f4" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_TurkishCurrentCulture_NormalizationRemainsInvariant" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_InternalControlCharacter_RejectsInput(name: &quot;Chess\nClub&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="1f062a6e-9f5e-ec4c-ff04-3727b672910a">
+      <Execution id="a7277300-0859-415b-b555-06e41e4107db" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_InternalControlCharacter_RejectsInput" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_EmptyId_RejectsInput" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="8eb23fbd-f521-7b65-3d86-5bf987485593">
+      <Execution id="e0ed24c5-4d38-46c8-9e84-9b62deb9a3a7" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_EmptyId_RejectsInput" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubManagementTests.SetActive_RepeatedChanges_PreserveClubIdentityAndName" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="5cbcb077-6198-15e9-c75b-accc8340a8c1">
+      <Execution id="ca23673e-2f10-4928-a629-43f5e2e84e2a" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubManagementTests" name="SetActive_RepeatedChanges_PreserveClubIdentityAndName" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_InternalControlCharacter_RejectsInput(name: &quot;Chess\tClub&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="b9de2c84-7142-4246-d928-a31992592292">
+      <Execution id="806a5e2a-6577-4936-bba7-54edfddfeee0" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_InternalControlCharacter_RejectsInput" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_NameLengthBoundary_Accepts100Rejects101" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="8798d879-0fee-9fd8-d192-63c78f1d53e6">
+      <Execution id="acd340c7-d80c-4fab-9dbb-78bd7c6ffcb2" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_NameLengthBoundary_Accepts100Rejects101" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_MissingName_RejectsInput(name: null)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="1e88df2e-3ea2-6d89-5bfe-0f692fbbc484">
+      <Execution id="fcf95be4-98e3-4f69-bbc1-6b8711271f9b" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_MissingName_RejectsInput" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_ValidName_PreservesTrimmedDisplayAndStartsActive" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="836971a6-1573-4711-6e9d-98ff8b4afb20">
+      <Execution id="adfad330-37d8-46be-b7f2-acb6fe653640" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_ValidName_PreservesTrimmedDisplayAndStartsActive" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_ComposedAndDecomposedUnicode_ShareUniquenessKey" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="5a686862-8d72-6a31-d391-caa2b6abe423">
+      <Execution id="506bfd57-5845-4321-973b-891ae8e7d912" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_ComposedAndDecomposedUnicode_ShareUniquenessKey" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_InvalidUnicode_RejectsInput" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="d4231047-2561-dea5-12ea-002a0d600b8d">
+      <Execution id="7ae0141c-0e9f-49e5-84d7-fd10db834ad8" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_InvalidUnicode_RejectsInput" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_ExcessiveCompatibilityExpansion_RejectsInput" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="23b1e4b7-f36c-3f9f-1e47-d18cde046f58">
+      <Execution id="d840e854-3908-4a71-8738-4b000d0a549b" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_ExcessiveCompatibilityExpansion_RejectsInput" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubManagementTests.OrganizerAssignment_ValidIds_PreservesBothReferences" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="d87ac53b-4113-811a-a703-5f5443ff9a88">
+      <Execution id="0e31d194-06e6-4605-8f0e-1f82e5093046" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubManagementTests" name="OrganizerAssignment_ValidIds_PreservesBothReferences" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_InternalControlCharacter_RejectsInput(name: &quot;Chess\0Club&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="b5a94a29-4e4a-e04f-3405-b5b50f108ed6">
+      <Execution id="cff623c2-42aa-43c4-bbdc-e8664a2573f0" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_InternalControlCharacter_RejectsInput" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_OuterWhitespace_TrimsBeforeValidation" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="39daf98e-a9e4-a692-331a-2e649a0687a6">
+      <Execution id="ef225128-3e30-4db3-b683-b72e0d1c399e" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_OuterWhitespace_TrimsBeforeValidation" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_MissingName_RejectsInput(name: &quot;&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="116afc3d-0571-adae-2057-22f54bea566a">
+      <Execution id="d1b95642-e7f5-4f03-a0e7-56dc3ed0ac96" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_MissingName_RejectsInput" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubTests.Constructor_MissingName_RejectsInput(name: &quot; \t\n&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="b8a2e51b-5507-5758-5796-85cb9f5dd745">
+      <Execution id="66f2f52d-b687-4e5e-bde6-f7ce55c13ec0" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubTests" name="Constructor_MissingName_RejectsInput" />
+    </UnitTest>
+    <UnitTest name="Clubs.UnitTests.ClubManagementTests.OrganizerAssignment_EmptyReference_RejectsInput(emptyClub: False)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\clubs.unittests\bin\debug\net10.0\clubs.unittests.dll" id="c8020ce2-b590-0225-a738-85113c320878">
+      <Execution id="0f1e1b80-758a-4639-b6e3-4cc96b1d45cb" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Clubs.UnitTests.ClubManagementTests" name="OrganizerAssignment_EmptyReference_RejectsInput" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="23b1e4b7-f36c-3f9f-1e47-d18cde046f58" executionId="d840e854-3908-4a71-8738-4b000d0a549b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8798d879-0fee-9fd8-d192-63c78f1d53e6" executionId="acd340c7-d80c-4fab-9dbb-78bd7c6ffcb2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aefb4c41-3039-f66d-6d3a-59769ae7fb7c" executionId="8781e91c-f7e8-430a-bfaf-f75dd04032f4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5cbcb077-6198-15e9-c75b-accc8340a8c1" executionId="ca23673e-2f10-4928-a629-43f5e2e84e2a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8eb23fbd-f521-7b65-3d86-5bf987485593" executionId="e0ed24c5-4d38-46c8-9e84-9b62deb9a3a7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="116afc3d-0571-adae-2057-22f54bea566a" executionId="d1b95642-e7f5-4f03-a0e7-56dc3ed0ac96" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d87ac53b-4113-811a-a703-5f5443ff9a88" executionId="0e31d194-06e6-4605-8f0e-1f82e5093046" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f1376d46-1f86-fdf3-61c7-c4601b09bda1" executionId="0ac83a76-d06b-43da-a4f1-6bdcb00a452d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b9de2c84-7142-4246-d928-a31992592292" executionId="806a5e2a-6577-4936-bba7-54edfddfeee0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="39daf98e-a9e4-a692-331a-2e649a0687a6" executionId="ef225128-3e30-4db3-b683-b72e0d1c399e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1e88df2e-3ea2-6d89-5bfe-0f692fbbc484" executionId="fcf95be4-98e3-4f69-bbc1-6b8711271f9b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b8a2e51b-5507-5758-5796-85cb9f5dd745" executionId="66f2f52d-b687-4e5e-bde6-f7ce55c13ec0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1f062a6e-9f5e-ec4c-ff04-3727b672910a" executionId="a7277300-0859-415b-b555-06e41e4107db" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c8020ce2-b590-0225-a738-85113c320878" executionId="0f1e1b80-758a-4639-b6e3-4cc96b1d45cb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d4231047-2561-dea5-12ea-002a0d600b8d" executionId="7ae0141c-0e9f-49e5-84d7-fd10db834ad8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5a686862-8d72-6a31-d391-caa2b6abe423" executionId="506bfd57-5845-4321-973b-891ae8e7d912" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="836971a6-1573-4711-6e9d-98ff8b4afb20" executionId="adfad330-37d8-46be-b7f2-acb6fe653640" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="43b8355a-c7be-dd25-0233-986f2634a6fc" executionId="32f4a0e2-4f5d-4f64-a1ba-3e4e6cbd8af8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b5a94a29-4e4a-e04f-3405-b5b50f108ed6" executionId="cff623c2-42aa-43c4-bbdc-e8664a2573f0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="19" executed="19" passed="19" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:02.56]   Discovering: Clubs.UnitTests&#xD;
+[xUnit.net 00:00:04.32]   Discovered:  Clubs.UnitTests&#xD;
+[xUnit.net 00:00:04.67]   Starting:    Clubs.UnitTests&#xD;
+[xUnit.net 00:00:06.31]   Finished:    Clubs.UnitTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

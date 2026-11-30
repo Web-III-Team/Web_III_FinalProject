@@ -38,10 +38,14 @@ still need attaching. Keep remaining evidence/review requirements visible withou
 claiming an independent teammate approval or repeating passwords/tokens in reports.
 The test date itself was not specified; November 22 is the reporting date.
 
-## Unchanged automated evidence
+## Historical automated evidence at the attestation checkpoint
 
-Latest captured results remain 692 backend passed, 0 failed, 16 PostgreSQL checks
+At this original checkpoint, captured results were 692 backend passed, 0 failed, 16 PostgreSQL checks
 skipped; 35 client passed, 0 failed/skipped; backend build 0 warnings/errors. No
 application source changed and tests were not rerun for this attestation update.
 The 16 database skips are unrelated to this manual-status correction and remain
 skipped. See [full logs](evidence/milestone-4/README.md).
+
+## November 30 evidence clarification
+
+Incoming peer review flagged missing exact tested revision, storage mode and screenshots. Those fields remain unknown; do not reconstruct them from later setup instructions or from automated tests. The original human-reported behavior remains passed, not skipped. [Fresh automated evidence](evidence/milestone-4-peer-response/README.md) independently records 769 passed, 0 failed and 16 skipped against runtime source 9750ecb; it does not retrospectively verify this live session. Related #58/#99 remain the evidence follow-up references.

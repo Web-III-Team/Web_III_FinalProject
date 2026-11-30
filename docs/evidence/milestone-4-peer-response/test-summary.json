@@ -1,0 +1,177 @@
+{
+  "runtimeSourceSha": "9750ecbd01b448759af78c6f7d2da6cce9653cbf",
+  "date": "2026-11-30 America/Toronto",
+  "projects": [
+    {
+      "project": "Attendance.IntegrationTests",
+      "file": "peer-response_net10.0_20261130110340.trx",
+      "total": 75,
+      "passed": 75,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 75
+      }
+    },
+    {
+      "project": "Registration.UnitTests",
+      "file": "peer-response_net10.0_20261130110341.trx",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 2
+      }
+    },
+    {
+      "project": "Attendance.UnitTests",
+      "file": "peer-response_net10.0_20261130110342.trx",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 2
+      }
+    },
+    {
+      "project": "Clubs.UnitTests",
+      "file": "peer-response_net10.0_20261130110343.trx",
+      "total": 19,
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 19
+      }
+    },
+    {
+      "project": "Events.UnitTests",
+      "file": "peer-response_net10.0_20261130110344.trx",
+      "total": 20,
+      "passed": 20,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 20
+      }
+    },
+    {
+      "project": "Profile.UnitTests",
+      "file": "peer-response_net10.0_20261130110345.trx",
+      "total": 50,
+      "passed": 50,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 50
+      }
+    },
+    {
+      "project": "Feedback.ContractTests",
+      "file": "peer-response_net10.0_20261130110353.trx",
+      "total": 38,
+      "passed": 38,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 38
+      }
+    },
+    {
+      "project": "Profile.E2ETests",
+      "file": "peer-response_net10.0_20261130110354.trx",
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 6
+      }
+    },
+    {
+      "project": "Feedback.Api.Tests",
+      "file": "peer-response_net10.0_20261130110355.trx",
+      "total": 40,
+      "passed": 36,
+      "failed": 0,
+      "skipped": 4,
+      "outcomes": {
+        "Passed": 36,
+        "NotExecuted": 4
+      }
+    },
+    {
+      "project": "Venues.UnitTests",
+      "file": "peer-response_net10.0_20261130110356.trx",
+      "total": 74,
+      "passed": 74,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 74
+      }
+    },
+    {
+      "project": "Registration.IntegrationTests",
+      "file": "peer-response_net10.0_20261130110357.trx",
+      "total": 71,
+      "passed": 71,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 71
+      }
+    },
+    {
+      "project": "Feedback.UnitTests",
+      "file": "peer-response_net10.0_20261130110358.trx",
+      "total": 45,
+      "passed": 45,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 45
+      }
+    },
+    {
+      "project": "Clubs.IntegrationTests",
+      "file": "peer-response_net10.0_20261130110359.trx",
+      "total": 116,
+      "passed": 110,
+      "failed": 0,
+      "skipped": 6,
+      "outcomes": {
+        "Passed": 110,
+        "NotExecuted": 6
+      }
+    },
+    {
+      "project": "Events.IntegrationTests",
+      "file": "peer-response_net10.0_20261130110400.trx",
+      "total": 169,
+      "passed": 163,
+      "failed": 0,
+      "skipped": 6,
+      "outcomes": {
+        "Passed": 163,
+        "NotExecuted": 6
+      }
+    },
+    {
+      "project": "Profile.IntegrationTests",
+      "file": "peer-response_net10.0_20261130110410.trx",
+      "total": 58,
+      "passed": 58,
+      "failed": 0,
+      "skipped": 0,
+      "outcomes": {
+        "Passed": 58
+      }
+    }
+  ],
+  "passed": 769,
+  "failed": 0,
+  "skipped": 16
+}
