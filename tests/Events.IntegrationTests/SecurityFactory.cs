@@ -23,7 +23,8 @@ public sealed class SecurityFactory : WebApplicationFactory<Events.Api.Program>
             {
                 ["Auth:Authority"] = TestTokens.Issuer,
                 ["Auth:Audience"] = TestTokens.Audience,
-                ["ConnectionStrings:EventsDb"] = null
+                ["ConnectionStrings:EventsDb"] = null,
+                ["Services:Clubs:BaseUrl"] = null
             }));
         builder.ConfigureTestServices(services =>
             services.PostConfigure<JwtBearerOptions>(JwtBearerDefaults.AuthenticationScheme, options =>

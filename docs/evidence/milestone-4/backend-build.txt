@@ -1,0 +1,45 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Profile.Domain -> <workspace>\src\Profile.Domain\bin\Debug\net10.0\Profile.Domain.dll
+  Feedback.Domain -> <workspace>\src\Feedback.Domain\bin\Debug\net10.0\Feedback.Domain.dll
+  Attendance.Domain -> <workspace>\src\Attendance.Domain\bin\Debug\net10.0\Attendance.Domain.dll
+  Events.Domain -> <workspace>\src\Events.Domain\bin\Debug\net10.0\Events.Domain.dll
+  Clubs.Domain -> <workspace>\src\Clubs.Domain\bin\Debug\net10.0\Clubs.Domain.dll
+  Registration.Domain -> <workspace>\src\Registration.Domain\bin\Debug\net10.0\Registration.Domain.dll
+  Venues.Domain -> <workspace>\src\Venues.Domain\bin\Debug\net10.0\Venues.Domain.dll
+  Feedback.Demo -> <workspace>\src\Feedback.Demo\bin\Debug\net10.0\Feedback.Demo.dll
+  Profile.Data -> <workspace>\src\Profile.Data\bin\Debug\net10.0\Profile.Data.dll
+  Events.Data -> <workspace>\src\Events.Data\bin\Debug\net10.0\Events.Data.dll
+  Clubs.Data -> <workspace>\src\Clubs.Data\bin\Debug\net10.0\Clubs.Data.dll
+  Feedback.Data -> <workspace>\src\Feedback.Data\bin\Debug\net10.0\Feedback.Data.dll
+  Attendance.UnitTests -> <workspace>\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll
+  Attendance.Data -> <workspace>\src\Attendance.Data\bin\Debug\net10.0\Attendance.Data.dll
+  Clubs.UnitTests -> <workspace>\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll
+  Registration.Data -> <workspace>\src\Registration.Data\bin\Debug\net10.0\Registration.Data.dll
+  Events.UnitTests -> <workspace>\tests\Events.UnitTests\bin\Debug\net10.0\Events.UnitTests.dll
+  Venues.Data -> <workspace>\src\Venues.Data\bin\Debug\net10.0\Venues.Data.dll
+  Registration.UnitTests -> <workspace>\tests\Registration.UnitTests\bin\Debug\net10.0\Registration.UnitTests.dll
+  Feedback.Api.Tests -> <workspace>\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll
+  Feedback.Api -> <workspace>\src\Feedback.Api\bin\Debug\net10.0\Feedback.Api.dll
+  Clubs.Api -> <workspace>\src\Clubs.Api\bin\Debug\net10.0\Clubs.Api.dll
+  Registration.Api -> <workspace>\src\Registration.Api\bin\Debug\net10.0\Registration.Api.dll
+  Events.Api -> <workspace>\src\Events.Api\bin\Debug\net10.0\Events.Api.dll
+  Profile.Api -> <workspace>\src\Profile.Api\bin\Debug\net10.0\Profile.Api.dll
+  Attendance.Api -> <workspace>\src\Attendance.Api\bin\Debug\net10.0\Attendance.Api.dll
+  Registration.IntegrationTests -> <workspace>\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll
+  Venues.Api -> <workspace>\src\Venues.Api\bin\Debug\net10.0\Venues.Api.dll
+  Feedback.UnitTests -> <workspace>\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll
+  Profile.E2ETests -> <workspace>\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll
+  Feedback.ContractTests -> <workspace>\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll
+  Attendance.IntegrationTests -> <workspace>\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll
+  Venues.UnitTests -> <workspace>\tests\Venues.UnitTests\bin\Debug\net10.0\Venues.UnitTests.dll
+  Profile.IntegrationTests -> <workspace>\tests\Profile.IntegrationTests\bin\Debug\net10.0\Profile.IntegrationTests.dll
+  Profile.UnitTests -> <workspace>\tests\Profile.UnitTests\bin\Debug\net10.0\Profile.UnitTests.dll
+  Clubs.IntegrationTests -> <workspace>\tests\Clubs.IntegrationTests\bin\Debug\net10.0\Clubs.IntegrationTests.dll
+  Events.IntegrationTests -> <workspace>\tests\Events.IntegrationTests\bin\Debug\net10.0\Events.IntegrationTests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:14.85

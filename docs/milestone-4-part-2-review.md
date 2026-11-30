@@ -99,3 +99,9 @@ GitHub review venue: [draft PR #96](https://github.com/Web-III-Team/Web_III_Fina
 ## PR target correction — November 30
 
 PR #96 now targets feature/milestone-4-security. The branch creation history is retained. A prospective three-way merge completed without conflicts, and its src/ and tests/ trees exactly match the security target: no application or test files would be removed or changed by this review PR. No integration merge or teammate approval is claimed; draft/review gates remain in place.
+
+## Conflict resolution and merge authorization — November 30
+
+After PR #100 merged into feature/milestone-4-security at eb126f1, PR #96's Code Review checklist conflicted with the incoming-review response. Combined both versions: retain wrong-audience, owner/state transition, upload/resource-limit checks and the rule that public readability does not grant mutation permission. Imported all current security-branch work, including incoming evidence and tracking. Application and test trees are checked against the target without modifications.
+
+Dylan explicitly requested resolving conflicts and merging PR #96. That authorizes the merge action but is not represented as an independent teammate's pre-merge approval. No new live checks or tests are claimed for this guidance-only resolution; existing source-pinned results remain attributed to their prior runs. Retain the Part 2 branch after merge.

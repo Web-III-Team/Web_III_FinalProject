@@ -4,6 +4,7 @@ using System.Net.Http.Json;
 using System.Security.Claims;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.Extensions.DependencyInjection;
+using Venues.Api.Contracts;
 using Venues.Data.Repositories;
 using Venues.Domain.Services;
 using Xunit;
@@ -82,22 +83,38 @@ public sealed class VenueAuthTests : IClassFixture<AuthenticatedWebApplicationFa
         Assert.Equal(HttpStatusCode.Unauthorized, res.StatusCode);
     }
 
-    // ── AuthenticatedRead policy: any valid token is enough ──────────────────
+    // ── AuthenticatedRead policy: valid token with a member role (finding F4) ─
 
     [Fact]
-    public async Task GetRooms_ValidToken_NoRoleClaim_Returns200()
+    public async Task GetRooms_ValidToken_NoRoleClaim_Returns403()
     {
-        // GetRooms uses AuthenticatedRead — only requires a valid identity.
+        // AuthenticatedRead requires student, organizer or staff, like every other service's read policy.
         SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1")));
+        var res = await _client.GetAsync("/rooms");
+        Assert.Equal(HttpStatusCode.Forbidden, res.StatusCode);
+    }
+
+    [Fact]
+    public async Task GetRooms_ValidToken_StudentRole_Returns200()
+    {
+        SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1"), new Claim("user_role", "student")));
         var res = await _client.GetAsync("/rooms");
         Assert.Equal(HttpStatusCode.OK, res.StatusCode);
     }
 
     [Fact]
-    public async Task GetBooking_ValidToken_NoRoleClaim_Returns404NotForbidden()
+    public async Task GetBooking_ValidToken_NoRoleClaim_Returns403()
+    {
+        SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1")));
+        var res = await _client.GetAsync($"/venue-bookings/{Guid.NewGuid()}");
+        Assert.Equal(HttpStatusCode.Forbidden, res.StatusCode);
+    }
+
+    [Fact]
+    public async Task GetBooking_ValidToken_StudentRole_Returns404NotForbidden()
     {
         // 404 means auth passed — the booking ID just doesn't exist.
-        SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1")));
+        SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1"), new Claim("user_role", "student")));
         var res = await _client.GetAsync($"/venue-bookings/{Guid.NewGuid()}");
         Assert.Equal(HttpStatusCode.NotFound, res.StatusCode);
     }
@@ -119,6 +136,35 @@ public sealed class VenueAuthTests : IClassFixture<AuthenticatedWebApplicationFa
         SetBearer(TestJwtFactory.CreateToken(new Claim("sub", "user-1")));
         var res = await _client.PostAsync($"/venue-bookings/{Guid.NewGuid()}/cancel", null);
         Assert.Equal(HttpStatusCode.Forbidden, res.StatusCode);
+    }
+
+    [Fact]
+    public async Task CancelBooking_ValidStudent_Returns403AndLeavesActiveBookingUnchanged()
+    {
+        var subject = new Claim("sub", Guid.NewGuid().ToString());
+        var organizerToken = TestJwtFactory.CreateToken(subject, new Claim("user_role", "organizer"));
+        SetBearer(organizerToken);
+        var rooms = await _client.GetFromJsonAsync<RoomResponse[]>("/rooms");
+        Assert.NotNull(rooms);
+        var room = rooms.First();
+        var startsAt = new DateTimeOffset(2030, 1, 1, 12, 0, 0, TimeSpan.Zero);
+        var request = new CreateBookingRequest(room.Id, Guid.NewGuid(), startsAt, startsAt.AddHours(1), 1);
+        using var created = await _client.PostAsJsonAsync("/venue-bookings", request);
+        Assert.Equal(HttpStatusCode.Created, created.StatusCode);
+        var booking = await created.Content.ReadFromJsonAsync<BookingResponse>();
+        Assert.NotNull(booking);
+        Assert.Equal("Active", booking.Status);
+
+        var bookingPath = $"/venue-bookings/{booking.Id}";
+        SetBearer(TestJwtFactory.CreateToken(subject, new Claim("user_role", "student")));
+        using var denied = await _client.PostAsync($"{bookingPath}/cancel", null);
+
+        Assert.Equal(HttpStatusCode.Forbidden, denied.StatusCode);
+        Assert.Equal(booking, await _client.GetFromJsonAsync<BookingResponse>(bookingPath));
+
+        SetBearer(organizerToken);
+        using var cancelled = await _client.PostAsync($"{bookingPath}/cancel", null);
+        Assert.Equal(HttpStatusCode.OK, cancelled.StatusCode);
     }
 
     [Fact]

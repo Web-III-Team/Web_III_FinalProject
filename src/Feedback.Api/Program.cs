@@ -54,6 +54,11 @@ builder.Services.AddAuthentication("Bearer")
     });
 
 builder.Services.AddAuthorizationBuilder()
+    // New endpoints are protected unless they explicitly opt out with AllowAnonymous (finding F5).
+    .SetFallbackPolicy(new AuthorizationPolicyBuilder()
+        .RequireAuthenticatedUser()
+        .RequireClaim("user_role", "student", "organizer", "staff")
+        .Build())
     .AddPolicy("StudentSubmit", policy =>
         policy.RequireAuthenticatedUser()
               .RequireClaim("user_role", "student", "organizer", "staff"))
@@ -78,8 +83,13 @@ else
     builder.Services.AddScoped<IFeedbackRepository, EfFeedbackRepository>();
 }
 
-// ── HTTP Clients ──────────────────────────────────────────────────────────────
-builder.Services.AddHttpClient("AttendanceApi");
+// ── Attendance verification (Feedback → Attendance, contract §3 C5) ──────────
+// Fails closed. Skipping verification is an explicit Development-only opt-in, never a silent default.
+if (builder.Environment.IsDevelopment() && builder.Configuration.GetValue<bool>("Feedback:AllowUnverifiedAttendance"))
+    builder.Services.AddSingleton<Feedback.Api.Integration.IAttendanceVerifier, Feedback.Api.Integration.UnverifiedDevelopmentAttendanceVerifier>();
+else
+    builder.Services.AddHttpClient<Feedback.Api.Integration.IAttendanceVerifier, Feedback.Api.Integration.HttpAttendanceVerifier>(
+        client => client.Timeout = TimeSpan.FromSeconds(5));
 
 // ── Application Services ──────────────────────────────────────────────────────
 builder.Services.AddScoped<FeedbackService>();
@@ -116,31 +126,45 @@ builder.Services.AddSwaggerGen(options =>
     });
 });
 
+// ── CORS (browser client origins from configuration, finding F8) ─────────────
+var allowedOrigins = builder.Configuration.GetSection("Cors:AllowedOrigins").Get<string[]>() ?? [];
+builder.Services.AddCors(options => options.AddDefaultPolicy(policy =>
+    policy.WithOrigins(allowedOrigins).WithMethods("GET", "POST").WithHeaders("Authorization", "Content-Type")));
+
 var app = builder.Build();
 
-app.UseAuthentication();
-app.UseAuthorization();
-
+// Swagger is Development-only docs; it runs before authorization so the fallback policy doesn't block it.
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI(o => o.SwaggerEndpoint("/swagger/v1/swagger.json", "Event Feedback v1"));
 }
 
+app.UseCors();
+app.UseAuthentication();
+app.UseAuthorization();
+
 // ── Endpoints ─────────────────────────────────────────────────────────────────
 
 // POST /feedback — authenticated students, organizers, staff
 app.MapPost("/feedback",
     [Authorize(Policy = "StudentSubmit")]
-    async Task<Results<Created<FeedbackResponse>, BadRequest<ApiErrorResponse>, Conflict<ApiErrorResponse>, StatusCodeHttpResult>>
-    (SubmitFeedbackRequest req, FeedbackService svc, CancellationToken ct) =>
+    async Task<Results<Created<FeedbackResponse>, BadRequest<ApiErrorResponse>, Conflict<ApiErrorResponse>, JsonHttpResult<ApiErrorResponse>>>
+    (SubmitFeedbackRequest req, System.Security.Claims.ClaimsPrincipal user, HttpRequest http, FeedbackService svc, CancellationToken ct) =>
     {
-        var (result, code, title) = await svc.SubmitAsync(req, ct);
+        // Identity and token come only from the validated request, never from the body.
+        var subjects = user.FindAll("sub").ToArray();
+        var studentId = subjects.Length == 1 && Guid.TryParse(subjects[0].Value, out var sub) ? sub : Guid.Empty;
+        var header = http.Headers.Authorization.ToString();
+        var token = header.StartsWith("Bearer ", StringComparison.OrdinalIgnoreCase) ? header["Bearer ".Length..].Trim() : "";
+
+        var (result, code, title) = await svc.SubmitAsync(req, studentId, token, ct);
         if (result is null)
         {
             return code switch
             {
-                "dependency_unavailable" => TypedResults.StatusCode(503),
+                "dependency_unavailable" => TypedResults.Json(new ApiErrorResponse(503, title!, code!), statusCode: 503),
+                "attendance_forbidden"   => TypedResults.Json(new ApiErrorResponse(403, title!, code!), statusCode: 403),
                 "duplicate_feedback"     => TypedResults.Conflict(new ApiErrorResponse(409, title!, code!)),
                 _                        => TypedResults.BadRequest(new ApiErrorResponse(400, title!, code!))
             };
@@ -176,6 +200,7 @@ app.MapGet("/events/{eventId}/feedback-summary",
 
         return TypedResults.Ok(await svc.GetSummaryAsync(id, ct));
     })
+    .AllowAnonymous()   // intentionally public (contract §2.2)
     .WithName("GetFeedbackSummary")
     .WithSummary("Get feedback summary for an event (public)")
     .WithTags("Summary");

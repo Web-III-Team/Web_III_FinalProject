@@ -1,0 +1,118 @@
+{
+  "received": "2026-11-30",
+  "archive": "ClubEvents_review.zip",
+  "sha256": "6b3afd1cb902226737bb3db450b5a4b547d310028b35e0c3504e570841065300",
+  "source": "user-provided incoming McGillPortal review; external claims are attributed, not automatically accepted",
+  "files": [
+    {
+      "path": "evidence/milestone-4-part-2/README.md",
+      "bytes": 1207,
+      "sha256": "c491eb842020c90b9ccd900389144da22a7549f4a05bae4ef23fc22ba4c707c8"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/test-summary.json",
+      "bytes": 4570,
+      "sha256": "f5992bf718a7c27514d630f7f1bde9b6fec54fdb104a1396aeef286cd46aabcb"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii-build-output.txt",
+      "bytes": 4814,
+      "sha256": "650111026eaab44931e7873524b312aaec259146021556e46ebca7eb8df34de4"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii-client-output.txt",
+      "bytes": 3930,
+      "sha256": "39ea0811c5da7aaae10ec30c11b848992285d16575e15817047c2ce084116432"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii-test-output.txt",
+      "bytes": 11046,
+      "sha256": "8864349750d06ea814ab6b31924a865e038ac8035c2edee5c7147ff29a207592"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092415.trx",
+      "bytes": 4427,
+      "sha256": "62251206b284ce13920686e40214ad65fb329751a04a9f9eb01901e44eb6c7db"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092421.trx",
+      "bytes": 27181,
+      "sha256": "d4a5a9a8dd05cb210a3a2b662a9d3d7ec6362bbb650f3f1e02c9cd18cbcd191d"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092422.trx",
+      "bytes": 28836,
+      "sha256": "386e435e89f84b9c6130ac855c4d4fb548a68bc50e9473c95422e4d3fd6c29b5"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092423.trx",
+      "bytes": 4292,
+      "sha256": "5abc09e8e2c09860730eb457cd84dfa2e0d1ed9a90ddcfeabdec9d9c42313010"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092425.trx",
+      "bytes": 72724,
+      "sha256": "c256938f7ea759755fd3f46f55a8249570e89ecda691fc8caf2696be7f6a53a3"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092428.trx",
+      "bytes": 17920,
+      "sha256": "76e8076fe38ef1e92421142a2b4392a19462e5e4cfe95f7ffada183b1d09f6da"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092430.trx",
+      "bytes": 64216,
+      "sha256": "ec591f1ce640e44b58398fa57e79b03c5818fa94b11e73700855d9156e178bc5"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092431.trx",
+      "bytes": 123187,
+      "sha256": "20fe384c82772b85259035e5708a50c6ad0e38ef5d72fce3f3253b4a65ee1cd2"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092432.trx",
+      "bytes": 68025,
+      "sha256": "580c8a8ad9ed8a71738a2e246e51d5b06c40ee2733f6e43b9332c373f75a237e"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092435.trx",
+      "bytes": 134592,
+      "sha256": "218265bef1e54357a6ed702002dad3aa2c9d31785068e0492ef1c00681d308ff"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092436.trx",
+      "bytes": 166575,
+      "sha256": "b01d49004a22e32c5bfa49a94ec07b167f8a83cf6db849b3ddff37cc8bb0cb2d"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092437.trx",
+      "bytes": 199433,
+      "sha256": "29c5b25819e56a13e96cc95b50aca914c0f498c291238626b9a8b08e7d1005f4"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092438.trx",
+      "bytes": 182476,
+      "sha256": "9998b1df876d321707e1ae896a2d8c6733943c506bf3151bbb0b046cf8f3e505"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092439.trx",
+      "bytes": 263717,
+      "sha256": "085b9230e372fae7dea7b34e5a881e215974794c61b1f93b0d1c061716862f19"
+    },
+    {
+      "path": "evidence/milestone-4-part-2/webiii_net10.0_20261130092502.trx",
+      "bytes": 101187,
+      "sha256": "3b9ea5702015b57550276ece212ff8b8a4c3007d10644ffc5d2a5122099aec9d"
+    },
+    {
+      "path": "milestone-4-part-2-review.md",
+      "bytes": 7780,
+      "sha256": "1767bc608e6cf9f85722d45915750ba18aed6090067cc16e694a5df3a6ce8c57"
+    },
+    {
+      "path": "milestone-4-webiii-work-items.md",
+      "bytes": 4967,
+      "sha256": "6ecd3a38bb9cbbafa7da535b099fb6f793080d19e5c4fb4d34c4843f2e4bdc5d"
+    }
+  ]
+}

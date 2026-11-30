@@ -54,11 +54,18 @@ builder.Services.AddAuthentication("Bearer")
     });
 
 builder.Services.AddAuthorizationBuilder()
+    // New endpoints are protected unless they explicitly opt out with AllowAnonymous (finding F5).
+    .SetFallbackPolicy(new Microsoft.AspNetCore.Authorization.AuthorizationPolicyBuilder()
+        .RequireAuthenticatedUser()
+        .RequireClaim("user_role", "student", "organizer", "staff")
+        .Build())
     .AddPolicy("OrganizerWrite", policy =>
         policy.RequireAuthenticatedUser()
               .RequireClaim("user_role", "organizer", "staff"))
+    // Reads need a member role, like every other service's read policy (finding F4).
     .AddPolicy("AuthenticatedRead", policy =>
-        policy.RequireAuthenticatedUser());
+        policy.RequireAuthenticatedUser()
+              .RequireClaim("user_role", "student", "organizer", "staff"));
 
 // ── Persistence ───────────────────────────────────────────────────────────────
 var useInMemory = builder.Configuration.GetValue<bool>("Venues:UseInMemory");
@@ -112,16 +119,23 @@ builder.Services.AddSwaggerGen(options =>
     });
 });
 
+// ── CORS (browser client origins from configuration, finding F8) ─────────────
+var allowedOrigins = builder.Configuration.GetSection("Cors:AllowedOrigins").Get<string[]>() ?? [];
+builder.Services.AddCors(options => options.AddDefaultPolicy(policy =>
+    policy.WithOrigins(allowedOrigins).WithMethods("GET", "POST").WithHeaders("Authorization", "Content-Type")));
+
 var app = builder.Build();
 
-app.UseAuthentication();
-app.UseAuthorization();
-
+// Swagger is Development-only docs; it runs before authorization so the fallback policy doesn't block it.
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI(o => o.SwaggerEndpoint("/swagger/v1/swagger.json", "Venue Booking v1"));
 }
+
+app.UseCors();
+app.UseAuthentication();
+app.UseAuthorization();
 
 // ── Endpoints ─────────────────────────────────────────────────────────────────
 

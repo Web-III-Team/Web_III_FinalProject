@@ -1,0 +1,107 @@
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Clubs.IntegrationTests\bin\Debug\net10.0\Clubs.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Events.UnitTests\bin\Debug\net10.0\Events.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Events.IntegrationTests\bin\Debug\net10.0\Events.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Profile.UnitTests\bin\Debug\net10.0\Profile.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Profile.IntegrationTests\bin\Debug\net10.0\Profile.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Registration.UnitTests\bin\Debug\net10.0\Registration.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Venues.UnitTests\bin\Debug\net10.0\Venues.UnitTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110340.trx
+
+Passed!  - Failed:     0, Passed:    75, Skipped:     0, Total:    75, Duration: 7 s - Attendance.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110341.trx
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 3 s - Registration.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110342.trx
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 526 ms - Attendance.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110343.trx
+
+Passed!  - Failed:     0, Passed:    19, Skipped:     0, Total:    19, Duration: 817 ms - Clubs.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110344.trx
+
+Passed!  - Failed:     0, Passed:    20, Skipped:     0, Total:    20, Duration: 855 ms - Events.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110345.trx
+
+Passed!  - Failed:     0, Passed:    50, Skipped:     0, Total:    50, Duration: 650 ms - Profile.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110354.trx
+
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110353.trx
+
+Passed!  - Failed:     0, Passed:     6, Skipped:     0, Total:     6, Duration: 6 s - Profile.E2ETests.dll (net10.0)
+Passed!  - Failed:     0, Passed:    38, Skipped:     0, Total:    38, Duration: 11 s - Feedback.ContractTests.dll (net10.0)
+[xUnit.net 00:00:19.27]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys [SKIP]
+[xUnit.net 00:00:19.27]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection [SKIP]
+[xUnit.net 00:00:19.27]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields [SKIP]
+[xUnit.net 00:00:19.28]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields [SKIP]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110355.trx
+
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110356.trx
+
+Passed!  - Failed:     0, Passed:    36, Skipped:     4, Total:    40, Duration: 5 s - Feedback.Api.Tests.dll (net10.0)
+Passed!  - Failed:     0, Passed:    74, Skipped:     0, Total:    74, Duration: 8 s - Venues.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110357.trx
+
+Passed!  - Failed:     0, Passed:    71, Skipped:     0, Total:    71, Duration: 10 s - Registration.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110358.trx
+
+Passed!  - Failed:     0, Passed:    45, Skipped:     0, Total:    45, Duration: 4 s - Feedback.UnitTests.dll (net10.0)
+[xUnit.net 00:00:24.12]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_ConcurrentCanonicalDuplicates_OnlyOneInsertSucceeds [SKIP]
+[xUnit.net 00:00:24.13]     Clubs.IntegrationTests.PostgresClubRepositoryTests.StatusAndEligibility_FreshContext_PreserveInactiveMembershipAndIdempotence [SKIP]
+[xUnit.net 00:00:24.13]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_DuplicatePrimaryKey_IsNotMisreportedAsDuplicateName [SKIP]
+[xUnit.net 00:00:24.13]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_MissingLocalClub_ReturnsClubNotFound [SKIP]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_ConcurrentCanonicalDuplicates_OnlyOneInsertSucceeds [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.StatusAndEligibility_FreshContext_PreserveInactiveMembershipAndIdempotence [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_DuplicatePrimaryKey_IsNotMisreportedAsDuplicateName [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_MissingLocalClub_ReturnsClubNotFound [1 ms]
+[xUnit.net 00:00:24.13]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Migration_ReapplyAndFreshContext_ReloadsPersistedClub [SKIP]
+[xUnit.net 00:00:24.13]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_ConcurrentAssignments_OnlyOneSucceeds [SKIP]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Migration_ReapplyAndFreshContext_ReloadsPersistedClub [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_ConcurrentAssignments_OnlyOneSucceeds [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110359.trx
+
+Passed!  - Failed:     0, Passed:   110, Skipped:     6, Total:   116, Duration: 11 s - Clubs.IntegrationTests.dll (net10.0)
+[xUnit.net 00:00:26.91]     Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_ConcurrentExpectedVersion_OnlyOneWriteSucceeds [SKIP]
+[xUnit.net 00:00:26.91]     Events.IntegrationTests.PostgresEventRepositoryTests.Migrations_ReapplyAndFreshContext_ReloadsUtcDraft [SKIP]
+[xUnit.net 00:00:26.91]     Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_WrongOwnerOrPublishedState_DoesNotOverwrite [SKIP]
+[xUnit.net 00:00:26.92]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_PublicationAndCancellationRace_OnlyOneTransitionWins [SKIP]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_ConcurrentExpectedVersion_OnlyOneWriteSucceeds [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Migrations_ReapplyAndFreshContext_ReloadsUtcDraft [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_WrongOwnerOrPublishedState_DoesNotOverwrite [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_PublicationAndCancellationRace_OnlyOneTransitionWins [1 ms]
+[xUnit.net 00:00:26.92]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_EditAndPublishRace_OnlyOneWriteWins [SKIP]
+[xUnit.net 00:00:26.92]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_GuardsRejectWrongOwnerAndStaleState_ValidCancellationPersists [SKIP]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_EditAndPublishRace_OnlyOneWriteWins [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_GuardsRejectWrongOwnerAndStaleState_ValidCancellationPersists [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110400.trx
+
+Passed!  - Failed:     0, Passed:   163, Skipped:     6, Total:   169, Duration: 8 s - Events.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\docs\evidence\milestone-4-peer-response\peer-response_net10.0_20261130110410.trx
+
+Passed!  - Failed:     0, Passed:    58, Skipped:     0, Total:    58, Duration: 1 s - Profile.IntegrationTests.dll (net10.0)

@@ -1,0 +1,116 @@
+{
+    "projects":  [
+                     {
+                         "file":  "webiii_net10.0_20261130092415.trx",
+                         "total":  2,
+                         "passed":  2,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092421.trx",
+                         "total":  19,
+                         "passed":  19,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092422.trx",
+                         "total":  20,
+                         "passed":  20,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092423.trx",
+                         "total":  2,
+                         "passed":  2,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092425.trx",
+                         "total":  50,
+                         "passed":  50,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092428.trx",
+                         "total":  6,
+                         "passed":  6,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092430.trx",
+                         "total":  38,
+                         "passed":  38,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092431.trx",
+                         "total":  45,
+                         "passed":  45,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092432.trx",
+                         "total":  40,
+                         "passed":  36,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092435.trx",
+                         "total":  71,
+                         "passed":  71,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092436.trx",
+                         "total":  75,
+                         "passed":  75,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092437.trx",
+                         "total":  74,
+                         "passed":  74,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092438.trx",
+                         "total":  116,
+                         "passed":  110,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092439.trx",
+                         "total":  169,
+                         "passed":  163,
+                         "failed":  0,
+                         "notExecuted":  0
+                     },
+                     {
+                         "file":  "webiii_net10.0_20261130092502.trx",
+                         "total":  58,
+                         "passed":  58,
+                         "failed":  0,
+                         "notExecuted":  0
+                     }
+                 ],
+    "totals":  {
+                   "notExecuted":  0,
+                   "failed":  0,
+                   "total":  785,
+                   "passed":  769
+               },
+    "sha":  "9750ecbd01b448759af78c6f7d2da6cce9653cbf"
+}

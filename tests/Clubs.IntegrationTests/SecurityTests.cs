@@ -1,5 +1,6 @@
 using System.Net;
 using System.Net.Http.Headers;
+using System.Text;
 using System.Text.Json;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.Extensions.Configuration;
@@ -21,15 +22,36 @@ public sealed class SecurityTests(SecurityFactory factory) : IClassFixture<Secur
         Assert.Contains(response.Headers.WwwAuthenticate, value => value.Scheme == "Bearer");
     }
 
+    public static TheoryData<string, string, string?, string> ProtectedRoutesWithInvalidTokens()
+    {
+        const string clubId = "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa";
+        (string Method, string Path, string? Json)[] routes =
+        [
+            ("GET", "/access", null),
+            ("POST", "/access", null),
+            ("POST", "/clubs", JsonSerializer.Serialize(new { name = "Chess Club" })),
+            ("GET", $"/clubs/{clubId}", null),
+            ("POST", $"/clubs/{clubId}/organizers", JsonSerializer.Serialize(new { organizerId = TestTokens.Subject })),
+            ("PATCH", $"/clubs/{clubId}/status", JsonSerializer.Serialize(new { isActive = true })),
+            ("GET", $"/clubs/{clubId}/organizers/{TestTokens.Subject}/eligibility", null)
+        ];
+        string[] scenarios = ["malformed", "expired", "issuer", "audience", "signature"];
+        var data = new TheoryData<string, string, string?, string>();
+        foreach (var (method, path, json) in routes)
+        {
+            foreach (var scenario in scenarios)
+                data.Add(method, path, json, scenario);
+        }
+
+        data.Add("GET", "/access", null, "unsigned");
+        data.Add("GET", "/access", null, "no-expiry");
+        return data;
+    }
+
     [Theory]
-    [InlineData("malformed")]
-    [InlineData("signature")]
-    [InlineData("unsigned")]
-    [InlineData("expired")]
-    [InlineData("no-expiry")]
-    [InlineData("issuer")]
-    [InlineData("audience")]
-    public async Task Access_InvalidToken_Returns401(string scenario)
+    [MemberData(nameof(ProtectedRoutesWithInvalidTokens))]
+    public async Task ProtectedRoute_InvalidToken_Returns401AndBearerChallenge(
+        string method, string path, string? json, string scenario)
     {
         var token = scenario switch
         {
@@ -42,8 +64,16 @@ public sealed class SecurityTests(SecurityFactory factory) : IClassFixture<Secur
             "audience" => factory.Tokens.Create(audience: "wrong-api"),
             _ => throw new ArgumentOutOfRangeException(nameof(scenario))
         };
-        using var response = await SendAsync(HttpMethod.Get, token);
+
+        using var client = factory.CreateClient();
+        using var request = new HttpRequestMessage(new HttpMethod(method), path);
+        request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
+        if (json is not null)
+            request.Content = new StringContent(json, Encoding.UTF8, "application/json");
+
+        using var response = await client.SendAsync(request);
         Assert.Equal(HttpStatusCode.Unauthorized, response.StatusCode);
+        Assert.Contains(response.Headers.WwwAuthenticate, value => value.Scheme == "Bearer");
     }
 
     [Theory]

@@ -14,7 +14,8 @@ builder.Services.AddSwaggerGen(options => options.SwaggerDoc("v1", new OpenApiIn
     Title = "Club Events Attendance API", Version = "v1",
     Description = "Check-in sessions and attendance. Protected operations require a validated bearer token with a trusted user_role claim."
 }));
-builder.Services.AddHttpClient("EventPlanning", c => c.Timeout = TimeSpan.FromSeconds(5));
+builder.Services.AddHttpClient("EventPlanning", c => c.Timeout = TimeSpan.FromSeconds(5))
+    .ConfigurePrimaryHttpMessageHandler(() => new HttpClientHandler { AllowAutoRedirect = false });
 builder.Services.AddHttpClient("Registration", c => c.Timeout = TimeSpan.FromSeconds(5));
 builder.Services.AddSingleton(TimeProvider.System);
 builder.Services.AddScoped<CheckInSessionService>();
@@ -62,17 +63,19 @@ app.MapGet("/access", (System.Security.Claims.ClaimsPrincipal user) =>
     .RequireAuthorization(ServiceSecurity.AccessPolicy)
     .WithName("AttendanceAccess").WithSummary("List validated caller permissions");
 
-app.MapPost("/check-in-sessions", async (OpenSessionRequest request, CheckInSessionService service,
+app.MapPost("/check-in-sessions", async (OpenSessionRequest request, CheckInSessionService service, HttpRequest http,
     CancellationToken ct) =>
 {
-    var result = await service.OpenAsync(request.EventId, ct);
+    var token = http.Headers.Authorization.ToString();
+    if (!token.StartsWith("Bearer ", StringComparison.OrdinalIgnoreCase)) return Results.Unauthorized();
+    var result = await service.OpenAsync(request.EventId, token[7..].Trim(), ct);
     return result.Error is { } error ? Results.Json(error, statusCode: error.Status)
         : Results.Created($"/check-in-sessions/{request.EventId}", result.Value);
 }).RequireAuthorization("attendance.manage")
     .WithName("OpenCheckInSession").WithSummary("Open check-in for a published event")
     .WithDescription("Requires attendance.manage. Event Planning must confirm a published event; dependency outages return 503 without writing.")
     .Produces<SessionResponse>(201).Produces<ApiErrorResponse>(404)
-    .Produces<ApiErrorResponse>(409).Produces<ApiErrorResponse>(503);
+    .Produces<ApiErrorResponse>(409).Produces<ApiErrorResponse>(503).Produces<ApiErrorResponse>(403);
 
 app.MapGet("/check-in-sessions/{eventId:guid}", async (Guid eventId, CheckInSessionService service,
     CancellationToken ct) =>

@@ -1,6 +1,8 @@
 using System.Net;
 using System.Net.Http.Headers;
+using System.Text;
 using System.Text.Json;
+using Events.Api.Contracts;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.Extensions.Configuration;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -21,15 +23,42 @@ public sealed class SecurityTests(SecurityFactory factory) : IClassFixture<Secur
         Assert.Contains(response.Headers.WwwAuthenticate, value => value.Scheme == "Bearer");
     }
 
+    public static TheoryData<string, string, string?, string> ProtectedRoutesWithInvalidTokens()
+    {
+        const string eventPath = "/events/aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa";
+        const string clubId = "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb";
+        var start = new DateTimeOffset(2026, 12, 1, 12, 0, 0, TimeSpan.Zero);
+        var create = new CreateEventRequest(clubId, TestTokens.Subject, "Workshop", null, start, start.AddHours(1));
+        var update = new UpdateEventRequest("Updated workshop", null, start, start.AddHours(1), 1);
+        var transition = JsonSerializer.Serialize(new EventTransitionRequest(1));
+        (string Method, string Path, string? Json)[] routes =
+        [
+            ("GET", "/access", null),
+            ("POST", "/access", null),
+            ("POST", "/events", JsonSerializer.Serialize(create)),
+            ("GET", eventPath, null),
+            ("PUT", eventPath, JsonSerializer.Serialize(update)),
+            ("POST", $"{eventPath}/publish", transition),
+            ("POST", $"{eventPath}/cancel", transition)
+        ];
+
+        string[] scenarios = ["malformed", "expired", "issuer", "audience", "signature"];
+        var data = new TheoryData<string, string, string?, string>();
+        foreach (var (method, path, json) in routes)
+        {
+            foreach (var scenario in scenarios)
+                data.Add(method, path, json, scenario);
+        }
+
+        data.Add("GET", "/access", null, "unsigned");
+        data.Add("GET", "/access", null, "no-expiry");
+        return data;
+    }
+
     [Theory]
-    [InlineData("malformed")]
-    [InlineData("signature")]
-    [InlineData("unsigned")]
-    [InlineData("expired")]
-    [InlineData("no-expiry")]
-    [InlineData("issuer")]
-    [InlineData("audience")]
-    public async Task Access_InvalidToken_Returns401(string scenario)
+    [MemberData(nameof(ProtectedRoutesWithInvalidTokens))]
+    public async Task ProtectedRoute_InvalidToken_Returns401AndBearerChallenge(
+        string method, string path, string? json, string scenario)
     {
         var token = scenario switch
         {
@@ -42,8 +71,15 @@ public sealed class SecurityTests(SecurityFactory factory) : IClassFixture<Secur
             "audience" => factory.Tokens.Create(audience: "wrong-api"),
             _ => throw new ArgumentOutOfRangeException(nameof(scenario))
         };
-        using var response = await SendAsync(HttpMethod.Get, token);
+        using var client = factory.CreateClient();
+        using var request = new HttpRequestMessage(new HttpMethod(method), path);
+        request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", token);
+        if (json is not null)
+            request.Content = new StringContent(json, Encoding.UTF8, "application/json");
+
+        using var response = await client.SendAsync(request);
         Assert.Equal(HttpStatusCode.Unauthorized, response.StatusCode);
+        Assert.Contains(response.Headers.WwwAuthenticate, value => value.Scheme == "Bearer");
     }
 
     [Theory]

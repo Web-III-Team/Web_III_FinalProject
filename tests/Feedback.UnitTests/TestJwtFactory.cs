@@ -57,4 +57,35 @@ public static class TestJwtFactory
         };
         return handler.CreateToken(descriptor);
     }
+
+    /// <summary>A trusted-key token whose lifetime ended an hour ago.</summary>
+    public static string CreateExpiredToken(params Claim[] extraClaims) =>
+        Create(Issuer, Audience, DateTime.UtcNow.AddHours(-2), DateTime.UtcNow.AddHours(-1), extraClaims);
+
+    /// <summary>A trusted-key token from a different issuer.</summary>
+    public static string CreateWrongIssuerToken(params Claim[] extraClaims) =>
+        Create("https://evil.invalid/auth/v1", Audience, DateTime.UtcNow.AddMinutes(-1), DateTime.UtcNow.AddHours(1), extraClaims);
+
+    /// <summary>A trusted-key token for a different audience.</summary>
+    public static string CreateWrongAudienceToken(params Claim[] extraClaims) =>
+        Create(Issuer, "some-other-api", DateTime.UtcNow.AddMinutes(-1), DateTime.UtcNow.AddHours(1), extraClaims);
+
+    /// <summary>A valid token with its signature removed and alg set to none.</summary>
+    public static string CreateUnsignedToken(params Claim[] extraClaims)
+    {
+        var parts = CreateToken(extraClaims).Split('.');
+        return Base64UrlEncoder.Encode("{\"alg\":\"none\",\"typ\":\"JWT\"}") + "." + parts[1] + ".";
+    }
+
+    private static string Create(string issuer, string audience, DateTime notBefore, DateTime expires, Claim[] claims) =>
+        new JsonWebTokenHandler().CreateToken(new SecurityTokenDescriptor
+        {
+            Issuer             = issuer,
+            Audience           = audience,
+            IssuedAt           = notBefore,
+            NotBefore          = notBefore,
+            Expires            = expires,
+            Subject            = new ClaimsIdentity(claims),
+            SigningCredentials = new SigningCredentials(_signingKey, SecurityAlgorithms.RsaSha256),
+        });
 }
