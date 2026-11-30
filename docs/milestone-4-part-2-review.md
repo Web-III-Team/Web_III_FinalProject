@@ -9,7 +9,7 @@ Review date: 2026-11-30 (America/Toronto). Technical review complete; Dylan conf
 - Local source: C:/Users/dylan/Web3/McGillPortal_Project.
 - Reviewed integration branch: main, exact SHA `8e1649a4d21795f3473fe97d766ee898f6334e46` (merged PR 27). No feature/milestone-4-security branch in supplied refs. origin/Milestone4 at `3dfbdec6a5ca1321b5d2b09fdc643b946fc07e60` is an ancestor; main contains the merged milestone and subsequent event changes.
 - Testing: separate detached clone at the same SHA; no tracked files changed in either external checkout, no external commits, pushes, patches or PRs. Independently authored probes use the existing test host from outside their checkout.
-- Our integration base: Milestone3 at `42282c4`. Our branch: feature/milestone-4-part-2-review; keep it after merge. Preserved Jaden's separately authored [Missing Piece review](milestone-4-part2-review.md), which arrived remotely while this work was underway. McGill and The Missing Piece are different targets. Felipe's assignment is not established in this record.
+- Original branch base: Milestone3 at `42282c4`; current PR target: feature/milestone-4-security, per Dylan's 2026-11-30 request. Our branch: feature/milestone-4-part-2-review; keep it after merge. Preserved Jaden's separately authored [Missing Piece review](milestone-4-part2-review.md), which arrived remotely while this work was underway. McGill and The Missing Piece are different targets. Felipe's assignment is not established in this record.
 
 ## Procedure and scope
 
@@ -95,3 +95,7 @@ The read-only agent drafted candidates; the coordinator verified them. Human con
 Read-only reviewer checked the report against source paths and reproduced results. Fixed: corrected the malformed-image residual-risk citation from I1 to I2; narrowed the tracker evidence claim to endpoint/status because the query body was not retained in that log. Deferred: owning-team fixes/issue links, authenticated tracker search, real Keycloak/device/persistence checks and platform/submission requirements. No outstanding factual correction from that artifact review is being represented as a passed external check.
 
 GitHub review venue: [draft PR #96](https://github.com/Web-III-Team/Web_III_FinalProject/pull/96), opened 2026-11-30; not merged, teammate approval pending. This is not an Azure DevOps PR or a Lea submission.
+
+## PR target correction — November 30
+
+PR #96 now targets feature/milestone-4-security. The branch creation history is retained. A prospective three-way merge completed without conflicts, and its src/ and tests/ trees exactly match the security target: no application or test files would be removed or changed by this review PR. No integration merge or teammate approval is claimed; draft/review gates remain in place.

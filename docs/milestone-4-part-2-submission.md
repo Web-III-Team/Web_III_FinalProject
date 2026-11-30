@@ -2,7 +2,7 @@
 
 Title: Milestone 4 Part 2: review McGillPortal security and update authorization review checks
 
-Base: Milestone3. Head: feature/milestone-4-part-2-review. Keep branch after merge.
+Base: feature/milestone-4-security (retargeted at Dylan's request on 2026-11-30). Head: feature/milestone-4-part-2-review. Keep branch after merge.
 
 Reviewed McGillPortal main at 8e1649a4d21795f3473fe97d766ee898f6334e46 read-only. Added evidence, four finished owning-team work-item drafts, rejected-candidate reasoning, reproducible diagnostic probes, and a focused operation/identity/resource-state authorization check in our Code Review agent. Preserved Jaden's separate review and the initial preparation history. No external implementation copied or fixed.
 

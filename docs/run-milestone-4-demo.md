@@ -1,6 +1,6 @@
 # Run our Milestone 4 profile/security demo
 
-This is our app's setup, not instructions for the external team's project. The Part 2 review branch starts from Milestone3 and may not contain the Part 1 Profile API. Run the demo in a separate checkout of feature/milestone-4-security; do not merge application code into the review branch just to run it.
+This is our app's setup, not instructions for the external team's project. The Part 2 review branch was originally created from Milestone3; PR #96 now targets feature/milestone-4-security. Its review-only checkout may not contain the Part 1 Profile API. Run the demo in a separate checkout of feature/milestone-4-security; do not merge application code into the review branch just to run it.
 
 ## 1. Get the app
 
