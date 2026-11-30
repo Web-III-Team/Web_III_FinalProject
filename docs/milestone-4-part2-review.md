@@ -38,7 +38,7 @@ The threat model states: *"No secrets in the repo — verified by git log --all 
 - `src/CaseService.Api/appsettings.json` — `"Key": "missingpiece-dev-key"` committed
 - `src/ProgressService.Api/appsettings.json` — same value committed
 
-**Work item filed:** https://github.com/MariyaBenlazrek/TheMissingPiece/issues/40
+**Work item:** Reviewing team does not have write access to this repository. Full draft is below — please create this issue on your tracker and assign an owner. Do not assign one of your members on our behalf.
 
 ---
 
