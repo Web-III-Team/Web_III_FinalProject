@@ -1,0 +1,33 @@
+{
+  "reviewedSha": "8e1649a4d21795f3473fe97d766ee898f6334e46",
+  "projects": [
+    {
+      "project": "McGillPortal.Client.Tests",
+      "passed": 308,
+      "failed": 0,
+      "skipped": 0,
+      "trx": "mcgill_net10.0_20261130002325.trx"
+    },
+    {
+      "project": "McGillPortal.Tests",
+      "passed": 660,
+      "failed": 0,
+      "skipped": 0,
+      "trx": "mcgill_net10.0_20261130002346.trx"
+    },
+    {
+      "project": "McGillPortal.IntegrationTests",
+      "passed": 440,
+      "failed": 0,
+      "skipped": 0,
+      "trx": "mcgill_net10.0_20261130002420.trx"
+    }
+  ],
+  "passed": 1408,
+  "failed": 0,
+  "skipped": 0,
+  "solutionBuild": "FAILED CS0117, 0 warnings and 1 error",
+  "solutionTestCommand": "FAILED because contract project does not compile",
+  "contractProject": "UNEXECUTED; not skipped and not passed",
+  "authorizationProbes": "3 security expectation violations reproduced, not passing security checks"
+}

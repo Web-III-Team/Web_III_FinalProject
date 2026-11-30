@@ -224,3 +224,13 @@ ClubEvents.slnx
 
 - [Team architecture and reflection](docs/architecture-reflection.md) ([three-page PDF](output/pdf/milestone-3-team-report.pdf)).
 - [Team security-review attestation and merge-process exception](docs/milestone-3-team-review.md).
+
+
+## Milestone 4 Part 2 preparation
+
+- [External-team review record and remaining requirements](docs/milestone-4-part-2-review.md)
+- [Run the Milestone 4 profile/security demo](docs/run-milestone-4-demo.md)
+- [Project Review procedure](.github/skills/project-review/SKILL.md)
+- [Read-only Project Review agent](.github/agents/project-review.agent.md)
+
+Part 2 review records: [Dylan — McGill](docs/milestone-4-part-2-review.md) and [Jaden — The Missing Piece](docs/milestone-4-part2-review.md).

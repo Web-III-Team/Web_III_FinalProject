@@ -27,7 +27,7 @@ Invoke this agent after implementation is complete and before merging, as part o
 - [ ] JWT `Authority`, `Audience`, and `Issuer` values come from configuration (appsettings / environment), not hardcoded.
 - [ ] No secrets, connection strings, or service-role keys are committed to source (check appsettings, Program.cs, .env).
 
-- [ ] Evaluate operation, caller identity and resource state: owner/other/missing identity, public/private resources, deletion and visibility transitions. Require wrong-audience token and cross-user read/replace tests with unchanged-state read-back after denial.
+- [ ] Evaluate operation, caller identity and resource state: owner/other/missing identity, public/private resources, deletion and visibility transitions. Require wrong-audience token and cross-user read/replace tests with unchanged-state read-back after denial; public readability never implies mutation permission.
 - [ ] For uploads, report missing MIME/signature, byte/dimension/resource-limit and rejected-upload-unchanged tests. Check request limits and rate-control requirements explicitly; if a required control is absent, record the gap rather than assuming a green suite proves it exists.
 
 ### API Contracts

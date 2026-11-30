@@ -21,6 +21,7 @@ When asked to write or update tests, follow the R-PIV validate phase:
    - Valid token, wrong scope → 403 Forbidden
    - Valid token, correct scope → expected success response
    - Public endpoint → 200 without token
+   - Browser sign-out coverage → Open a protected page while signed in, complete logout through the app, and verify the same browser session must sign in again to reopen the page. If independent sessions are supported, verify the other session stays signed in.
 
 6. Object ownership: independently authenticated other-user read and replacement are denied; re-read as the owner to confirm unchanged data. Include resource-state transitions where they change access.
 7. Uploads: MIME/signature, empty/malformed input, byte and documented dimension/pixel limits, and documented rate limits. Verify successful upload and unchanged profile/image after each rejection. Report absent required controls or missing tests as findings; do not invent passing coverage.

@@ -1,0 +1,16 @@
+  McGillPortal.Domain -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\McGillPortal.Domain\bin\Debug\net10.0\McGillPortal.Domain.dll
+  McGillPortal.Data -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\McGillPortal.Data\bin\Debug\net10.0\McGillPortal.Data.dll
+  McGillPortal.Client -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\McGillPortal.Client\bin\Debug\net10.0\McGillPortal.Client.dll
+  McGillPortal.Api -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\McGillPortal_ProjWeb3\bin\Debug\net10.0\McGillPortal.Api.dll
+C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.ContractTests\EventPostContractTests.cs(46,57): error CS0117: 'PostRequest' does not contain a definition for 'Author' [C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.ContractTests\McGillPortal.ContractTests.csproj]
+  McGillPortal.Client.Tests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.Client.Tests\bin\Debug\net10.0\McGillPortal.Client.Tests.dll
+  McGillPortal.Tests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.Tests\bin\Debug\net10.0\McGillPortal.Tests.dll
+  McGillPortal.IntegrationTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.IntegrationTests\bin\Debug\net10.0\McGillPortal.IntegrationTests.dll
+
+Build FAILED.
+
+C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.ContractTests\EventPostContractTests.cs(46,57): error CS0117: 'PostRequest' does not contain a definition for 'Author' [C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.ContractTests\McGillPortal.ContractTests.csproj]
+    0 Warning(s)
+    1 Error(s)
+
+Time Elapsed 00:00:33.94
