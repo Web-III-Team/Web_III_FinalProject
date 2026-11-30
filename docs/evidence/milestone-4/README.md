@@ -1,5 +1,7 @@
 # Milestone 4 validation evidence
 
+**Historical capture:** retained unchanged for its pinned source below. See the [November 30 source-pinned rerun](../milestone-4-peer-response/README.md) for the later 769-pass result; missing live-demo details are not filled by either automated run.
+
 Source tree: `83792fd` on feature/milestone-4-security, captured after PR #85.
 These are full stdout/stderr captures, with only workspace paths replaced by
 `<workspace>` and terminal color escapes/trailing whitespace removed. They contain no live credentials.

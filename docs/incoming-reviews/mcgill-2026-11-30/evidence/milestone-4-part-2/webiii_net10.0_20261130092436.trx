@@ -1,0 +1,1183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="267725c5-a6f7-4bae-becc-62b0c25d7ba3" name="owagb@KAIBACORP2 2026-11-30 09:24:25" runUser="KAIBACORP2\owagb" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-30T09:24:25.9356807-05:00" queuing="2026-11-30T09:24:25.9356812-05:00" start="2026-11-30T09:24:09.3044181-05:00" finish="2026-11-30T09:24:36.1037827-05:00" />
+  <TestSettings name="default" id="89b432d7-1834-4286-9235-2db818cd2231">
+    <Deployment runDeploymentRoot="owagb_KAIBACORP2_2026-11-30_09_24_25" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="5c9b9482-703c-4c56-9efa-33e95b356097" testId="a9124c1b-1107-6c5b-8f42-03419080c487" testName="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;timeout&quot;, expectedStatus: ServiceUnavailable)" computerName="KAIBACORP2" duration="00:00:00.5992372" startTime="2026-11-30T09:24:30.1571891-05:00" endTime="2026-11-30T09:24:30.7461448-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5c9b9482-703c-4c56-9efa-33e95b356097" />
+    <UnitTestResult executionId="8050534d-8db5-49e4-a1db-20def61ea7f9" testId="e2ece46f-e79a-3f1f-73b4-68bced78348c" testName="Attendance.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: null)" computerName="KAIBACORP2" duration="00:00:00.0007325" startTime="2026-11-30T09:24:26.8460730-05:00" endTime="2026-11-30T09:24:26.8464882-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8050534d-8db5-49e4-a1db-20def61ea7f9" />
+    <UnitTestResult executionId="d1a5d32c-572f-4df3-b093-821b6882843c" testId="e28c06ad-1dd3-4db5-18f5-9f5a542f48e1" testName="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;wrong-registration&quot;, expectedStatus: Conflict)" computerName="KAIBACORP2" duration="00:00:01.2768849" startTime="2026-11-30T09:24:31.5454192-05:00" endTime="2026-11-30T09:24:32.8993323-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d1a5d32c-572f-4df3-b093-821b6882843c" />
+    <UnitTestResult executionId="4d6b7fc1-ee68-4757-8741-158bb0ec812d" testId="62646362-ba4e-8a04-428e-86ab22527b10" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;malformed&quot;, expected: 503)" computerName="KAIBACORP2" duration="00:00:00.3880214" startTime="2026-11-30T09:24:29.2047310-05:00" endTime="2026-11-30T09:24:29.6128819-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4d6b7fc1-ee68-4757-8741-158bb0ec812d" />
+    <UnitTestResult executionId="1ee16729-a665-4dbd-b9aa-5150bc6e1e74" testId="32a69d8a-266d-1106-4752-21700e99d4e3" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;wrong-scope&quot;, role: null)" computerName="KAIBACORP2" duration="00:00:00.1138345" startTime="2026-11-30T09:24:29.9991675-05:00" endTime="2026-11-30T09:24:30.1633045-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1ee16729-a665-4dbd-b9aa-5150bc6e1e74" />
+    <UnitTestResult executionId="9f331f77-01c6-4eb2-a13b-a95b6b50b1a3" testId="e3ceddcc-9544-2934-63bb-b1036465a384" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;valid&quot;, role: &quot;administrator&quot;)" computerName="KAIBACORP2" duration="00:00:00.1394405" startTime="2026-11-30T09:24:30.3189953-05:00" endTime="2026-11-30T09:24:30.4751648-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9f331f77-01c6-4eb2-a13b-a95b6b50b1a3" />
+    <UnitTestResult executionId="c4188d13-ac6b-4190-adf9-7ce6f803a885" testId="ba9208a8-3822-ef56-6933-0a8a85b0f78f" testName="Attendance.IntegrationTests.AttendanceRecordRepositoryTests.ClosedSessionRejectsCheckIn" computerName="KAIBACORP2" duration="00:00:00.2348542" startTime="2026-11-30T09:24:25.2211621-05:00" endTime="2026-11-30T09:24:25.2338696-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c4188d13-ac6b-4190-adf9-7ce6f803a885" />
+    <UnitTestResult executionId="4be43bbb-c1a2-4ca0-9271-80070eeaf5f3" testId="2130eb12-cb3e-4d99-2024-3b099f361f0a" testName="Attendance.IntegrationTests.BusinessEndpointTests.CheckInRequiresActiveMatchingRegistrationAndEnforcesOwnership" computerName="KAIBACORP2" duration="00:00:00.2804215" startTime="2026-11-30T09:24:33.7944186-05:00" endTime="2026-11-30T09:24:34.0948212-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4be43bbb-c1a2-4ca0-9271-80070eeaf5f3" />
+    <UnitTestResult executionId="e8da16e6-cb9e-4c34-8c62-5859cc0cecd6" testId="338d254d-d0a0-6998-af04-b852bb082953" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;offline&quot;, expected: 503)" computerName="KAIBACORP2" duration="00:00:00.5369893" startTime="2026-11-30T09:24:31.0144453-05:00" endTime="2026-11-30T09:24:31.7389308-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e8da16e6-cb9e-4c34-8c62-5859cc0cecd6" />
+    <UnitTestResult executionId="5b90f12b-d0b4-483e-8ee4-9369b7e6ce7a" testId="965d7d1b-7f38-bc19-8e17-64b408105f4c" testName="Attendance.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: &quot; &quot;)" computerName="KAIBACORP2" duration="00:00:00.0101523" startTime="2026-11-30T09:24:26.8466441-05:00" endTime="2026-11-30T09:24:26.8568048-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5b90f12b-d0b4-483e-8ee4-9369b7e6ce7a" />
+    <UnitTestResult executionId="88ba17a2-d6f7-4714-9f47-59935036a665" testId="252e62ab-ae1f-45f2-e94d-c8f8040f6b27" testName="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;http://events.example.test&quot;, allowed: False)" computerName="KAIBACORP2" duration="00:00:00.0000459" startTime="2026-11-30T09:24:25.7903977-05:00" endTime="2026-11-30T09:24:25.7904796-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="88ba17a2-d6f7-4714-9f47-59935036a665" />
+    <UnitTestResult executionId="926a0afb-0f1c-4df3-af30-c0a4ca1575fd" testId="0e0383e2-5ac6-d5d5-d473-c6c4a84ee3a2" testName="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Staging&quot;, address: &quot;http://127.0.0.1:5102&quot;, allowed: False)" computerName="KAIBACORP2" duration="00:00:00.0815868" startTime="2026-11-30T09:24:25.6933113-05:00" endTime="2026-11-30T09:24:25.7747188-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="926a0afb-0f1c-4df3-af30-c0a4ca1575fd" />
+    <UnitTestResult executionId="7cc87e7a-6ba3-4e0c-9a8d-e6f68e097515" testId="d6a8104f-6b61-11a6-0c1a-df4c4600e40f" testName="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.write&quot;, role: &quot;staff&quot;, expectedStatus: 200)" computerName="KAIBACORP2" duration="00:00:00.1090058" startTime="2026-11-30T09:24:30.8148265-05:00" endTime="2026-11-30T09:24:30.9482440-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7cc87e7a-6ba3-4e0c-9a8d-e6f68e097515" />
+    <UnitTestResult executionId="66e0fa60-e0e8-4bfb-8727-d868d76b7d4a" testId="f7c0140a-e880-c340-52df-59041d1e9862" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;forbidden&quot;, expected: 403)" computerName="KAIBACORP2" duration="00:00:00.4726238" startTime="2026-11-30T09:24:28.6997805-05:00" endTime="2026-11-30T09:24:29.2044019-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="66e0fa60-e0e8-4bfb-8727-d868d76b7d4a" />
+    <UnitTestResult executionId="ab39d8b3-ec5f-4718-a479-5b08340bd0c7" testId="27e3ff9a-b9ea-ab58-cd51-c2875c2a1dd5" testName="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;https://events.example.test?secret=x&quot;, allowed: False)" computerName="KAIBACORP2" duration="00:00:00.0002306" startTime="2026-11-30T09:24:25.7899404-05:00" endTime="2026-11-30T09:24:25.7900367-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ab39d8b3-ec5f-4718-a479-5b08340bd0c7" />
+    <UnitTestResult executionId="a517b60d-e4a6-48c4-8962-9e3e991ca504" testId="8458111d-929c-d108-b48f-c558c0e3d868" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;malformed&quot;)" computerName="KAIBACORP2" duration="00:00:00.5065735" startTime="2026-11-30T09:24:35.0734887-05:00" endTime="2026-11-30T09:24:35.6029753-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a517b60d-e4a6-48c4-8962-9e3e991ca504" />
+    <UnitTestResult executionId="3d7dbf16-365e-46f5-bd76-775388f5aaff" testId="e5b43cc7-09f3-7368-4ade-cdd63eb315b4" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;bad-sub&quot;, role: &quot;student&quot;)" computerName="KAIBACORP2" duration="00:00:00.1171057" startTime="2026-11-30T09:24:30.1636431-05:00" endTime="2026-11-30T09:24:30.3186815-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3d7dbf16-365e-46f5-bd76-775388f5aaff" />
+    <UnitTestResult executionId="12496588-299d-4925-866c-403fad58c39f" testId="202aa8a5-532d-8011-71ca-a50dc23d23e4" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;wrong-issuer&quot;)" computerName="KAIBACORP2" duration="00:00:04.1561937" startTime="2026-11-30T09:24:25.0711399-05:00" endTime="2026-11-30T09:24:28.6134522-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="12496588-299d-4925-866c-403fad58c39f" />
+    <UnitTestResult executionId="d2ba0bff-4eb0-4115-b8db-42c3a62309d6" testId="e4423cd1-e918-9acc-d4cc-bb1173a443b2" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;missing&quot;)" computerName="KAIBACORP2" duration="00:00:00.2083851" startTime="2026-11-30T09:24:33.8907589-05:00" endTime="2026-11-30T09:24:34.1264181-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d2ba0bff-4eb0-4115-b8db-42c3a62309d6" />
+    <UnitTestResult executionId="f0f30f68-748c-49bd-a99d-77a032e7804c" testId="67236d51-3757-f0eb-e603-844294ae6e50" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;missing-sub&quot;, role: &quot;student&quot;)" computerName="KAIBACORP2" duration="00:00:00.0854148" startTime="2026-11-30T09:24:29.6964289-05:00" endTime="2026-11-30T09:24:29.8019377-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f0f30f68-748c-49bd-a99d-77a032e7804c" />
+    <UnitTestResult executionId="d00fcd83-e76c-40ae-928c-703a4fbb1ee4" testId="7d2be902-3e31-0c69-02bc-cf0ff8c965eb" testName="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;not-found&quot;, expectedStatus: NotFound)" computerName="KAIBACORP2" duration="00:00:00.3894342" startTime="2026-11-30T09:24:29.4125954-05:00" endTime="2026-11-30T09:24:29.8079696-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d00fcd83-e76c-40ae-928c-703a4fbb1ee4" />
+    <UnitTestResult executionId="7b10fc3b-0a08-41fc-b646-7f892f545f53" testId="b42ec162-0813-186a-7c7d-1ecff54faed6" testName="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;offline&quot;, expectedStatus: ServiceUnavailable)" computerName="KAIBACORP2" duration="00:00:00.4873746" startTime="2026-11-30T09:24:32.8996028-05:00" endTime="2026-11-30T09:24:33.4194249-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7b10fc3b-0a08-41fc-b646-7f892f545f53" />
+    <UnitTestResult executionId="2e86c77a-8cf9-44d2-a303-3b09d8fae796" testId="371e33ed-7656-a902-fc54-d9cd3cba6dd6" testName="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.manage&quot;, role: &quot;organizer&quot;, expectedStatus: 200)" computerName="KAIBACORP2" duration="00:00:00.3582865" startTime="2026-11-30T09:24:31.8684200-05:00" endTime="2026-11-30T09:24:32.3847041-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2e86c77a-8cf9-44d2-a303-3b09d8fae796" />
+    <UnitTestResult executionId="84a724b9-6d1a-4271-98fe-8c5e458231d8" testId="68875949-7a88-7865-1896-7e547dfa3294" testName="Attendance.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: &quot;&quot;)" computerName="KAIBACORP2" duration="00:00:00.0000331" startTime="2026-11-30T09:24:26.8608745-05:00" endTime="2026-11-30T09:24:26.8610632-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="84a724b9-6d1a-4271-98fe-8c5e458231d8" />
+    <UnitTestResult executionId="7a4560c4-86f2-4ae4-87b8-2ada76cdbdf9" testId="b7600740-effa-9f76-8983-58d6c2d48bfe" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;success&quot;, expected: 201)" computerName="KAIBACORP2" duration="00:00:00.5520899" startTime="2026-11-30T09:24:33.0242960-05:00" endTime="2026-11-30T09:24:33.5879551-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7a4560c4-86f2-4ae4-87b8-2ada76cdbdf9" />
+    <UnitTestResult executionId="5c378478-8674-484f-9dd6-ed15fa0b301c" testId="ca174288-ad53-12c7-7022-e8da00115a97" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;server-error&quot;, expected: 503)" computerName="KAIBACORP2" duration="00:00:00.5000053" startTime="2026-11-30T09:24:30.4826949-05:00" endTime="2026-11-30T09:24:31.0140017-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5c378478-8674-484f-9dd6-ed15fa0b301c" />
+    <UnitTestResult executionId="6a32a10c-d31c-4495-84df-0168f7ef0368" testId="09e6fae2-a4f9-e8ec-a821-bc03afb2406d" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;malformed&quot;)" computerName="KAIBACORP2" duration="00:00:00.0995610" startTime="2026-11-30T09:24:29.5808830-05:00" endTime="2026-11-30T09:24:29.6960240-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6a32a10c-d31c-4495-84df-0168f7ef0368" />
+    <UnitTestResult executionId="b9af49b1-4adc-4da1-9a6a-0303464b43f7" testId="fea2eb5e-a7ee-8bd0-f665-abfda1a0361e" testName="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;wrong-event&quot;, expectedStatus: Conflict)" computerName="KAIBACORP2" duration="00:00:04.5744501" startTime="2026-11-30T09:24:25.0709713-05:00" endTime="2026-11-30T09:24:28.8733379-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b9af49b1-4adc-4da1-9a6a-0303464b43f7" />
+    <UnitTestResult executionId="9ff58a4d-f6ed-4139-b004-5866d339b543" testId="99a373ea-d925-87f5-e971-cb0f83284d91" testName="Attendance.IntegrationTests.PersistenceConfigurationTests.Model_UsesServiceOwnedSchemaAndMigrationHistory" computerName="KAIBACORP2" duration="00:00:02.8661358" startTime="2026-11-30T09:24:25.0687472-05:00" endTime="2026-11-30T09:24:26.8457050-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9ff58a4d-f6ed-4139-b004-5866d339b543" />
+    <UnitTestResult executionId="661255e4-7ab4-463a-aed8-4d9efcb0fb20" testId="068e8ee7-0c20-f100-5953-bc2c65c322be" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;not-found&quot;, expected: 404)" computerName="KAIBACORP2" duration="00:00:01.1998770" startTime="2026-11-30T09:24:31.7391238-05:00" endTime="2026-11-30T09:24:33.0240399-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="661255e4-7ab4-463a-aed8-4d9efcb0fb20" />
+    <UnitTestResult executionId="52528a1c-530b-49d0-abdf-0573306b8e23" testId="ab9b404a-9255-0ad9-e538-883571dc8fc0" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;organizer&quot;, permissionCount: 3)" computerName="KAIBACORP2" duration="00:00:00.0848384" startTime="2026-11-30T09:24:33.4898341-05:00" endTime="2026-11-30T09:24:33.5783626-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="52528a1c-530b-49d0-abdf-0573306b8e23" />
+    <UnitTestResult executionId="ec815a59-61b8-4ee1-bfb7-b79c06193d54" testId="1d1d5783-8a89-c7a5-026d-100344a3a8d3" testName="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;unauthorized&quot;, expectedStatus: Forbidden)" computerName="KAIBACORP2" duration="00:00:00.2964766" startTime="2026-11-30T09:24:29.8081937-05:00" endTime="2026-11-30T09:24:30.1378739-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ec815a59-61b8-4ee1-bfb7-b79c06193d54" />
+    <UnitTestResult executionId="aecf3404-eb3b-49ba-87b2-8a8ff472eb1b" testId="926e33b4-4341-f413-87a4-db36df3e0848" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;missing-status&quot;, expected: 503)" computerName="KAIBACORP2" duration="00:00:00.3621126" startTime="2026-11-30T09:24:30.1017058-05:00" endTime="2026-11-30T09:24:30.4823929-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aecf3404-eb3b-49ba-87b2-8a8ff472eb1b" />
+    <UnitTestResult executionId="280d792e-632c-4028-981c-1d5008e838ab" testId="28501ea1-b7d3-5f8f-d8fc-0f2c55d303e3" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;duplicate-role&quot;, role: &quot;student&quot;)" computerName="KAIBACORP2" duration="00:00:00.0600744" startTime="2026-11-30T09:24:29.8600469-05:00" endTime="2026-11-30T09:24:29.9313945-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="280d792e-632c-4028-981c-1d5008e838ab" />
+    <UnitTestResult executionId="b001666c-5c22-44d8-afe1-779aa1404c1f" testId="a34f4494-3159-0ce9-8703-c82dea5f5beb" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;student&quot;, permissionCount: 1)" computerName="KAIBACORP2" duration="00:00:00.1939729" startTime="2026-11-30T09:24:33.1249481-05:00" endTime="2026-11-30T09:24:33.3585220-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b001666c-5c22-44d8-afe1-779aa1404c1f" />
+    <UnitTestResult executionId="9dbf59a4-df77-441f-86db-cd97bc9311bf" testId="2b28d88c-4164-c020-c869-a5ce096e5390" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;expired&quot;)" computerName="KAIBACORP2" duration="00:00:00.1364333" startTime="2026-11-30T09:24:28.7990985-05:00" endTime="2026-11-30T09:24:28.9659203-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9dbf59a4-df77-441f-86db-cd97bc9311bf" />
+    <UnitTestResult executionId="4923bf65-a3c9-47f1-a136-769c316c8c16" testId="baddfcc9-e66b-b1e2-6507-48055f271b38" testName="Attendance.IntegrationTests.HealthEndpointTests.Health_Cors_AllowsOnlyConfiguredClient(origin: &quot;https://untrusted.example&quot;, allowed: False)" computerName="KAIBACORP2" duration="00:00:00.7260121" startTime="2026-11-30T09:24:28.2061691-05:00" endTime="2026-11-30T09:24:28.9562827-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4923bf65-a3c9-47f1-a136-769c316c8c16" />
+    <UnitTestResult executionId="6612e2f5-909d-4efd-b3d0-680e32334543" testId="07d8869e-395b-a103-a992-99cff2ff5b07" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;wrong-issuer&quot;)" computerName="KAIBACORP2" duration="00:00:00.1479233" startTime="2026-11-30T09:24:35.8240196-05:00" endTime="2026-11-30T09:24:35.9821970-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6612e2f5-909d-4efd-b3d0-680e32334543" />
+    <UnitTestResult executionId="6f470182-6270-48ea-8d2d-021b4c7dba6a" testId="54b22120-4a5c-cb53-2b40-a94f48285b24" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;staff&quot;, permissionCount: 3)" computerName="KAIBACORP2" duration="00:00:00.1295368" startTime="2026-11-30T09:24:33.3588013-05:00" endTime="2026-11-30T09:24:33.4896239-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6f470182-6270-48ea-8d2d-021b4c7dba6a" />
+    <UnitTestResult executionId="b7479a48-dc26-4b37-af2f-2f80fa274e67" testId="fb6d54e4-3baa-2a0b-dc5f-161359392f48" testName="Attendance.IntegrationTests.HealthEndpointTests.Health_WithoutTokenOrDatabase_ReturnsServiceLiveness" computerName="KAIBACORP2" duration="00:00:00.3077482" startTime="2026-11-30T09:24:29.1665905-05:00" endTime="2026-11-30T09:24:29.4936452-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b7479a48-dc26-4b37-af2f-2f80fa274e67" />
+    <UnitTestResult executionId="f4a4862e-d6e6-446c-9a66-50e016ec0e9f" testId="8c3f65fc-e1a8-a49c-dfd0-897a47c979f4" testName="Attendance.IntegrationTests.HealthEndpointTests.Health_Cors_AllowsOnlyConfiguredClient(origin: &quot;http://localhost:5175&quot;, allowed: True)" computerName="KAIBACORP2" duration="00:00:03.6919256" startTime="2026-11-30T09:24:25.0707963-05:00" endTime="2026-11-30T09:24:28.1630746-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f4a4862e-d6e6-446c-9a66-50e016ec0e9f" />
+    <UnitTestResult executionId="da5202fc-2cfa-46a8-97e3-b7c3a2053b3b" testId="f7440969-ed5c-8628-37a9-d010c82a023c" testName="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Production&quot;, address: &quot;http://localhost:5102&quot;, allowed: False)" computerName="KAIBACORP2" duration="00:00:00.0002861" startTime="2026-11-30T09:24:25.7906243-05:00" endTime="2026-11-30T09:24:25.7907044-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="da5202fc-2cfa-46a8-97e3-b7c3a2053b3b" />
+    <UnitTestResult executionId="44fd093b-8dbd-46e1-9f0d-305295347ffa" testId="b2e16a1d-42ae-4bdb-3ec9-3a7b8b89cf6c" testName="Attendance.IntegrationTests.AttendanceRecordRepositoryTests.ConcurrentCheckInsForOneRegistrationCreateOnlyOneRecord" computerName="KAIBACORP2" duration="00:00:00.8883083" startTime="2026-11-30T09:24:25.0486932-05:00" endTime="2026-11-30T09:24:25.0718664-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="44fd093b-8dbd-46e1-9f0d-305295347ffa" />
+    <UnitTestResult executionId="385ef3e9-191b-4d72-b439-5fd198338838" testId="876e80a5-a281-dc6d-2e5b-b37799687445" testName="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.manage&quot;, role: &quot;staff&quot;, expectedStatus: 200)" computerName="KAIBACORP2" duration="00:00:00.3662740" startTime="2026-11-30T09:24:32.3859440-05:00" endTime="2026-11-30T09:24:32.8593671-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="385ef3e9-191b-4d72-b439-5fd198338838" />
+    <UnitTestResult executionId="236b2fa8-76e6-4b79-82a4-265cbdfe0db1" testId="df3d3735-4627-1d8d-e826-90a5b3e9766f" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;bad-signature&quot;)" computerName="KAIBACORP2" duration="00:00:00.4723641" startTime="2026-11-30T09:24:28.9662533-05:00" endTime="2026-11-30T09:24:29.4675574-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="236b2fa8-76e6-4b79-82a4-265cbdfe0db1" />
+    <UnitTestResult executionId="a995af73-8d20-4f2b-81d0-633f576c10ce" testId="6e19274a-a650-da27-0499-00a1dc66a64e" testName="Attendance.IntegrationTests.HealthEndpointTests.Persistence_WithoutConfiguration_FailsWithActionableMessage" computerName="KAIBACORP2" duration="00:00:00.2096561" startTime="2026-11-30T09:24:28.9579364-05:00" endTime="2026-11-30T09:24:29.1661934-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a995af73-8d20-4f2b-81d0-633f576c10ce" />
+    <UnitTestResult executionId="5582202c-b015-4592-8c2d-ec9d3b3de52c" testId="68f94a8e-a7e7-6a03-52d0-f1ac0350c127" testName="Attendance.IntegrationTests.SecurityEndpointTests.Health_WithoutToken_RemainsPublic" computerName="KAIBACORP2" duration="00:00:00.0209407" startTime="2026-11-30T09:24:33.6375966-05:00" endTime="2026-11-30T09:24:33.6719622-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5582202c-b015-4592-8c2d-ec9d3b3de52c" />
+    <UnitTestResult executionId="65603565-ff38-469e-8519-c4d7b9c7441e" testId="c26055b0-12fa-4fa0-9939-fe1b818bdc69" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;unauthorized&quot;, expected: 403)" computerName="KAIBACORP2" duration="00:00:04.6786420" startTime="2026-11-30T09:24:25.0684374-05:00" endTime="2026-11-30T09:24:28.6994746-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="65603565-ff38-469e-8519-c4d7b9c7441e" />
+    <UnitTestResult executionId="08d56aec-7284-4eef-8e3c-aee825af212f" testId="9887d1c5-bc87-ec13-07aa-48ce6eb827f6" testName="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.read&quot;, role: &quot;student&quot;, expectedStatus: 200)" computerName="KAIBACORP2" duration="00:00:00.3384896" startTime="2026-11-30T09:24:31.4024365-05:00" endTime="2026-11-30T09:24:31.8682406-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="08d56aec-7284-4eef-8e3c-aee825af212f" />
+    <UnitTestResult executionId="9efcea74-1edb-432a-9cd3-39e63cb51e11" testId="86be80c4-46da-e6c1-92e5-1b6f9c44f04e" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;expired&quot;)" computerName="KAIBACORP2" duration="00:00:00.2195670" startTime="2026-11-30T09:24:35.6033105-05:00" endTime="2026-11-30T09:24:35.8237405-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9efcea74-1edb-432a-9cd3-39e63cb51e11" />
+    <UnitTestResult executionId="b621f8c1-3c23-4162-8876-4c558a80d9f3" testId="c1b5f144-2d19-4daf-be4b-62a3aa2b75a2" testName="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;forbidden&quot;, expectedStatus: Forbidden)" computerName="KAIBACORP2" duration="00:00:00.3197415" startTime="2026-11-30T09:24:30.7478563-05:00" endTime="2026-11-30T09:24:31.1026430-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b621f8c1-3c23-4162-8876-4c558a80d9f3" />
+    <UnitTestResult executionId="6e261e7d-07d2-4265-ab50-d00fe8099237" testId="c13e6bcc-b95f-8887-8102-f2e73e81d1e5" testName="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Testing&quot;, address: &quot;http://127.0.0.1:5102&quot;, allowed: True)" computerName="KAIBACORP2" duration="00:00:01.7134892" startTime="2026-11-30T09:24:25.0685518-05:00" endTime="2026-11-30T09:24:25.6929001-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6e261e7d-07d2-4265-ab50-d00fe8099237" />
+    <UnitTestResult executionId="1af3abf3-db85-4ca2-9f0f-4c96415485e2" testId="5def5fc9-9c96-88a6-2a15-a8a57b4f3418" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;timeout&quot;, expected: 503)" computerName="KAIBACORP2" duration="00:00:00.4593761" startTime="2026-11-30T09:24:29.6132335-05:00" endTime="2026-11-30T09:24:30.1012116-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1af3abf3-db85-4ca2-9f0f-4c96415485e2" />
+    <UnitTestResult executionId="c932cced-f500-45a2-9de3-27671419ed81" testId="502d144e-a68c-e497-a430-f749d5729c8d" testName="Attendance.IntegrationTests.BusinessEndpointTests.UnpublishedOrUnavailableEventNeverOpensSession" computerName="KAIBACORP2" duration="00:00:00.2763856" startTime="2026-11-30T09:24:34.0951416-05:00" endTime="2026-11-30T09:24:34.3879865-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c932cced-f500-45a2-9de3-27671419ed81" />
+    <UnitTestResult executionId="63f7218f-d514-4863-9c06-84df5d2405aa" testId="07bd3f5e-8df4-bd91-1558-034053fecb35" testName="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;malformed&quot;, expectedStatus: ServiceUnavailable)" computerName="KAIBACORP2" duration="00:00:00.3633737" startTime="2026-11-30T09:24:31.1030042-05:00" endTime="2026-11-30T09:24:31.5451965-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="63f7218f-d514-4863-9c06-84df5d2405aa" />
+    <UnitTestResult executionId="11ee8796-e5d9-4e4f-856b-03fd028de734" testId="882a7871-0924-3c27-d7c2-0e8b9bf0b10a" testName="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;http://localhost:5102&quot;, allowed: True)" computerName="KAIBACORP2" duration="00:00:00.0002729" startTime="2026-11-30T09:24:25.7908739-05:00" endTime="2026-11-30T09:24:25.7909676-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="11ee8796-e5d9-4e4f-856b-03fd028de734" />
+    <UnitTestResult executionId="c32c6e4c-c5ee-4f15-8f7d-8c5bac38092a" testId="d9dfe03c-ae25-0acd-3557-f74ed4d36525" testName="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.manage&quot;, role: null, expectedStatus: 403)" computerName="KAIBACORP2" duration="00:00:00.1091594" startTime="2026-11-30T09:24:31.0942576-05:00" endTime="2026-11-30T09:24:31.2523397-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c32c6e4c-c5ee-4f15-8f7d-8c5bac38092a" />
+    <UnitTestResult executionId="49a44340-e489-462b-b7f6-434adc6e182e" testId="82318d80-80e2-c192-f5c8-701eba490f38" testName="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.read&quot;, role: &quot;staff&quot;, expectedStatus: 200)" computerName="KAIBACORP2" duration="00:00:00.1045253" startTime="2026-11-30T09:24:31.2527487-05:00" endTime="2026-11-30T09:24:31.4010347-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="49a44340-e489-462b-b7f6-434adc6e182e" />
+    <UnitTestResult executionId="281a5ef4-1da6-4998-9bdf-77a3d75545a8" testId="3f5a07f3-76bc-29ca-3c72-41d94d86bf1d" testName="Attendance.IntegrationTests.OpenApiTests.DevelopmentSwaggerDescribesBusinessRoutes" computerName="KAIBACORP2" duration="00:00:04.1313434" startTime="2026-11-30T09:24:25.0712963-05:00" endTime="2026-11-30T09:24:28.8982993-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="281a5ef4-1da6-4998-9bdf-77a3d75545a8" />
+    <UnitTestResult executionId="2db8b486-d627-4bf8-89b2-24f7b397705e" testId="8adfa24a-af7c-624b-43ed-c7e98121a76a" testName="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.manage&quot;, role: &quot;student&quot;, expectedStatus: 403)" computerName="KAIBACORP2" duration="00:00:00.1107433" startTime="2026-11-30T09:24:30.9486495-05:00" endTime="2026-11-30T09:24:31.0939034-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2db8b486-d627-4bf8-89b2-24f7b397705e" />
+    <UnitTestResult executionId="cd8b1841-bd3e-4dd4-a7ef-647b37232a55" testId="d2b6f0bd-396b-2273-0139-cd07fa5beebc" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;valid&quot;, role: null)" computerName="KAIBACORP2" duration="00:00:00.0430774" startTime="2026-11-30T09:24:29.8021776-05:00" endTime="2026-11-30T09:24:29.8598249-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cd8b1841-bd3e-4dd4-a7ef-647b37232a55" />
+    <UnitTestResult executionId="2695f199-3f61-4ccb-9452-599a59a6078e" testId="62d65566-3ba1-4636-7819-6b017c7dfd6b" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;wrong-id&quot;, expected: 503)" computerName="KAIBACORP2" duration="00:00:00.2889325" startTime="2026-11-30T09:24:33.5891003-05:00" endTime="2026-11-30T09:24:33.8903727-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2695f199-3f61-4ccb-9452-599a59a6078e" />
+    <UnitTestResult executionId="dd1234e1-162c-4e15-befe-873bfa018392" testId="9a26fcbd-8839-7b85-829e-32894007f987" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;wrong-audience&quot;)" computerName="KAIBACORP2" duration="00:00:00.1626445" startTime="2026-11-30T09:24:34.1266850-05:00" endTime="2026-11-30T09:24:34.2982668-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dd1234e1-162c-4e15-befe-873bfa018392" />
+    <UnitTestResult executionId="8865f582-52ef-4868-8fb9-0c2c052adf32" testId="7a08b249-9c7d-b56b-df89-db0f9d8c5113" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_MissingToken_Returns401" computerName="KAIBACORP2" duration="00:00:00.0510149" startTime="2026-11-30T09:24:33.5787660-05:00" endTime="2026-11-30T09:24:33.6374063-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8865f582-52ef-4868-8fb9-0c2c052adf32" />
+    <UnitTestResult executionId="84600282-7f23-478b-b502-cbbdbd17a51f" testId="edff3fc6-7cfd-adf0-46a8-8f38f32959ed" testName="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;missing-student&quot;, expectedStatus: Conflict)" computerName="KAIBACORP2" duration="00:00:00.5021260" startTime="2026-11-30T09:24:28.8736643-05:00" endTime="2026-11-30T09:24:29.4122438-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="84600282-7f23-478b-b502-cbbdbd17a51f" />
+    <UnitTestResult executionId="c11ef5ba-2838-4176-87f2-b7b40c794b97" testId="5d726c26-21ae-fed6-b136-7baf71ce51fa" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;metadata-only&quot;, role: null)" computerName="KAIBACORP2" duration="00:00:00.0411163" startTime="2026-11-30T09:24:29.9317787-05:00" endTime="2026-11-30T09:24:29.9976396-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c11ef5ba-2838-4176-87f2-b7b40c794b97" />
+    <UnitTestResult executionId="d15fbe25-c28a-44f4-b587-f114f383bad1" testId="aa97e680-b333-010c-21f8-d9804fedfd62" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;unsigned&quot;)" computerName="KAIBACORP2" duration="00:00:00.1594538" startTime="2026-11-30T09:24:28.6137425-05:00" endTime="2026-11-30T09:24:28.7986679-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d15fbe25-c28a-44f4-b587-f114f383bad1" />
+    <UnitTestResult executionId="bf600e67-2f10-47c3-bd65-7aaa0427f955" testId="dda976dc-8c9b-3dbf-bbf9-f84ae50a0c95" testName="Attendance.IntegrationTests.BusinessEndpointTests.SessionRequiresManagerAndPublishedEventAndClosesIdempotently" computerName="KAIBACORP2" duration="00:00:00.6709884" startTime="2026-11-30T09:24:34.3894534-05:00" endTime="2026-11-30T09:24:35.1191035-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bf600e67-2f10-47c3-bd65-7aaa0427f955" />
+    <UnitTestResult executionId="815a164a-26f9-4716-9bdb-cf6ad5251a2a" testId="b9d2903c-09f9-05ae-8e49-3d06e7ff063e" testName="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;bad-signature&quot;)" computerName="KAIBACORP2" duration="00:00:00.7116585" startTime="2026-11-30T09:24:34.2985105-05:00" endTime="2026-11-30T09:24:35.0732463-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="815a164a-26f9-4716-9bdb-cf6ad5251a2a" />
+    <UnitTestResult executionId="9146d3a3-aca6-4a30-8218-1339cb7d90c3" testId="b60ea115-ef9b-0010-1d9e-01fdea16533d" testName="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;server-error&quot;, expectedStatus: ServiceUnavailable)" computerName="KAIBACORP2" duration="00:00:00.3743055" startTime="2026-11-30T09:24:33.4197258-05:00" endTime="2026-11-30T09:24:33.7940732-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9146d3a3-aca6-4a30-8218-1339cb7d90c3" />
+    <UnitTestResult executionId="b85878d7-f2de-44b8-a9b4-636fb46dc02b" testId="de25a12a-1efd-50f5-cc29-d35dc5146dff" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_UnconfiguredProvider_RejectsEvenOtherwiseValidTestToken" computerName="KAIBACORP2" duration="00:00:00.3048709" startTime="2026-11-30T09:24:30.4755509-05:00" endTime="2026-11-30T09:24:30.8144252-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b85878d7-f2de-44b8-a9b4-636fb46dc02b" />
+    <UnitTestResult executionId="f9cc55bc-5fe9-4917-9eb4-dfeece6a135e" testId="ddfd5ac5-c27b-be19-b27c-04fb780b3e9d" testName="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;wrong-audience&quot;)" computerName="KAIBACORP2" duration="00:00:00.0974753" startTime="2026-11-30T09:24:29.4678940-05:00" endTime="2026-11-30T09:24:29.5792894-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f9cc55bc-5fe9-4917-9eb4-dfeece6a135e" />
+    <UnitTestResult executionId="73ac2980-2a65-4619-8174-2a4c6b80f8b8" testId="a78ffabe-31ea-9d98-4245-9d8f8632e0e0" testName="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.write&quot;, role: &quot;student&quot;, expectedStatus: 403)" computerName="KAIBACORP2" duration="00:00:00.2408056" startTime="2026-11-30T09:24:32.8596484-05:00" endTime="2026-11-30T09:24:33.1246103-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="73ac2980-2a65-4619-8174-2a4c6b80f8b8" />
+    <UnitTestResult executionId="a1635d2e-33ae-4b32-af86-e595d00c8b96" testId="155410c5-5db5-4d37-ece6-8b5ec4d4524f" testName="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Production&quot;, address: &quot;https://events.example.test&quot;, allowed: True)" computerName="KAIBACORP2" duration="00:00:00.0144149" startTime="2026-11-30T09:24:25.7878996-05:00" endTime="2026-11-30T09:24:25.7893277-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a1635d2e-33ae-4b32-af86-e595d00c8b96" />
+    <UnitTestResult executionId="49862970-8384-4237-a6c6-30564433b190" testId="095172ca-35bc-a466-dd8c-d27b421828bb" testName="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;https://user:password@events.example.test&quot;, allowed: False)" computerName="KAIBACORP2" duration="00:00:00.0000924" startTime="2026-11-30T09:24:25.7902091-05:00" endTime="2026-11-30T09:24:25.7902778-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="49862970-8384-4237-a6c6-30564433b190" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Production&quot;, address: &quot;http://localhost:5102&quot;, allowed: False)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="f7440969-ed5c-8628-37a9-d010c82a023c">
+      <Execution id="da5202fc-2cfa-46a8-97e3-b7c3a2053b3b" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.manage&quot;, role: null, expectedStatus: 403)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="d9dfe03c-ae25-0acd-3557-f74ed4d36525">
+      <Execution id="c32c6e4c-c5ee-4f15-8f7d-8c5bac38092a" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.AttendanceRecordRepositoryTests.ClosedSessionRejectsCheckIn" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="ba9208a8-3822-ef56-6933-0a8a85b0f78f">
+      <Execution id="c4188d13-ac6b-4190-adf9-7ce6f803a885" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.AttendanceRecordRepositoryTests" name="ClosedSessionRejectsCheckIn" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.write&quot;, role: &quot;staff&quot;, expectedStatus: 200)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="d6a8104f-6b61-11a6-0c1a-df4c4600e40f">
+      <Execution id="7cc87e7a-6ba3-4e0c-9a8d-e6f68e097515" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;https://user:password@events.example.test&quot;, allowed: False)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="095172ca-35bc-a466-dd8c-d27b421828bb">
+      <Execution id="49862970-8384-4237-a6c6-30564433b190" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.CheckInRequiresActiveMatchingRegistrationAndEnforcesOwnership" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="2130eb12-cb3e-4d99-2024-3b099f361f0a">
+      <Execution id="4be43bbb-c1a2-4ca0-9271-80070eeaf5f3" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="CheckInRequiresActiveMatchingRegistrationAndEnforcesOwnership" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;wrong-registration&quot;, expectedStatus: Conflict)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="e28c06ad-1dd3-4db5-18f5-9f5a542f48e1">
+      <Execution id="d1a5d32c-572f-4df3-b093-821b6882843c" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.HealthEndpointTests.Health_Cors_AllowsOnlyConfiguredClient(origin: &quot;http://localhost:5175&quot;, allowed: True)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="8c3f65fc-e1a8-a49c-dfd0-897a47c979f4">
+      <Execution id="f4a4862e-d6e6-446c-9a66-50e016ec0e9f" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.HealthEndpointTests" name="Health_Cors_AllowsOnlyConfiguredClient" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: null)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="e2ece46f-e79a-3f1f-73b4-68bced78348c">
+      <Execution id="8050534d-8db5-49e4-a1db-20def61ea7f9" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.PersistenceConfigurationTests" name="Configuration_MissingConnection_FailsBeforeDatabaseAccess" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Testing&quot;, address: &quot;http://127.0.0.1:5102&quot;, allowed: True)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="c13e6bcc-b95f-8887-8102-f2e73e81d1e5">
+      <Execution id="6e261e7d-07d2-4265-ab50-d00fe8099237" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;missing&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="e4423cd1-e918-9acc-d4cc-bb1173a443b2">
+      <Execution id="d2ba0bff-4eb0-4115-b8db-42c3a62309d6" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;bad-sub&quot;, role: &quot;student&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="e5b43cc7-09f3-7368-4ade-cdd63eb315b4">
+      <Execution id="3d7dbf16-365e-46f5-bd76-775388f5aaff" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.OpenApiTests.DevelopmentSwaggerDescribesBusinessRoutes" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="3f5a07f3-76bc-29ca-3c72-41d94d86bf1d">
+      <Execution id="281a5ef4-1da6-4998-9bdf-77a3d75545a8" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.OpenApiTests" name="DevelopmentSwaggerDescribesBusinessRoutes" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.SessionRequiresManagerAndPublishedEventAndClosesIdempotently" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="dda976dc-8c9b-3dbf-bbf9-f84ae50a0c95">
+      <Execution id="bf600e67-2f10-47c3-bd65-7aaa0427f955" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="SessionRequiresManagerAndPublishedEventAndClosesIdempotently" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_MissingToken_Returns401" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="7a08b249-9c7d-b56b-df89-db0f9d8c5113">
+      <Execution id="8865f582-52ef-4868-8fb9-0c2c052adf32" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_MissingToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.write&quot;, role: &quot;student&quot;, expectedStatus: 403)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="a78ffabe-31ea-9d98-4245-9d8f8632e0e0">
+      <Execution id="73ac2980-2a65-4619-8174-2a4c6b80f8b8" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;missing-student&quot;, expectedStatus: Conflict)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="edff3fc6-7cfd-adf0-46a8-8f38f32959ed">
+      <Execution id="84600282-7f23-478b-b502-cbbdbd17a51f" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;wrong-event&quot;, expectedStatus: Conflict)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="fea2eb5e-a7ee-8bd0-f665-abfda1a0361e">
+      <Execution id="b9af49b1-4adc-4da1-9a6a-0303464b43f7" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: &quot; &quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="965d7d1b-7f38-bc19-8e17-64b408105f4c">
+      <Execution id="5b90f12b-d0b4-483e-8ee4-9369b7e6ce7a" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.PersistenceConfigurationTests" name="Configuration_MissingConnection_FailsBeforeDatabaseAccess" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.AttendanceRecordRepositoryTests.ConcurrentCheckInsForOneRegistrationCreateOnlyOneRecord" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="b2e16a1d-42ae-4bdb-3ec9-3a7b8b89cf6c">
+      <Execution id="44fd093b-8dbd-46e1-9f0d-305295347ffa" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.AttendanceRecordRepositoryTests" name="ConcurrentCheckInsForOneRegistrationCreateOnlyOneRecord" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;not-found&quot;, expectedStatus: NotFound)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="7d2be902-3e31-0c69-02bc-cf0ff8c965eb">
+      <Execution id="d00fcd83-e76c-40ae-928c-703a4fbb1ee4" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.HealthEndpointTests.Persistence_WithoutConfiguration_FailsWithActionableMessage" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="6e19274a-a650-da27-0499-00a1dc66a64e">
+      <Execution id="a995af73-8d20-4f2b-81d0-633f576c10ce" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.HealthEndpointTests" name="Persistence_WithoutConfiguration_FailsWithActionableMessage" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;unauthorized&quot;, expected: 403)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="c26055b0-12fa-4fa0-9939-fe1b818bdc69">
+      <Execution id="65603565-ff38-469e-8519-c4d7b9c7441e" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.PersistenceConfigurationTests.Model_UsesServiceOwnedSchemaAndMigrationHistory" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="99a373ea-d925-87f5-e971-cb0f83284d91">
+      <Execution id="9ff58a4d-f6ed-4139-b004-5866d339b543" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.PersistenceConfigurationTests" name="Model_UsesServiceOwnedSchemaAndMigrationHistory" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;http://localhost:5102&quot;, allowed: True)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="882a7871-0924-3c27-d7c2-0e8b9bf0b10a">
+      <Execution id="11ee8796-e5d9-4e4f-856b-03fd028de734" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;expired&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="2b28d88c-4164-c020-c869-a5ce096e5390">
+      <Execution id="9dbf59a4-df77-441f-86db-cd97bc9311bf" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;malformed&quot;, expected: 503)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="62646362-ba4e-8a04-428e-86ab22527b10">
+      <Execution id="4d6b7fc1-ee68-4757-8741-158bb0ec812d" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;wrong-issuer&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="202aa8a5-532d-8011-71ca-a50dc23d23e4">
+      <Execution id="12496588-299d-4925-866c-403fad58c39f" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.manage&quot;, role: &quot;student&quot;, expectedStatus: 403)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="8adfa24a-af7c-624b-43ed-c7e98121a76a">
+      <Execution id="2db8b486-d627-4bf8-89b2-24f7b397705e" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;malformed&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="8458111d-929c-d108-b48f-c558c0e3d868">
+      <Execution id="a517b60d-e4a6-48c4-8962-9e3e991ca504" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;duplicate-role&quot;, role: &quot;student&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="28501ea1-b7d3-5f8f-d8fc-0f2c55d303e3">
+      <Execution id="280d792e-632c-4028-981c-1d5008e838ab" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;valid&quot;, role: null)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="d2b6f0bd-396b-2273-0139-cd07fa5beebc">
+      <Execution id="cd8b1841-bd3e-4dd4-a7ef-647b37232a55" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.read&quot;, role: &quot;student&quot;, expectedStatus: 200)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="9887d1c5-bc87-ec13-07aa-48ce6eb827f6">
+      <Execution id="08d56aec-7284-4eef-8e3c-aee825af212f" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Production&quot;, address: &quot;https://events.example.test&quot;, allowed: True)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="155410c5-5db5-4d37-ece6-8b5ec4d4524f">
+      <Execution id="a1635d2e-33ae-4b32-af86-e595d00c8b96" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;malformed&quot;, expectedStatus: ServiceUnavailable)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="07bd3f5e-8df4-bd91-1558-034053fecb35">
+      <Execution id="63f7218f-d514-4863-9c06-84df5d2405aa" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;organizer&quot;, permissionCount: 3)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="ab9b404a-9255-0ad9-e538-883571dc8fc0">
+      <Execution id="52528a1c-530b-49d0-abdf-0573306b8e23" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;student&quot;, permissionCount: 1)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="a34f4494-3159-0ce9-8703-c82dea5f5beb">
+      <Execution id="b001666c-5c22-44d8-afe1-779aa1404c1f" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;timeout&quot;, expected: 503)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="5def5fc9-9c96-88a6-2a15-a8a57b4f3418">
+      <Execution id="1af3abf3-db85-4ca2-9f0f-4c96415485e2" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;server-error&quot;, expectedStatus: ServiceUnavailable)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="b60ea115-ef9b-0010-1d9e-01fdea16533d">
+      <Execution id="9146d3a3-aca6-4a30-8218-1339cb7d90c3" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.UnpublishedOrUnavailableEventNeverOpensSession" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="502d144e-a68c-e497-a430-f749d5729c8d">
+      <Execution id="c932cced-f500-45a2-9de3-27671419ed81" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="UnpublishedOrUnavailableEventNeverOpensSession" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.HealthEndpointTests.Health_WithoutTokenOrDatabase_ReturnsServiceLiveness" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="fb6d54e4-3baa-2a0b-dc5f-161359392f48">
+      <Execution id="b7479a48-dc26-4b37-af2f-2f80fa274e67" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.HealthEndpointTests" name="Health_WithoutTokenOrDatabase_ReturnsServiceLiveness" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;unsigned&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="aa97e680-b333-010c-21f8-d9804fedfd62">
+      <Execution id="d15fbe25-c28a-44f4-b587-f114f383bad1" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;metadata-only&quot;, role: null)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="5d726c26-21ae-fed6-b136-7baf71ce51fa">
+      <Execution id="c11ef5ba-2838-4176-87f2-b7b40c794b97" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;offline&quot;, expected: 503)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="338d254d-d0a0-6998-af04-b852bb082953">
+      <Execution id="e8da16e6-cb9e-4c34-8c62-5859cc0cecd6" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;timeout&quot;, expectedStatus: ServiceUnavailable)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="a9124c1b-1107-6c5b-8f42-03419080c487">
+      <Execution id="5c9b9482-703c-4c56-9efa-33e95b356097" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;expired&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="86be80c4-46da-e6c1-92e5-1b6f9c44f04e">
+      <Execution id="9efcea74-1edb-432a-9cd3-39e63cb51e11" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;bad-signature&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="b9d2903c-09f9-05ae-8e49-3d06e7ff063e">
+      <Execution id="815a164a-26f9-4716-9bdb-cf6ad5251a2a" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;wrong-scope&quot;, role: null)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="32a69d8a-266d-1106-4752-21700e99d4e3">
+      <Execution id="1ee16729-a665-4dbd-b9aa-5150bc6e1e74" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;forbidden&quot;, expectedStatus: Forbidden)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="c1b5f144-2d19-4daf-be4b-62a3aa2b75a2">
+      <Execution id="b621f8c1-3c23-4162-8876-4c558a80d9f3" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;bad-signature&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="df3d3735-4627-1d8d-e826-90a5b3e9766f">
+      <Execution id="236b2fa8-76e6-4b79-82a4-265cbdfe0db1" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;wrong-audience&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="9a26fcbd-8839-7b85-829e-32894007f987">
+      <Execution id="dd1234e1-162c-4e15-befe-873bfa018392" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;offline&quot;, expectedStatus: ServiceUnavailable)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="b42ec162-0813-186a-7c7d-1ecff54faed6">
+      <Execution id="7b10fc3b-0a08-41fc-b646-7f892f545f53" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.manage&quot;, role: &quot;organizer&quot;, expectedStatus: 200)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="371e33ed-7656-a902-fc54-d9cd3cba6dd6">
+      <Execution id="2e86c77a-8cf9-44d2-a303-3b09d8fae796" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;server-error&quot;, expected: 503)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="ca174288-ad53-12c7-7022-e8da00115a97">
+      <Execution id="5c378478-8674-484f-9dd6-ed15fa0b301c" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;missing-status&quot;, expected: 503)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="926e33b4-4341-f413-87a4-db36df3e0848">
+      <Execution id="aecf3404-eb3b-49ba-87b2-8a8ff472eb1b" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Staging&quot;, address: &quot;http://127.0.0.1:5102&quot;, allowed: False)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="0e0383e2-5ac6-d5d5-d473-c6c4a84ee3a2">
+      <Execution id="926a0afb-0f1c-4df3-af30-c0a4ca1575fd" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;http://events.example.test&quot;, allowed: False)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="252e62ab-ae1f-45f2-e94d-c8f8040f6b27">
+      <Execution id="88ba17a2-d6f7-4714-9f47-59935036a665" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;forbidden&quot;, expected: 403)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="f7c0140a-e880-c340-52df-59041d1e9862">
+      <Execution id="66e0fa60-e0e8-4bfb-8727-d868d76b7d4a" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.manage&quot;, role: &quot;staff&quot;, expectedStatus: 200)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="876e80a5-a281-dc6d-2e5b-b37799687445">
+      <Execution id="385ef3e9-191b-4d72-b439-5fd198338838" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;wrong-issuer&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="07d8869e-395b-a103-a992-99cff2ff5b07">
+      <Execution id="6612e2f5-909d-4efd-b3d0-680e32334543" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;staff&quot;, permissionCount: 3)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="54b22120-4a5c-cb53-2b40-a94f48285b24">
+      <Execution id="6f470182-6270-48ea-8d2d-021b4c7dba6a" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.HealthEndpointTests.Health_Cors_AllowsOnlyConfiguredClient(origin: &quot;https://untrusted.example&quot;, allowed: False)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="baddfcc9-e66b-b1e2-6507-48055f271b38">
+      <Execution id="4923bf65-a3c9-47f1-a136-769c316c8c16" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.HealthEndpointTests" name="Health_Cors_AllowsOnlyConfiguredClient" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;wrong-audience&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="ddfd5ac5-c27b-be19-b27c-04fb780b3e9d">
+      <Execution id="f9cc55bc-5fe9-4917-9eb4-dfeece6a135e" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;attendance.read&quot;, role: &quot;staff&quot;, expectedStatus: 200)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="82318d80-80e2-c192-f5c8-701eba490f38">
+      <Execution id="49a44340-e489-462b-b7f6-434adc6e182e" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;malformed&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="09e6fae2-a4f9-e8ec-a821-bc03afb2406d">
+      <Execution id="6a32a10c-d31c-4495-84df-0168f7ef0368" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;wrong-id&quot;, expected: 503)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="62d65566-3ba1-4636-7819-6b017c7dfd6b">
+      <Execution id="2695f199-3f61-4ccb-9452-599a59a6078e" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;not-found&quot;, expected: 404)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="068e8ee7-0c20-f100-5953-bc2c65c322be">
+      <Execution id="661255e4-7ab4-463a-aed8-4d9efcb0fb20" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;https://events.example.test?secret=x&quot;, allowed: False)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="27e3ff9a-b9ea-ab58-cd51-c2875c2a1dd5">
+      <Execution id="ab39d8b3-ec5f-4718-a479-5b08340bd0c7" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;success&quot;, expected: 201)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="b7600740-effa-9f76-8983-58d6c2d48bfe">
+      <Execution id="7a4560c4-86f2-4ae4-87b8-2ada76cdbdf9" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Health_WithoutToken_RemainsPublic" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="68f94a8e-a7e7-6a03-52d0-f1ac0350c127">
+      <Execution id="5582202c-b015-4592-8c2d-ec9d3b3de52c" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Health_WithoutToken_RemainsPublic" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;valid&quot;, role: &quot;administrator&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="e3ceddcc-9544-2934-63bb-b1036465a384">
+      <Execution id="9f331f77-01c6-4eb2-a13b-a95b6b50b1a3" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_UnconfiguredProvider_RejectsEvenOtherwiseValidTestToken" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="de25a12a-1efd-50f5-cc29-d35dc5146dff">
+      <Execution id="b85878d7-f2de-44b8-a9b4-636fb46dc02b" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_UnconfiguredProvider_RejectsEvenOtherwiseValidTestToken" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.BusinessEndpointTests.RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState(scenario: &quot;unauthorized&quot;, expectedStatus: Forbidden)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="1d1d5783-8a89-c7a5-026d-100344a3a8d3">
+      <Execution id="ec815a59-61b8-4ee1-bfb7-b79c06193d54" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.BusinessEndpointTests" name="RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;missing-sub&quot;, role: &quot;student&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="67236d51-3757-f0eb-e603-844294ae6e50">
+      <Execution id="f0f30f68-748c-49bd-a99d-77a032e7804c" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Attendance.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: &quot;&quot;)" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.integrationtests\bin\debug\net10.0\attendance.integrationtests.dll" id="68875949-7a88-7865-1896-7e547dfa3294">
+      <Execution id="84a724b9-6d1a-4271-98fe-8c5e458231d8" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.IntegrationTests.PersistenceConfigurationTests" name="Configuration_MissingConnection_FailsBeforeDatabaseAccess" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="a9124c1b-1107-6c5b-8f42-03419080c487" executionId="5c9b9482-703c-4c56-9efa-33e95b356097" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e2ece46f-e79a-3f1f-73b4-68bced78348c" executionId="8050534d-8db5-49e4-a1db-20def61ea7f9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e28c06ad-1dd3-4db5-18f5-9f5a542f48e1" executionId="d1a5d32c-572f-4df3-b093-821b6882843c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="62646362-ba4e-8a04-428e-86ab22527b10" executionId="4d6b7fc1-ee68-4757-8741-158bb0ec812d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="32a69d8a-266d-1106-4752-21700e99d4e3" executionId="1ee16729-a665-4dbd-b9aa-5150bc6e1e74" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e3ceddcc-9544-2934-63bb-b1036465a384" executionId="9f331f77-01c6-4eb2-a13b-a95b6b50b1a3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ba9208a8-3822-ef56-6933-0a8a85b0f78f" executionId="c4188d13-ac6b-4190-adf9-7ce6f803a885" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2130eb12-cb3e-4d99-2024-3b099f361f0a" executionId="4be43bbb-c1a2-4ca0-9271-80070eeaf5f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="338d254d-d0a0-6998-af04-b852bb082953" executionId="e8da16e6-cb9e-4c34-8c62-5859cc0cecd6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="965d7d1b-7f38-bc19-8e17-64b408105f4c" executionId="5b90f12b-d0b4-483e-8ee4-9369b7e6ce7a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="252e62ab-ae1f-45f2-e94d-c8f8040f6b27" executionId="88ba17a2-d6f7-4714-9f47-59935036a665" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0e0383e2-5ac6-d5d5-d473-c6c4a84ee3a2" executionId="926a0afb-0f1c-4df3-af30-c0a4ca1575fd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d6a8104f-6b61-11a6-0c1a-df4c4600e40f" executionId="7cc87e7a-6ba3-4e0c-9a8d-e6f68e097515" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f7c0140a-e880-c340-52df-59041d1e9862" executionId="66e0fa60-e0e8-4bfb-8727-d868d76b7d4a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="27e3ff9a-b9ea-ab58-cd51-c2875c2a1dd5" executionId="ab39d8b3-ec5f-4718-a479-5b08340bd0c7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8458111d-929c-d108-b48f-c558c0e3d868" executionId="a517b60d-e4a6-48c4-8962-9e3e991ca504" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e5b43cc7-09f3-7368-4ade-cdd63eb315b4" executionId="3d7dbf16-365e-46f5-bd76-775388f5aaff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="202aa8a5-532d-8011-71ca-a50dc23d23e4" executionId="12496588-299d-4925-866c-403fad58c39f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e4423cd1-e918-9acc-d4cc-bb1173a443b2" executionId="d2ba0bff-4eb0-4115-b8db-42c3a62309d6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="67236d51-3757-f0eb-e603-844294ae6e50" executionId="f0f30f68-748c-49bd-a99d-77a032e7804c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d2be902-3e31-0c69-02bc-cf0ff8c965eb" executionId="d00fcd83-e76c-40ae-928c-703a4fbb1ee4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b42ec162-0813-186a-7c7d-1ecff54faed6" executionId="7b10fc3b-0a08-41fc-b646-7f892f545f53" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="371e33ed-7656-a902-fc54-d9cd3cba6dd6" executionId="2e86c77a-8cf9-44d2-a303-3b09d8fae796" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="68875949-7a88-7865-1896-7e547dfa3294" executionId="84a724b9-6d1a-4271-98fe-8c5e458231d8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b7600740-effa-9f76-8983-58d6c2d48bfe" executionId="7a4560c4-86f2-4ae4-87b8-2ada76cdbdf9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ca174288-ad53-12c7-7022-e8da00115a97" executionId="5c378478-8674-484f-9dd6-ed15fa0b301c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="09e6fae2-a4f9-e8ec-a821-bc03afb2406d" executionId="6a32a10c-d31c-4495-84df-0168f7ef0368" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fea2eb5e-a7ee-8bd0-f665-abfda1a0361e" executionId="b9af49b1-4adc-4da1-9a6a-0303464b43f7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="99a373ea-d925-87f5-e971-cb0f83284d91" executionId="9ff58a4d-f6ed-4139-b004-5866d339b543" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="068e8ee7-0c20-f100-5953-bc2c65c322be" executionId="661255e4-7ab4-463a-aed8-4d9efcb0fb20" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ab9b404a-9255-0ad9-e538-883571dc8fc0" executionId="52528a1c-530b-49d0-abdf-0573306b8e23" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1d1d5783-8a89-c7a5-026d-100344a3a8d3" executionId="ec815a59-61b8-4ee1-bfb7-b79c06193d54" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="926e33b4-4341-f413-87a4-db36df3e0848" executionId="aecf3404-eb3b-49ba-87b2-8a8ff472eb1b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="28501ea1-b7d3-5f8f-d8fc-0f2c55d303e3" executionId="280d792e-632c-4028-981c-1d5008e838ab" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a34f4494-3159-0ce9-8703-c82dea5f5beb" executionId="b001666c-5c22-44d8-afe1-779aa1404c1f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2b28d88c-4164-c020-c869-a5ce096e5390" executionId="9dbf59a4-df77-441f-86db-cd97bc9311bf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="baddfcc9-e66b-b1e2-6507-48055f271b38" executionId="4923bf65-a3c9-47f1-a136-769c316c8c16" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="07d8869e-395b-a103-a992-99cff2ff5b07" executionId="6612e2f5-909d-4efd-b3d0-680e32334543" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="54b22120-4a5c-cb53-2b40-a94f48285b24" executionId="6f470182-6270-48ea-8d2d-021b4c7dba6a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fb6d54e4-3baa-2a0b-dc5f-161359392f48" executionId="b7479a48-dc26-4b37-af2f-2f80fa274e67" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8c3f65fc-e1a8-a49c-dfd0-897a47c979f4" executionId="f4a4862e-d6e6-446c-9a66-50e016ec0e9f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f7440969-ed5c-8628-37a9-d010c82a023c" executionId="da5202fc-2cfa-46a8-97e3-b7c3a2053b3b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b2e16a1d-42ae-4bdb-3ec9-3a7b8b89cf6c" executionId="44fd093b-8dbd-46e1-9f0d-305295347ffa" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="876e80a5-a281-dc6d-2e5b-b37799687445" executionId="385ef3e9-191b-4d72-b439-5fd198338838" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="df3d3735-4627-1d8d-e826-90a5b3e9766f" executionId="236b2fa8-76e6-4b79-82a4-265cbdfe0db1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6e19274a-a650-da27-0499-00a1dc66a64e" executionId="a995af73-8d20-4f2b-81d0-633f576c10ce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="68f94a8e-a7e7-6a03-52d0-f1ac0350c127" executionId="5582202c-b015-4592-8c2d-ec9d3b3de52c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c26055b0-12fa-4fa0-9939-fe1b818bdc69" executionId="65603565-ff38-469e-8519-c4d7b9c7441e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9887d1c5-bc87-ec13-07aa-48ce6eb827f6" executionId="08d56aec-7284-4eef-8e3c-aee825af212f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="86be80c4-46da-e6c1-92e5-1b6f9c44f04e" executionId="9efcea74-1edb-432a-9cd3-39e63cb51e11" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c1b5f144-2d19-4daf-be4b-62a3aa2b75a2" executionId="b621f8c1-3c23-4162-8876-4c558a80d9f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c13e6bcc-b95f-8887-8102-f2e73e81d1e5" executionId="6e261e7d-07d2-4265-ab50-d00fe8099237" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5def5fc9-9c96-88a6-2a15-a8a57b4f3418" executionId="1af3abf3-db85-4ca2-9f0f-4c96415485e2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="502d144e-a68c-e497-a430-f749d5729c8d" executionId="c932cced-f500-45a2-9de3-27671419ed81" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="07bd3f5e-8df4-bd91-1558-034053fecb35" executionId="63f7218f-d514-4863-9c06-84df5d2405aa" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="882a7871-0924-3c27-d7c2-0e8b9bf0b10a" executionId="11ee8796-e5d9-4e4f-856b-03fd028de734" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d9dfe03c-ae25-0acd-3557-f74ed4d36525" executionId="c32c6e4c-c5ee-4f15-8f7d-8c5bac38092a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="82318d80-80e2-c192-f5c8-701eba490f38" executionId="49a44340-e489-462b-b7f6-434adc6e182e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3f5a07f3-76bc-29ca-3c72-41d94d86bf1d" executionId="281a5ef4-1da6-4998-9bdf-77a3d75545a8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8adfa24a-af7c-624b-43ed-c7e98121a76a" executionId="2db8b486-d627-4bf8-89b2-24f7b397705e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d2b6f0bd-396b-2273-0139-cd07fa5beebc" executionId="cd8b1841-bd3e-4dd4-a7ef-647b37232a55" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="62d65566-3ba1-4636-7819-6b017c7dfd6b" executionId="2695f199-3f61-4ccb-9452-599a59a6078e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9a26fcbd-8839-7b85-829e-32894007f987" executionId="dd1234e1-162c-4e15-befe-873bfa018392" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7a08b249-9c7d-b56b-df89-db0f9d8c5113" executionId="8865f582-52ef-4868-8fb9-0c2c052adf32" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="edff3fc6-7cfd-adf0-46a8-8f38f32959ed" executionId="84600282-7f23-478b-b502-cbbdbd17a51f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5d726c26-21ae-fed6-b136-7baf71ce51fa" executionId="c11ef5ba-2838-4176-87f2-b7b40c794b97" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aa97e680-b333-010c-21f8-d9804fedfd62" executionId="d15fbe25-c28a-44f4-b587-f114f383bad1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dda976dc-8c9b-3dbf-bbf9-f84ae50a0c95" executionId="bf600e67-2f10-47c3-bd65-7aaa0427f955" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b9d2903c-09f9-05ae-8e49-3d06e7ff063e" executionId="815a164a-26f9-4716-9bdb-cf6ad5251a2a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b60ea115-ef9b-0010-1d9e-01fdea16533d" executionId="9146d3a3-aca6-4a30-8218-1339cb7d90c3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="de25a12a-1efd-50f5-cc29-d35dc5146dff" executionId="b85878d7-f2de-44b8-a9b4-636fb46dc02b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ddfd5ac5-c27b-be19-b27c-04fb780b3e9d" executionId="f9cc55bc-5fe9-4917-9eb4-dfeece6a135e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a78ffabe-31ea-9d98-4245-9d8f8632e0e0" executionId="73ac2980-2a65-4619-8174-2a4c6b80f8b8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="155410c5-5db5-4d37-ece6-8b5ec4d4524f" executionId="a1635d2e-33ae-4b32-af86-e595d00c8b96" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="095172ca-35bc-a466-dd8c-d27b421828bb" executionId="49862970-8384-4237-a6c6-30564433b190" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="75" executed="75" passed="75" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:08.51]   Discovering: Attendance.IntegrationTests&#xD;
+[xUnit.net 00:00:10.70]   Discovered:  Attendance.IntegrationTests&#xD;
+[xUnit.net 00:00:11.21]   Starting:    Attendance.IntegrationTests&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/7d2ac47f-3594-4c8c-8dcb-1d43478b8a0b&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/522ac6e5-a39f-465e-91ca-1ede8171ca0d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/522ac6e5-a39f-465e-91ca-1ede8171ca0d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/7d2ac47f-3594-4c8c-8dcb-1d43478b8a0b&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.6802ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 74.6741ms - 401&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 169.7243ms - 401&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 172.1808ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/e45aa5b7-bee1-4cb0-8d08-9c4334c0d527&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/e45aa5b7-bee1-4cb0-8d08-9c4334c0d527&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 29.0931ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 29.2617ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/e45aa5b7-bee1-4cb0-8d08-9c4334c0d527&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/e45aa5b7-bee1-4cb0-8d08-9c4334c0d527&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.3237ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.4656ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/ab990516-e6c7-47e2-a7b4-9f789988126b&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/ab990516-e6c7-47e2-a7b4-9f789988126b&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0642ms - 403&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1798ms - 403&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/73be8bc3-efe2-4366-9b37-2c5619bd6d50&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/73be8bc3-efe2-4366-9b37-2c5619bd6d50&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0491ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1606ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/b976fc5b-77b6-4088-9bcd-0dd602763a32&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/b976fc5b-77b6-4088-9bcd-0dd602763a32&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 8.4078ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 8.5779ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/b976fc5b-77b6-4088-9bcd-0dd602763a32&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/b976fc5b-77b6-4088-9bcd-0dd602763a32&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0486ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.166ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/7a034e14-caa9-4954-8f7b-085a9169525e&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/7a034e14-caa9-4954-8f7b-085a9169525e&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.1217ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.2233ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/c2ea105e-f9ba-47df-845f-f883d686168a&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/c2ea105e-f9ba-47df-845f-f883d686168a&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.042ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1554ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/cb3c0d83-d45d-432b-b2de-40b836b00c0b&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/cb3c0d83-d45d-432b-b2de-40b836b00c0b&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.04ms - 404&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1757ms - 404&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/cb3c0d83-d45d-432b-b2de-40b836b00c0b&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/cb3c0d83-d45d-432b-b2de-40b836b00c0b&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0563ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1769ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/183dde9f-ee4b-49b2-90b2-bf3d1379d046&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/183dde9f-ee4b-49b2-90b2-bf3d1379d046&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/b98c0ce4-ab24-42c4-b62b-162b6b469bd5&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/b98c0ce4-ab24-42c4-b62b-162b6b469bd5&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0788ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 4.2138ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/19eb43e0-93a9-40ab-8030-2e5bb875f25a&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/19eb43e0-93a9-40ab-8030-2e5bb875f25a&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0346ms - 401&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1625ms - 401&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/19eb43e0-93a9-40ab-8030-2e5bb875f25a&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/19eb43e0-93a9-40ab-8030-2e5bb875f25a&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0568ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1806ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/3e8f4720-60eb-4996-bc0c-6f8892ae1d42&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/3e8f4720-60eb-4996-bc0c-6f8892ae1d42&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0494ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1656ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/a2f57974-93d3-487d-b48a-64ede0464c40&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/a2f57974-93d3-487d-b48a-64ede0464c40&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 1.081ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 1.2074ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/90848ee1-6060-4795-8057-5cbd78341758&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/90848ee1-6060-4795-8057-5cbd78341758&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/90848ee1-6060-4795-8057-5cbd78341758&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/90848ee1-6060-4795-8057-5cbd78341758&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0633ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.643ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/173d9294-c6c5-4640-b0dc-3a720897ffc2&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/173d9294-c6c5-4640-b0dc-3a720897ffc2&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0383ms - 500&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1632ms - 500&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/416d0a64-c490-452e-bc35-1021060a42d9&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/416d0a64-c490-452e-bc35-1021060a42d9&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0672ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1861ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/276188cd-d111-4eac-86b4-93da29334675&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/276188cd-d111-4eac-86b4-93da29334675&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0369ms - 403&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.3782ms - 403&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/276188cd-d111-4eac-86b4-93da29334675&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/276188cd-d111-4eac-86b4-93da29334675&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0569ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1702ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/228b64c4-1efe-4552-8306-efa872c3b6ea&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/228b64c4-1efe-4552-8306-efa872c3b6ea&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 5.0352ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 5.2384ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/5d4b6c9d-0e76-47d2-a8e0-4a9416b300ef&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/5d4b6c9d-0e76-47d2-a8e0-4a9416b300ef&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[104]&#xD;
+      HTTP request failed after 0.134ms&#xD;
+      System.Net.Http.HttpRequestException: sensitive-upstream-detail&#xD;
+         at Attendance.IntegrationTests.EventPlanningSecurityTests.&lt;&gt;c__DisplayClass2_0.&lt;&lt;LookupForwardsCallerTokenAndFailuresNeverWrite&gt;b__0&gt;d.MoveNext() in C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\EventPlanningSecurityTests.cs:line 55&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[104]&#xD;
+      HTTP request failed after 39.3721ms&#xD;
+      System.Net.Http.HttpRequestException: sensitive-upstream-detail&#xD;
+         at Attendance.IntegrationTests.EventPlanningSecurityTests.&lt;&gt;c__DisplayClass2_0.&lt;&lt;LookupForwardsCallerTokenAndFailuresNeverWrite&gt;b__0&gt;d.MoveNext() in C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\EventPlanningSecurityTests.cs:line 55&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/260d1fda-48bb-4c02-ac74-b56876cf29b0&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/260d1fda-48bb-4c02-ac74-b56876cf29b0&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0534ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1705ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/260d1fda-48bb-4c02-ac74-b56876cf29b0&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/260d1fda-48bb-4c02-ac74-b56876cf29b0&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0618ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1768ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/8339e0c7-2e8f-40ef-8289-71a7a4677703&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/8339e0c7-2e8f-40ef-8289-71a7a4677703&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0459ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.2157ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/000551e6-c0f8-407c-9bff-b868dc53e6ab&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/000551e6-c0f8-407c-9bff-b868dc53e6ab&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0327ms - 404&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1191ms - 404&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/1e3a9f33-d5d8-463b-8106-d6ccb154d20a&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/1e3a9f33-d5d8-463b-8106-d6ccb154d20a&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.1469ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.2359ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/1e3a9f33-d5d8-463b-8106-d6ccb154d20a&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/1e3a9f33-d5d8-463b-8106-d6ccb154d20a&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0368ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1273ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/a5000dfe-2e3c-4c54-980f-5c70bd09c8f1&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/a5000dfe-2e3c-4c54-980f-5c70bd09c8f1&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0316ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1111ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/32e9f27f-b3f9-4b0e-97ce-662899ba26b8&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/32e9f27f-b3f9-4b0e-97ce-662899ba26b8&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[104]&#xD;
+      HTTP request failed after 0.1272ms&#xD;
+      System.Net.Http.HttpRequestException: synthetic internal Registration diagnostic&#xD;
+         at Attendance.IntegrationTests.BusinessEndpointTests.&lt;&gt;c__DisplayClass5_0.&lt;&lt;RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState&gt;b__0&gt;d.MoveNext() in C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\BusinessEndpointTests.cs:line 148&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[104]&#xD;
+      HTTP request failed after 0.99ms&#xD;
+      System.Net.Http.HttpRequestException: synthetic internal Registration diagnostic&#xD;
+         at Attendance.IntegrationTests.BusinessEndpointTests.&lt;&gt;c__DisplayClass5_0.&lt;&lt;RegistrationLookupFailure_ReturnsSafeErrorWithoutChangingCheckInState&gt;b__0&gt;d.MoveNext() in C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\BusinessEndpointTests.cs:line 148&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/32e9f27f-b3f9-4b0e-97ce-662899ba26b8&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/32e9f27f-b3f9-4b0e-97ce-662899ba26b8&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0412ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1402ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/a3828633-3cec-4ed3-b631-be48871de3f2&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/a3828633-3cec-4ed3-b631-be48871de3f2&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 16.1054ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 16.2453ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/136dc4c6-3915-48d6-acc5-1bd283222f27&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/136dc4c6-3915-48d6-acc5-1bd283222f27&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0339ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1349ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/f386fadb-7a31-4bcf-b009-ef9b338eb021&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/f386fadb-7a31-4bcf-b009-ef9b338eb021&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0401ms - 500&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1446ms - 500&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/f386fadb-7a31-4bcf-b009-ef9b338eb021&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/f386fadb-7a31-4bcf-b009-ef9b338eb021&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0452ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1509ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/e99efa92-5a71-4d91-9563-ac1a8e789c42&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/e99efa92-5a71-4d91-9563-ac1a8e789c42&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.3812ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.5183ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/26a68deb-b35c-42ae-bb37-c7c0f1e264b0&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/26a68deb-b35c-42ae-bb37-c7c0f1e264b0&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0364ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1311ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/a4fdf587-e252-4284-829f-b9653da91118&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/a4fdf587-e252-4284-829f-b9653da91118&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 3.0435ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 3.1807ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/00b2d5f4-12dd-4b1a-af61-171419775ad8&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/00b2d5f4-12dd-4b1a-af61-171419775ad8&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0366ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1199ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/00b2d5f4-12dd-4b1a-af61-171419775ad8&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/00b2d5f4-12dd-4b1a-af61-171419775ad8&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0412ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1413ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5104/registrations/00b2d5f4-12dd-4b1a-af61-171419775ad8&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5104/registrations/00b2d5f4-12dd-4b1a-af61-171419775ad8&#xD;
+info: System.Net.Http.HttpClient.Registration.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0429ms - 200&#xD;
+info: System.Net.Http.HttpClient.Registration.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1421ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/fe2852c5-7e78-4236-89dd-83afda66131d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/fe2852c5-7e78-4236-89dd-83afda66131d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0332ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1167ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/fe2852c5-7e78-4236-89dd-83afda66131d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/fe2852c5-7e78-4236-89dd-83afda66131d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[104]&#xD;
+      HTTP request failed after 0.2433ms&#xD;
+      System.Net.Http.HttpRequestException: offline&#xD;
+         at Attendance.IntegrationTests.BusinessEndpointTests.EventHandler.SendAsync(HttpRequestMessage request, CancellationToken ct) in C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\BusinessEndpointTests.cs:line 252&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[104]&#xD;
+      HTTP request failed after 0.7558ms&#xD;
+      System.Net.Http.HttpRequestException: offline&#xD;
+         at Attendance.IntegrationTests.BusinessEndpointTests.EventHandler.SendAsync(HttpRequestMessage request, CancellationToken ct) in C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\BusinessEndpointTests.cs:line 252&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/ea7a0e36-8645-45be-bc45-ce274606ea3d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/ea7a0e36-8645-45be-bc45-ce274606ea3d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0406ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.2954ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/ea7a0e36-8645-45be-bc45-ce274606ea3d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/ea7a0e36-8645-45be-bc45-ce274606ea3d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0216ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.1089ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[xUnit.net 00:00:23.35]   Finished:    Attendance.IntegrationTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

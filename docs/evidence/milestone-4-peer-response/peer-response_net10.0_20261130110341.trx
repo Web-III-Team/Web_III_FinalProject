@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="c0aca22d-f60b-48fb-8379-c502debf27e4" name="dylan@MSI 2026-11-30 11:03:40" runUser="MSI\dylan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-30T11:03:40.3310140-05:00" queuing="2026-11-30T11:03:40.3310149-05:00" start="2026-11-30T11:03:25.2220791-05:00" finish="2026-11-30T11:03:40.4764429-05:00" />
+  <TestSettings name="default" id="b577dee8-30a0-4ad2-9809-ce7a092c736c">
+    <Deployment runDeploymentRoot="dylan_MSI_2026-11-30_11_03_40" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="e546db38-b023-42e4-a6d7-e2ebd4247497" testId="b069ed74-012b-9505-e200-f5ca1aa1b890" testName="Registration.UnitTests.RegistrationSettingsTests.RejectsInvalidConfiguration" computerName="MSI" duration="00:00:00.0018820" startTime="2026-11-30T11:03:40.3078069-05:00" endTime="2026-11-30T11:03:40.3080228-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e546db38-b023-42e4-a6d7-e2ebd4247497" />
+    <UnitTestResult executionId="61e73646-09ce-4bd2-a850-e19966631fac" testId="c48e6bc4-4a85-e344-7405-71c297988d98" testName="Registration.UnitTests.RegistrationSettingsTests.WindowIsInclusiveAtOpenExclusiveAtCloseAndCapacityIsBounded" computerName="MSI" duration="00:00:03.7027541" startTime="2026-11-30T11:03:36.5977033-05:00" endTime="2026-11-30T11:03:40.2778520-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="61e73646-09ce-4bd2-a850-e19966631fac" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Registration.UnitTests.RegistrationSettingsTests.WindowIsInclusiveAtOpenExclusiveAtCloseAndCapacityIsBounded" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\registration.unittests\bin\debug\net10.0\registration.unittests.dll" id="c48e6bc4-4a85-e344-7405-71c297988d98">
+      <Execution id="61e73646-09ce-4bd2-a850-e19966631fac" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Registration.UnitTests\bin\Debug\net10.0\Registration.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.UnitTests.RegistrationSettingsTests" name="WindowIsInclusiveAtOpenExclusiveAtCloseAndCapacityIsBounded" />
+    </UnitTest>
+    <UnitTest name="Registration.UnitTests.RegistrationSettingsTests.RejectsInvalidConfiguration" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\registration.unittests\bin\debug\net10.0\registration.unittests.dll" id="b069ed74-012b-9505-e200-f5ca1aa1b890">
+      <Execution id="e546db38-b023-42e4-a6d7-e2ebd4247497" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-peer-response\tests\Registration.UnitTests\bin\Debug\net10.0\Registration.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.UnitTests.RegistrationSettingsTests" name="RejectsInvalidConfiguration" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="b069ed74-012b-9505-e200-f5ca1aa1b890" executionId="e546db38-b023-42e4-a6d7-e2ebd4247497" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c48e6bc4-4a85-e344-7405-71c297988d98" executionId="61e73646-09ce-4bd2-a850-e19966631fac" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="2" executed="2" passed="2" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:07.78]   Discovering: Registration.UnitTests&#xD;
+[xUnit.net 00:00:07.83]   Discovered:  Registration.UnitTests&#xD;
+[xUnit.net 00:00:07.91]   Starting:    Registration.UnitTests&#xD;
+[xUnit.net 00:00:11.69]   Finished:    Registration.UnitTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

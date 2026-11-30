@@ -1,0 +1,43 @@
+﻿  Registration.Domain -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Registration.Domain\bin\Debug\net10.0\Registration.Domain.dll
+  Venues.Domain -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Venues.Domain\bin\Debug\net10.0\Venues.Domain.dll
+  Attendance.Domain -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Domain\bin\Debug\net10.0\Attendance.Domain.dll
+  Feedback.Domain -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Feedback.Domain\bin\Debug\net10.0\Feedback.Domain.dll
+  Clubs.Domain -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Clubs.Domain\bin\Debug\net10.0\Clubs.Domain.dll
+  Profile.Domain -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Profile.Domain\bin\Debug\net10.0\Profile.Domain.dll
+  Events.Domain -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Events.Domain\bin\Debug\net10.0\Events.Domain.dll
+  Feedback.Demo -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Feedback.Demo\bin\Debug\net10.0\Feedback.Demo.dll
+  Profile.Data -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Profile.Data\bin\Debug\net10.0\Profile.Data.dll
+  Events.Data -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Events.Data\bin\Debug\net10.0\Events.Data.dll
+  Attendance.Data -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Data\bin\Debug\net10.0\Attendance.Data.dll
+  Feedback.Data -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Feedback.Data\bin\Debug\net10.0\Feedback.Data.dll
+  Events.UnitTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Events.UnitTests\bin\Debug\net10.0\Events.UnitTests.dll
+  Attendance.Api -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Attendance.Api\bin\Debug\net10.0\Attendance.Api.dll
+  Venues.Data -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Venues.Data\bin\Debug\net10.0\Venues.Data.dll
+  Clubs.UnitTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll
+  Attendance.UnitTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll
+  Profile.Api -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Profile.Api\bin\Debug\net10.0\Profile.Api.dll
+  Clubs.Data -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Clubs.Data\bin\Debug\net10.0\Clubs.Data.dll
+  Feedback.Api -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Feedback.Api\bin\Debug\net10.0\Feedback.Api.dll
+  Registration.Data -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Registration.Data\bin\Debug\net10.0\Registration.Data.dll
+  Profile.UnitTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Profile.UnitTests\bin\Debug\net10.0\Profile.UnitTests.dll
+  Profile.E2ETests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll
+  Profile.IntegrationTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Profile.IntegrationTests\bin\Debug\net10.0\Profile.IntegrationTests.dll
+  Feedback.Api.Tests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll
+  Events.Api -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Events.Api\bin\Debug\net10.0\Events.Api.dll
+  Registration.UnitTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Registration.UnitTests\bin\Debug\net10.0\Registration.UnitTests.dll
+  Registration.Api -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Registration.Api\bin\Debug\net10.0\Registration.Api.dll
+  Feedback.ContractTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll
+  Registration.IntegrationTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll
+  Clubs.Api -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Clubs.Api\bin\Debug\net10.0\Clubs.Api.dll
+  Feedback.UnitTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll
+  Venues.Api -> C:\Users\owagb\source\repos\Web_III_M4_Demo\src\Venues.Api\bin\Debug\net10.0\Venues.Api.dll
+  Attendance.IntegrationTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll
+  Clubs.IntegrationTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Clubs.IntegrationTests\bin\Debug\net10.0\Clubs.IntegrationTests.dll
+  Venues.UnitTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Venues.UnitTests\bin\Debug\net10.0\Venues.UnitTests.dll
+  Events.IntegrationTests -> C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Events.IntegrationTests\bin\Debug\net10.0\Events.IntegrationTests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:01:44.78

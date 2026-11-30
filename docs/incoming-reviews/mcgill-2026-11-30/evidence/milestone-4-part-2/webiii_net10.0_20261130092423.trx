@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="87527679-4e0b-426b-be54-0778ca8a1c48" name="owagb@KAIBACORP2 2026-11-30 09:24:22" runUser="KAIBACORP2\owagb" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-30T09:24:22.2969428-05:00" queuing="2026-11-30T09:24:22.2969433-05:00" start="2026-11-30T09:24:09.3961041-05:00" finish="2026-11-30T09:24:22.9344563-05:00" />
+  <TestSettings name="default" id="95f966cf-b712-41e7-966d-53d65f41a072">
+    <Deployment runDeploymentRoot="owagb_KAIBACORP2_2026-11-30_09_24_22" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="227b37e6-67e9-48b0-acbd-1b90a33f9a37" testId="d4b2b38a-1ad5-2c2c-2053-fbd07ce8da33" testName="Attendance.UnitTests.CheckInSessionTests.EmptyEventIdIsRejected" computerName="KAIBACORP2" duration="00:00:00.0542067" startTime="2026-11-30T09:24:22.0541208-05:00" endTime="2026-11-30T09:24:22.0542638-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="227b37e6-67e9-48b0-acbd-1b90a33f9a37" />
+    <UnitTestResult executionId="908ec59d-1c4a-4a78-bb64-e6140f3a63ce" testId="d2b49502-94dc-0f93-935f-b6ee436ea944" testName="Attendance.UnitTests.CheckInSessionTests.CloseIsIdempotentAndPreservesFirstTimestamp" computerName="KAIBACORP2" duration="00:00:05.2873295" startTime="2026-11-30T09:24:16.3377222-05:00" endTime="2026-11-30T09:24:21.4307851-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="908ec59d-1c4a-4a78-bb64-e6140f3a63ce" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Attendance.UnitTests.CheckInSessionTests.CloseIsIdempotentAndPreservesFirstTimestamp" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.unittests\bin\debug\net10.0\attendance.unittests.dll" id="d2b49502-94dc-0f93-935f-b6ee436ea944">
+      <Execution id="908ec59d-1c4a-4a78-bb64-e6140f3a63ce" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.UnitTests.CheckInSessionTests" name="CloseIsIdempotentAndPreservesFirstTimestamp" />
+    </UnitTest>
+    <UnitTest name="Attendance.UnitTests.CheckInSessionTests.EmptyEventIdIsRejected" storage="c:\users\owagb\source\repos\web_iii_m4_demo\tests\attendance.unittests\bin\debug\net10.0\attendance.unittests.dll" id="d4b2b38a-1ad5-2c2c-2053-fbd07ce8da33">
+      <Execution id="227b37e6-67e9-48b0-acbd-1b90a33f9a37" />
+      <TestMethod codeBase="C:\Users\owagb\source\repos\Web_III_M4_Demo\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.UnitTests.CheckInSessionTests" name="EmptyEventIdIsRejected" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="d4b2b38a-1ad5-2c2c-2053-fbd07ce8da33" executionId="227b37e6-67e9-48b0-acbd-1b90a33f9a37" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d2b49502-94dc-0f93-935f-b6ee436ea944" executionId="908ec59d-1c4a-4a78-bb64-e6140f3a63ce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="2" executed="2" passed="2" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.03] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:02.29]   Discovering: Attendance.UnitTests&#xD;
+[xUnit.net 00:00:03.16]   Discovered:  Attendance.UnitTests&#xD;
+[xUnit.net 00:00:04.12]   Starting:    Attendance.UnitTests&#xD;
+[xUnit.net 00:00:10.60]   Finished:    Attendance.UnitTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
