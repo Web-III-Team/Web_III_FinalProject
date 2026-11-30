@@ -40,3 +40,7 @@ This response fixes documentation/guidance and records honest dispositions; it i
 ## Publication
 
 [Draft PR #100](https://github.com/Web-III-Team/Web_III_FinalProject/pull/100) targets feature/milestone-4-security. Documentation/evidence checkpoint commit: 0530ba4. Not merged; teammate review pending. #97 and #98 remain open runtime work.
+
+## Consolidated finding tracking
+
+The [confirmed-findings tracker](milestone-4-findings-tracker.md) maps all incoming items to #97/#98/#99 and records the four outgoing McGill drafts separately. #97 now carries Milestone 4. #99 has explicit remaining closure checkboxes; no implementation, merge, external Azure filing or live-demo evidence is inferred from tracking.
