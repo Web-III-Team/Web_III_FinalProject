@@ -10,3 +10,5 @@ Target main SHA: 8e1649a4d21795f3473fe97d766ee898f6334e46. Isolated detached clo
 - startup-and-tracker-summary.txt: manual startup target error, Docker blocker, API status codes and unauthenticated read-only tracker-search response.
 
 Raw build/test logs include machine paths, test names and fictional fixture output; no bearer tokens or private credentials intentionally logged. Current runtime live checks do not verify production TLS or real Keycloak sessions. See the review record for precise limits and human gates.
+
+Startup-log trailing whitespace was normalized for repository checks; command output content is otherwise preserved.

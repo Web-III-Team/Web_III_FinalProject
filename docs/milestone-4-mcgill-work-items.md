@@ -1,6 +1,6 @@
 # McGill — finished Milestone 4 work-item drafts
 
-Reviewed repository: https://dev.azure.com/WebProg3Project/McGillPortal/_git/McGillPortal_Project  
+Reviewed repository: https://dev.azure.com/WebProg3Project/McGillPortal/_git/McGillPortal_Project
 Revision: main at `8e1649a4d21795f3473fe97d766ee898f6334e46`. Reviewing team: Web-III-Team; reviewing member: Dylan. Review date: 2026-11-30.
 
 **Confirmed drafts, not filed. Dylan confirmed all four findings on 2026-11-30. Authenticated duplicate search remains blocked (HTTP 401).** Do not assign an owning-team member. Owner team: search existing items first, append this evidence when matched, otherwise file a new item linked to Milestone 4 and assign your own owner. No patch is supplied.

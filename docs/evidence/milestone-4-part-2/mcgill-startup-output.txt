@@ -189,20 +189,20 @@ info: Microsoft.EntityFrameworkCore.Database.Command[20101]
       IF EXISTS (SELECT 1 FROM (SELECT [Email] FROM [Students] UNION ALL SELECT [Email] FROM [Staffs]) AS [All]
                  WHERE [Email] COLLATE Latin1_General_BIN2 LIKE N'%[' + NCHAR(9) + NCHAR(10) + NCHAR(13) + NCHAR(160) + N']%')
           THROW 50000, 'MembersSingleTable: a member''s email contains a tab, line break or non-breaking space. Remove it, then migrate again.', 1;
-      
+
       SET IDENTITY_INSERT [Members] ON;
-      
+
       INSERT INTO [Members] ([Id], [Name], [Email], [Password], [Role], [Program], [Faculty])
       SELECT [Id], [Name], LOWER(LTRIM(RTRIM([Email]))), [Password], N'Student', [Program], NULL
       FROM [Students];
-      
+
       INSERT INTO [Members] ([Id], [Name], [Email], [Password], [Role], [Program], [Faculty])
       SELECT [Id], [Name], LOWER(LTRIM(RTRIM([Email]))), [Password], N'Staff', NULL,
              CASE [Faculty] WHEN 0 THEN N'Arts' WHEN 1 THEN N'Science' WHEN 2 THEN N'Engineering'
                             WHEN 3 THEN N'Business' WHEN 4 THEN N'Other'
                             ELSE CAST([Faculty] AS nvarchar(20)) END
       FROM [Staffs];
-      
+
       SET IDENTITY_INSERT [Members] OFF;
 info: Microsoft.EntityFrameworkCore.Database.Command[20101]
       Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']

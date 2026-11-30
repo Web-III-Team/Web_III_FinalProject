@@ -17,3 +17,5 @@ Required platform: assignment asks for Azure DevOps PR and Lea submission. Our r
 Pinning the merged integration revision mattered: historical feature evidence reported a clean run, while this revision had a stale contract test that blocked part of the suite. Passing 1,408 available tests did not catch the two event authorization gaps; targeted probes across identity and public/private state did. AI helped inspect paths and reproduce candidates, while Dylan explicitly confirmed the resulting findings before any filing. Preserving the separate teammate review avoided overwriting concurrent work. Next time, exercise state transitions and public-resource mutations before accepting the security matrix, and provision review tooling before the session.
 
 Dylan's perspective is pending. Ask what helped, what was confusing or unnecessary, and what to change next time; do not invent his answer.
+
+GitHub review venue: [draft PR #96](https://github.com/Web-III-Team/Web_III_FinalProject/pull/96), opened 2026-11-30; not merged, teammate approval pending. This is not an Azure DevOps PR or a Lea submission.

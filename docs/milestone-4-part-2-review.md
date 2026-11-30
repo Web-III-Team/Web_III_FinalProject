@@ -93,3 +93,5 @@ The read-only agent drafted candidates; the coordinator verified them. Human con
 ## Final artifact review
 
 Read-only reviewer checked the report against source paths and reproduced results. Fixed: corrected the malformed-image residual-risk citation from I1 to I2; narrowed the tracker evidence claim to endpoint/status because the query body was not retained in that log. Deferred: owning-team fixes/issue links, authenticated tracker search, real Keycloak/device/persistence checks and platform/submission requirements. No outstanding factual correction from that artifact review is being represented as a passed external check.
+
+GitHub review venue: [draft PR #96](https://github.com/Web-III-Team/Web_III_FinalProject/pull/96), opened 2026-11-30; not merged, teammate approval pending. This is not an Azure DevOps PR or a Lea submission.
