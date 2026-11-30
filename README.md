@@ -232,3 +232,5 @@ ClubEvents.slnx
 - [Run the Milestone 4 profile/security demo](docs/run-milestone-4-demo.md)
 - [Project Review procedure](.github/skills/project-review/SKILL.md)
 - [Read-only Project Review agent](.github/agents/project-review.agent.md)
+
+Part 2 review records: [Dylan — McGill](docs/milestone-4-part-2-review.md) and [Jaden — The Missing Piece](docs/milestone-4-part2-review.md).

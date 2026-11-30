@@ -1,0 +1,23 @@
+  McGillPortal.Domain -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\McGillPortal.Domain\bin\Debug\net10.0\McGillPortal.Domain.dll
+  McGillPortal.Data -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\McGillPortal.Data\bin\Debug\net10.0\McGillPortal.Data.dll
+  McGillPortal.Client -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\McGillPortal.Client\bin\Debug\net10.0\McGillPortal.Client.dll
+  McGillPortal.Client.Tests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.Client.Tests\bin\Debug\net10.0\McGillPortal.Client.Tests.dll
+  McGillPortal.Api -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\McGillPortal_ProjWeb3\bin\Debug\net10.0\McGillPortal.Api.dll
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.Client.Tests\bin\Debug\net10.0\McGillPortal.Client.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+  McGillPortal.IntegrationTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.IntegrationTests\bin\Debug\net10.0\McGillPortal.IntegrationTests.dll
+  McGillPortal.Tests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.Tests\bin\Debug\net10.0\McGillPortal.Tests.dll
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.IntegrationTests\bin\Debug\net10.0\McGillPortal.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.Tests\bin\Debug\net10.0\McGillPortal.Tests.dll (.NETCoreApp,Version=v10.0)
+C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.ContractTests\EventPostContractTests.cs(46,57): error CS0117: 'PostRequest' does not contain a definition for 'Author' [C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\mcgill-review\tests\McGillPortal.ContractTests\McGillPortal.ContractTests.csproj]
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-part2\docs\evidence\milestone-4-part-2\mcgill_net10.0_20261130002325.trx
+
+Passed!  - Failed:     0, Passed:   308, Skipped:     0, Total:   308, Duration: 4 s - McGillPortal.Client.Tests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-part2\docs\evidence\milestone-4-part-2\mcgill_net10.0_20261130002346.trx
+
+Passed!  - Failed:     0, Passed:   660, Skipped:     0, Total:   660, Duration: 11 s - McGillPortal.Tests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m4-part2\docs\evidence\milestone-4-part-2\mcgill_net10.0_20261130002420.trx
+
+Passed!  - Failed:     0, Passed:   440, Skipped:     0, Total:   440, Duration: 22 s - McGillPortal.IntegrationTests.dll (net10.0)

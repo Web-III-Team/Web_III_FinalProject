@@ -1,0 +1,20 @@
+Review date: 2026-11-30 America/Toronto
+Reviewed SHA: 8e1649a4d21795f3473fe97d766ee898f6334e46
+SDK: 10.0.400; Windows PowerShell.
+Docs/SETUP.md launch target McGillPortal.Web: path does not exist.
+Docker prerequisite: docker is not recognized; no Docker executable found at standard installation path.
+Elevated sqllocaldb info: MSSQLLocalDB, ProjectModels. Non-elevated registry query failed; this was an environment permission limitation, not a project defect.
+API startup: dotnet run --project McGillPortal_ProjWeb3 --launch-profile http --no-build
+Only operational override: ConnectionStrings__McGillPortal database=McGillPortal_Review_20261130_Codex on (localdb)\mssqllocaldb, Windows authentication, plus documented local authority/audience environment values.
+All migrations and Development seeds applied to this dedicated review database; never the team's McGillPortal database.
+GET http://localhost:5171/health => 200 Healthy
+GET http://localhost:5171/api/members/me without token => 401 empty body
+GET http://localhost:5171/api/events without token => 401 empty body
+API stopped after smoke checks. HTTP localhost smoke does not verify production TLS.
+Azure read-only WIQL duplicate search: POST https://dev.azure.com/WebProg3Project/McGillPortal/_apis/wit/wiql?api-version=7.1
+Response: HTTP 203 text/html sign-in page, not JSON work items. Search not completed, no items created/updated.
+No browser/Keycloak sign-in, two-browser session test, or real picture-upload/restart journey executed; Docker unavailable.
+
+Second read-only tracker attempt used the already configured Git credential internally (never printed or saved). Response HTTP 401. No tracker access; no item creation or updates.
+Dedicated review LocalDB database cleanup completed after stopping API. Only McGillPortal_Review_20261130_Codex was targeted; no existing development database changed.
+Human confirmation: Dylan explicitly confirmed all four findings in chat on 2026-11-30.

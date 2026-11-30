@@ -1,0 +1,23 @@
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Testing
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:/Users/dylan/.codex/visualizations/2026/10/08/01a11c63-7abe-7fa2-8693-6c4b53ee35e9/mcgill-review/McGillPortal_ProjWeb3
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+info: Microsoft.EntityFrameworkCore.Update[30100]
+      Saved 1 entities to in-memory store.
+REVIEW_PROBES=[{"check":"R1_other_member_deletes_public_event","create":201,"delete":204,"readback":404,"expected":"delete denied; readback 200","defectObserved":true},{"check":"R1_missing_member_identity_deletes_public_event","delete":204,"expected":"denied","defectObserved":true},{"check":"R2_student_promotes_private_event_to_public","directPublicPost":403,"privatePost":201,"publicPut":200,"publicAfterRead":true,"expected":"public PUT denied; stays private","defectObserved":true}]
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...

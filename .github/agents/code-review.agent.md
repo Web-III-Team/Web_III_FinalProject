@@ -27,6 +27,8 @@ Invoke this agent after implementation is complete and before merging, as part o
 - [ ] JWT `Authority`, `Audience`, and `Issuer` values come from configuration (appsettings / environment), not hardcoded.
 - [ ] No secrets, connection strings, or service-role keys are committed to source (check appsettings, Program.cs, .env).
 
+- [ ] Check authorization across operation, caller identity and resource state: owner/other/missing identity; public/private resources; delete and visibility-changing updates. Require negative tests that re-read and confirm unchanged saved state; public readability never implies mutation permission.
+
 ### API Contracts
 - [ ] Request DTOs have validation attributes or FluentValidation rules.
 - [ ] Response DTOs never expose EF entity types directly.
