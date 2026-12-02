@@ -1,93 +1,60 @@
-import { useEffect, useState } from 'react';
-import { BrowserRouter, Routes, Route, NavLink, Navigate } from 'react-router-dom';
-import { supabase } from './api/supabaseClient';
-import { LoginPage } from './pages/LoginPage';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { useAuth } from './auth/AuthContext';
+import { Shell, type NavEntry, type PageHeading } from './components/Shell';
+import { WelcomePanel, type WelcomeCopy } from './components/WelcomePanel';
 import { RoomsPage } from './pages/RoomsPage';
 import { BookingFormPage } from './pages/BookingFormPage';
 import { BookingDetailPage } from './pages/BookingDetailPage';
-import type { Session } from '@supabase/supabase-js';
-import './styles.css';
 
-export default function App() {
-  const [session, setSession] = useState<Session | null>(null);
-  const [loading, setLoading] = useState(true);
+const NAV: NavEntry[] = [
+  { to: '/rooms', label: 'Rooms', icon: '⌂' },
+  { to: '/book', label: 'Book', icon: '＋' },
+];
 
-  useEffect(() => {
-    supabase.auth.getSession().then(({ data }) => {
-      setSession(data.session);
-      setLoading(false);
-    });
-    const { data: { subscription } } = supabase.auth.onAuthStateChange((_e, s) => setSession(s));
-    return () => subscription.unsubscribe();
-  }, []);
+const WELCOME: WelcomeCopy = {
+  eyebrow: 'ROOMS. TIMES. EVENTS.',
+  headline: ['The right room.', 'At the right time.'],
+  body: 'Find a space on campus and reserve it for your club’s next event.',
+  steps: ['Find a room', 'Pick a time', 'Book it'],
+  signInPrompt: 'Sign in with your Club Events account to see rooms and manage bookings.',
+};
 
-  if (loading) {
-    return (
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100vh' }}>
-        <div className="loading"><div className="spinner" />Loading…</div>
+function headingFor(path: string): { crumb: string; heading: PageHeading } {
+  if (path.startsWith('/book'))
+    return path.startsWith('/bookings/')
+      ? { crumb: 'Booking', heading: { eyebrow: 'YOUR BOOKING', title: 'Everything in one place.', description: 'Check the details of this reservation or cancel it if plans change.' } }
+      : { crumb: 'Book', heading: { eyebrow: 'PLAN AHEAD', title: 'Save a spot for your event.', description: 'Choose a room, set the time, and tell us how many people to expect.' } };
+  return { crumb: 'Rooms', heading: { eyebrow: 'A PLACE TO COME TOGETHER', title: 'Find the right room.', description: 'Browse campus spaces by building and capacity, then book one for your event.' } };
+}
+
+function Workspace() {
+  const { status, account } = useAuth();
+  const { pathname } = useLocation();
+  const signedIn = status === 'signed-in' && account;
+
+  if (!signedIn) {
+    return <Shell service="Venue Booking" nav={NAV} crumb="Welcome" heading={{ eyebrow: 'A PLACE TO COME TOGETHER', title: 'Your next event needs a home.', description: 'Sign in to browse rooms, book a space, and keep track of your reservations.' }}>
+      <WelcomePanel copy={WELCOME} />
+      <div className="workspace-grid introduction-grid">
+        <section className="intro-card"><span className="intro-number">01 / ROOMS</span><h3>Spaces across campus.</h3><p>See every bookable room with its building and how many people it fits.</p></section>
+        <section className="intro-card"><span className="intro-number">02 / BOOKINGS</span><h3>From request to confirmed.</h3><p>Organizers reserve a room for an event and can cancel if plans change.</p></section>
       </div>
-    );
+    </Shell>;
   }
 
-  return (
-    <BrowserRouter>
-      <div className="app-shell">
-        {/* Top bar */}
-        <header className="topbar">
-          <span className="topbar-logo">JAC Club Events</span>
-          <span className="topbar-service">/ Venue Booking</span>
-          <span className="topbar-spacer" />
-          {session && (
-            <div className="topbar-user">
-              <span>{session.user.email}</span>
-              <button
-                className="btn btn-ghost"
-                style={{ color: 'rgba(255,255,255,0.7)', borderColor: 'rgba(255,255,255,0.2)', padding: '0.3rem 0.75rem', fontSize: '0.8rem' }}
-                onClick={() => supabase.auth.signOut()}
-              >
-                Sign out
-              </button>
-            </div>
-          )}
-        </header>
+  const { crumb, heading } = headingFor(pathname);
+  return <Shell service="Venue Booking" nav={NAV} crumb={crumb} heading={heading}>
+    {!account.role
+      ? <section className="panel empty-state"><h2>Your account needs access</h2><p>Your account is ready, but it doesn’t have a role yet. Contact your team administrator to get access to venue booking.</p></section>
+      : <Routes>
+          <Route path="/rooms" element={<RoomsPage />} />
+          <Route path="/book" element={<BookingFormPage role={account.role} />} />
+          <Route path="/bookings/:id" element={<BookingDetailPage role={account.role} />} />
+          <Route path="*" element={<Navigate to="/rooms" replace />} />
+        </Routes>}
+  </Shell>;
+}
 
-        {/* Sidebar nav */}
-        <nav className="sidebar">
-          {session ? (
-            <>
-              <div className="nav-label">Venues</div>
-              <NavLink to="/rooms" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-                Rooms
-              </NavLink>
-              <NavLink to="/book" className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}>
-                New booking
-              </NavLink>
-            </>
-          ) : (
-            <div className="nav-label" style={{ marginTop: '1rem' }}>Not signed in</div>
-          )}
-        </nav>
-
-        {/* Main content */}
-        <main className="main-content">
-          <Routes>
-            {!session ? (
-              <>
-                <Route path="/login" element={<LoginPage />} />
-                <Route path="*" element={<Navigate to="/login" replace />} />
-              </>
-            ) : (
-              <>
-                <Route path="/"              element={<Navigate to="/rooms" replace />} />
-                <Route path="/rooms"         element={<RoomsPage />} />
-                <Route path="/book"          element={<BookingFormPage />} />
-                <Route path="/bookings/:id"  element={<BookingDetailPage />} />
-                <Route path="*"              element={<Navigate to="/rooms" replace />} />
-              </>
-            )}
-          </Routes>
-        </main>
-      </div>
-    </BrowserRouter>
-  );
+export default function App() {
+  return <BrowserRouter><Workspace /></BrowserRouter>;
 }
