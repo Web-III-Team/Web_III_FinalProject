@@ -54,3 +54,7 @@ M5-04 remains blocked by AppHost/configuration/tooling and deployment-context/lo
 Fixed during validation: initial shared health registration changed GET-only behavior and Swagger discovery; replaced it with GET routes backed by HealthCheckService, retaining anonymous metadata and the original JSON. Fixed: separated method-only test assertions from a fallback-auth fixture without an authentication handler. Fixed in operator script: use configured localhost host instead of weakening AllowedHosts. Deferred: real OTLP collector export, AppHost/logical service discovery journey, dependency readiness and Azure rollout require #105/#107/#106 and were not certified here. Final diff inspected for layer boundaries, duplicate routes, retry side effects and secret exposure; independent teammate review is still required.
 
 Verified standalone Development checks: 14/14 (health and alive on seven independently started services). All test processes stopped. A self-check success does not establish database connectivity or application readiness.
+
+## Published review checkpoints
+
+ServiceDefaults: PR #110 (https://github.com/Web-III-Team/Web_III_FinalProject/pull/110), implementation 99f5080. Dimension rule: independent PR #109 (https://github.com/Web-III-Team/Web_III_FinalProject/pull/109), implementation 8a5caca. Both target feature/milestone-5-aspire-azure and await a different team member's review; neither was merged by the agent. Published GitHub diffs were fetched for the review pass. Azure task #106 remains open with its blockers recorded.
