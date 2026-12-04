@@ -1,6 +1,60 @@
 # John Abbott Club Events — Web III Final Project
 
-Six microservices for managing club events at John Abbott College.
+Seven services for managing club events at John Abbott College.
+
+## Milestone 5 Quick Start
+
+The planned local entry point is `aspire run`. This draft covers the startup
+flow to verify once the [AppHost](https://github.com/Web-III-Team/Web_III_FinalProject/issues/105)
+lands. Use the standalone example or the Milestone 3 instructions below to run
+services in the meantime.
+
+### Run the full application with Aspire
+
+Use the .NET 10 SDK, the Aspire CLI, Node.js with npm, and a running
+container runtime for the local PostgreSQL resources. The final instructions
+will include the environment configuration from
+[M5-05](https://github.com/Web-III-Team/Web_III_FinalProject/issues/107).
+
+On `feature/milestone-5-aspire-azure`, open a terminal at the repository root
+and start Aspire from the AppHost directory.
+
+```sh
+cd src/AppHost
+aspire run
+```
+
+Open the dashboard URL printed in the terminal. The expected result is a
+healthy React frontend, seven APIs, and seven PostgreSQL databases. Open the
+frontend from the dashboard to check a workflow that calls more than one API.
+
+### Run a standalone API
+
+From the repository root, start the Clubs API with its local HTTP profile.
+
+```sh
+dotnet run --project src/Clubs.Api --launch-profile http
+```
+
+Open [the Clubs health endpoint](http://localhost:5101/health) to check that
+the API is running. Database-backed operations require additional
+configuration. See [the Clubs and Events setup guide](docs/clubs-events-setup.md).
+
+### Azure deployment
+
+The target is Azure Container Apps with images published to Azure Container
+Registry. The [Milestone 5 architecture](docs/architecture.md) shows the
+planned deployment and database ownership.
+
+[M5-04](https://github.com/Web-III-Team/Web_III_FinalProject/issues/106)
+tracks the deployment. After a successful deployment, look for the verified
+HTTPS endpoints in `docs/evidence/public-urls.md`. The deployment command
+output, resource inventory, and registry evidence will also go under
+`docs/evidence/`.
+
+After the demo and grading, use `aspire destroy` from the AppHost directory
+or delete the dedicated Azure resource group, subject to the instructor's
+retention requirements.
 
 Milestone 3 branch integration and validation are recorded in
 [the integration report](docs/milestone-3-integration.md). The original issue #1
@@ -34,7 +88,7 @@ Felipe's [Club Registry and Event Planning foundation](docs/clubs-events-setup.m
 
 ---
 
-## Quick Start — Development (In-Memory, No Database Needed)
+## Milestone 3 Quick Start — Standalone Development
 
 Both of Jaden's services ship with an in-memory repository mode that requires no database connection.
 
@@ -159,6 +213,9 @@ See `database/venues/README.md` and `database/feedback/README.md` for full setup
 
 ## Architecture
 
+See [the Milestone 5 architecture draft](docs/architecture.md) for service and
+database ownership, Aspire composition, and the planned Azure deployment.
+
 See [`docs/architecture-reflection.md`](docs/architecture-reflection.md) for a detailed write-up covering:
 
 - Layered architecture decisions (Domain → Data → Api → Client)
@@ -170,12 +227,23 @@ See [`docs/architecture-reflection.md`](docs/architecture-reflection.md) for a d
 
 ## Solution Structure
 
+The Milestone 5 plan adds three projects under `src/`:
+
+| Project | Purpose |
+|---|---|
+| `AppHost/` | Composes the APIs, PostgreSQL resources, and frontend for local development and Azure deployment. |
+| `ServiceDefaults/` | Shares health endpoints, telemetry, service discovery, and HTTP resilience settings across the APIs. |
+| `Contracts/` | Holds shared DTOs and contracts that cross service boundaries. |
+
+The existing solution includes:
+
 ```
 ClubEvents.slnx
 ├── src/
 │   ├── Attendance.Api/       # Dylan — Attendance API
 │   ├── Attendance.Data/
 │   ├── Attendance.Domain/
+│   ├── ClubEvents.Client/    # React frontend planned for Aspire
 │   ├── Clubs.Api/            # Felipe — Club Registry API (port 5101)
 │   ├── Clubs.Data/
 │   ├── Clubs.Domain/
@@ -186,6 +254,9 @@ ClubEvents.slnx
 │   ├── Feedback.Data/
 │   ├── Feedback.Api/         # Minimal API (port 5106)
 │   ├── Feedback.Client/      # React client (port 5174)
+│   ├── Profile.Api/          # Dylan — Profile API
+│   ├── Profile.Data/
+│   ├── Profile.Domain/
 │   ├── Registration.Api/     # Dylan — Registration API
 │   ├── Registration.Data/
 │   ├── Registration.Domain/
