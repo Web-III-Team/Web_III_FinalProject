@@ -1,0 +1,875 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="65f9b361-1028-408d-91d9-4f6e9af76825" name="dylan@MSI 2026-12-04 09:41:23" runUser="MSI\dylan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-04T09:41:23.7073334-05:00" queuing="2026-12-04T09:41:23.7073342-05:00" start="2026-12-04T09:41:11.7453059-05:00" finish="2026-12-04T09:41:31.0425639-05:00" />
+  <TestSettings name="default" id="896371b7-299b-4908-b6e7-2a93508924c9">
+    <Deployment runDeploymentRoot="dylan_MSI_2026-12-04_09_41_23" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="cc4f975e-bc06-4659-a35c-7fe515dc206a" testId="eb879896-9fb2-3abb-18e6-a1d701640856" testName="Registration.IntegrationTests.EventRegistrationRepositoryTests.DuplicateActiveSignupIsRejectedAndCancellationReleasesPlace" computerName="MSI" duration="00:00:00.0402496" startTime="2026-12-04T09:41:23.6804888-05:00" endTime="2026-12-04T09:41:23.6808660-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cc4f975e-bc06-4659-a35c-7fe515dc206a" />
+    <UnitTestResult executionId="84950bbc-a555-44e8-bc62-313da0975fb8" testId="80f5bd16-ead3-e12c-77fc-bd452a996d62" testName="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;wrong-issuer&quot;)" computerName="MSI" duration="00:00:00.1159764" startTime="2026-12-04T09:41:30.4115741-05:00" endTime="2026-12-04T09:41:30.5282438-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="84950bbc-a555-44e8-bc62-313da0975fb8" />
+    <UnitTestResult executionId="4451f70f-86fc-4e1a-b9e7-3cbc4f8e9b2b" testId="d0bfbc98-331b-2764-80a2-1162835433fd" testName="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.manage&quot;, role: &quot;student&quot;, expectedStatus: 403)" computerName="MSI" duration="00:00:00.0144697" startTime="2026-12-04T09:41:29.7646260-05:00" endTime="2026-12-04T09:41:29.7828502-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4451f70f-86fc-4e1a-b9e7-3cbc4f8e9b2b" />
+    <UnitTestResult executionId="b907c0ad-9f61-41c6-9d60-9483482fb947" testId="ff671aa7-4670-74e9-0262-f76a03dc97ff" testName="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;https://events.example.test?secret=x&quot;, allowed: False)" computerName="MSI" duration="00:00:00.0000517" startTime="2026-12-04T09:41:24.0872382-05:00" endTime="2026-12-04T09:41:24.0896773-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b907c0ad-9f61-41c6-9d60-9483482fb947" />
+    <UnitTestResult executionId="095249dd-bfef-4238-94ce-c1db1f710067" testId="71964536-b3fe-b98d-b15d-a606d334a391" testName="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Production&quot;, address: &quot;https://events.example.test&quot;, allowed: True)" computerName="MSI" duration="00:00:00.0001268" startTime="2026-12-04T09:41:24.0950553-05:00" endTime="2026-12-04T09:41:24.0955247-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="095249dd-bfef-4238-94ce-c1db1f710067" />
+    <UnitTestResult executionId="fc944693-d182-4042-9b42-7b84f5e56dad" testId="0079073e-96cd-b701-c2f6-8820790872e2" testName="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;not-found&quot;, expected: 400)" computerName="MSI" duration="00:00:00.2843820" startTime="2026-12-04T09:41:28.6965506-05:00" endTime="2026-12-04T09:41:28.9960753-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fc944693-d182-4042-9b42-7b84f5e56dad" />
+    <UnitTestResult executionId="9a79c0e6-64d7-47b6-abc1-97387df3ca85" testId="484c58f2-587c-60ad-703d-c19c71bd0682" testName="Registration.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: &quot; &quot;)" computerName="MSI" duration="00:00:00.9122077" startTime="2026-12-04T09:41:23.0156218-05:00" endTime="2026-12-04T09:41:23.8224070-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9a79c0e6-64d7-47b6-abc1-97387df3ca85" />
+    <UnitTestResult executionId="169c1d98-9a80-4a20-bc92-912d626df91c" testId="a5f0f9d7-b947-11a5-ca7c-f0dda12cff21" testName="Registration.IntegrationTests.BusinessEndpointTests.Signup_NonMemberRole_Returns403AndPreservesCapacity" computerName="MSI" duration="00:00:00.5107135" startTime="2026-12-04T09:41:27.8513500-05:00" endTime="2026-12-04T09:41:28.4024843-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="169c1d98-9a80-4a20-bc92-912d626df91c" />
+    <UnitTestResult executionId="626dc063-53ae-4b34-bddc-c5c4a575dca8" testId="5dbe4d39-d08b-1243-7845-ce63c3afabd8" testName="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Production&quot;, address: &quot;http://localhost:5102&quot;, allowed: False)" computerName="MSI" duration="00:00:00.0000363" startTime="2026-12-04T09:41:24.0958540-05:00" endTime="2026-12-04T09:41:24.0960000-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="626dc063-53ae-4b34-bddc-c5c4a575dca8" />
+    <UnitTestResult executionId="7e140a9c-f4b6-4803-882b-4845889e4b53" testId="313267bd-3081-3892-707e-469df883df95" testName="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.write&quot;, role: &quot;staff&quot;, expectedStatus: 200)" computerName="MSI" duration="00:00:00.0214347" startTime="2026-12-04T09:41:29.8085802-05:00" endTime="2026-12-04T09:41:29.8342894-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7e140a9c-f4b6-4803-882b-4845889e4b53" />
+    <UnitTestResult executionId="8cada72e-5711-4556-8bd8-cf7372f98f40" testId="6984a557-6d62-a31a-328c-19942589b417" testName="Registration.IntegrationTests.RegistrationSettingsServiceTests.DownstreamFailureNeverCreatesConfiguration" computerName="MSI" duration="00:00:00.0010865" startTime="2026-12-04T09:41:24.0977826-05:00" endTime="2026-12-04T09:41:24.0979334-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8cada72e-5711-4556-8bd8-cf7372f98f40" />
+    <UnitTestResult executionId="d2ddcb37-4242-41a0-8eea-7995b1f88d8c" testId="1fa219af-877a-e38c-cf1f-0ed1e5f02b61" testName="Registration.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: &quot;&quot;)" computerName="MSI" duration="00:00:00.0003151" startTime="2026-12-04T09:41:23.8228419-05:00" endTime="2026-12-04T09:41:23.8229984-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d2ddcb37-4242-41a0-8eea-7995b1f88d8c" />
+    <UnitTestResult executionId="24423f64-4d17-4eb4-843e-082a514200a1" testId="b322e2fd-c0da-8024-7df9-1e918a3f2ed4" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;bad-sub&quot;, role: &quot;student&quot;)" computerName="MSI" duration="00:00:00.2144495" startTime="2026-12-04T09:41:28.4244592-05:00" endTime="2026-12-04T09:41:28.6701858-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="24423f64-4d17-4eb4-843e-082a514200a1" />
+    <UnitTestResult executionId="3db898e5-79e7-4d72-8239-8c92fe88d0c2" testId="7895eef4-2d1c-d276-18a5-c37bf7098bdc" testName="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.write&quot;, role: &quot;student&quot;, expectedStatus: 200)" computerName="MSI" duration="00:00:00.0231800" startTime="2026-12-04T09:41:29.8629175-05:00" endTime="2026-12-04T09:41:29.8902756-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3db898e5-79e7-4d72-8239-8c92fe88d0c2" />
+    <UnitTestResult executionId="b9fd5d41-a678-4ade-b2bc-a7919c9ffef9" testId="13474391-ba30-e33f-ad46-6eaa35075f38" testName="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.manage&quot;, role: &quot;organizer&quot;, expectedStatus: 200)" computerName="MSI" duration="00:00:00.0136848" startTime="2026-12-04T09:41:29.8906534-05:00" endTime="2026-12-04T09:41:29.9055152-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b9fd5d41-a678-4ade-b2bc-a7919c9ffef9" />
+    <UnitTestResult executionId="a355c4c4-a46e-4803-89e5-2173449587d5" testId="3a32878e-63d6-2ff2-5656-779a40f4f82f" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;wrong-audience&quot;)" computerName="MSI" duration="00:00:00.1543187" startTime="2026-12-04T09:41:28.7755556-05:00" endTime="2026-12-04T09:41:28.9429738-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a355c4c4-a46e-4803-89e5-2173449587d5" />
+    <UnitTestResult executionId="4aead1e3-c60d-48cb-8edd-00bb4977730c" testId="d2e5315e-7c8b-5cb9-4eda-3f6718f996c2" testName="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.manage&quot;, role: &quot;staff&quot;, expectedStatus: 200)" computerName="MSI" duration="00:00:00.0187141" startTime="2026-12-04T09:41:29.9347492-05:00" endTime="2026-12-04T09:41:29.9545847-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4aead1e3-c60d-48cb-8edd-00bb4977730c" />
+    <UnitTestResult executionId="5a13f3bc-8a1f-40b0-8048-39bc2e2334b3" testId="bc1b2474-528d-aefb-bc3b-3bedad2ffc25" testName="Registration.IntegrationTests.BusinessEndpointTests.SignupOwnershipCancellationAndCapacityAreEnforcedOverHttp" computerName="MSI" duration="00:00:00.2872709" startTime="2026-12-04T09:41:28.7502918-05:00" endTime="2026-12-04T09:41:29.0540570-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5a13f3bc-8a1f-40b0-8048-39bc2e2334b3" />
+    <UnitTestResult executionId="8775fd1d-a756-49ca-b29b-7c67cbadf00f" testId="20ceb1fa-0436-4ccd-5833-b516fccd48c1" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;expired&quot;)" computerName="MSI" duration="00:00:00.0611637" startTime="2026-12-04T09:41:29.4009174-05:00" endTime="2026-12-04T09:41:29.4815612-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8775fd1d-a756-49ca-b29b-7c67cbadf00f" />
+    <UnitTestResult executionId="b3fec28c-4b4e-442c-a4b4-8385a31b8f50" testId="9ef69684-e614-3dfc-ad7c-c8952bd1b414" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;valid&quot;, role: null)" computerName="MSI" duration="00:00:00.0694611" startTime="2026-12-04T09:41:28.6706024-05:00" endTime="2026-12-04T09:41:28.7750542-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b3fec28c-4b4e-442c-a4b4-8385a31b8f50" />
+    <UnitTestResult executionId="b5ef7dc7-b1c9-4c36-8b9d-981db24020bc" testId="fa0d9596-edf5-1561-c891-e7771594b99b" testName="Registration.IntegrationTests.SecurityEndpointTests.Health_WithoutToken_RemainsPublic" computerName="MSI" duration="00:00:00.0134196" startTime="2026-12-04T09:41:29.9839085-05:00" endTime="2026-12-04T09:41:29.9991531-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b5ef7dc7-b1c9-4c36-8b9d-981db24020bc" />
+    <UnitTestResult executionId="3ad6e8e6-16cb-49dc-867d-c0db3c41d49f" testId="5a6a5838-7d31-6a93-f1de-848a897cd078" testName="Registration.IntegrationTests.BusinessEndpointTests.DependencyFailureDoesNotCreateSettings" computerName="MSI" duration="00:00:00.3211744" startTime="2026-12-04T09:41:28.4046246-05:00" endTime="2026-12-04T09:41:28.7496954-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3ad6e8e6-16cb-49dc-867d-c0db3c41d49f" />
+    <UnitTestResult executionId="7097a70b-0f6f-42e6-a691-86b8cffcdf0c" testId="96e6351d-17a4-fa75-e0e7-43575b2f407c" testName="Registration.IntegrationTests.BusinessEndpointTests.SetupRequiresManagerAndPublishedEventAndRejectsDuplicate" computerName="MSI" duration="00:00:04.7824878" startTime="2026-12-04T09:41:23.0171498-05:00" endTime="2026-12-04T09:41:27.8506310-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7097a70b-0f6f-42e6-a691-86b8cffcdf0c" />
+    <UnitTestResult executionId="c45e743f-3509-4676-a780-45c8763df044" testId="366880a8-47b7-6de5-3d83-58734c0b5892" testName="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;http://events.example.test&quot;, allowed: False)" computerName="MSI" duration="00:00:00.6989586" startTime="2026-12-04T09:41:23.1111432-05:00" endTime="2026-12-04T09:41:23.8099201-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c45e743f-3509-4676-a780-45c8763df044" />
+    <UnitTestResult executionId="18022eb2-6038-41dc-af33-63d705d8240e" testId="822a6672-a7a7-1c6b-a23b-1e6077f7a1d4" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;staff&quot;, permissionCount: 3)" computerName="MSI" duration="00:00:00.0292880" startTime="2026-12-04T09:41:29.7322938-05:00" endTime="2026-12-04T09:41:29.7640680-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="18022eb2-6038-41dc-af33-63d705d8240e" />
+    <UnitTestResult executionId="16fb85c9-e1ce-46ee-b2f1-17686d3edf8c" testId="708cc757-844e-43ab-576a-1289bbb1e59b" testName="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;malformed&quot;)" computerName="MSI" duration="00:00:00.0783482" startTime="2026-12-04T09:41:30.8289709-05:00" endTime="2026-12-04T09:41:30.9079152-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="16fb85c9-e1ce-46ee-b2f1-17686d3edf8c" />
+    <UnitTestResult executionId="47243e30-034d-4b28-ae81-2eeb9a3b0843" testId="375a1a83-d8ac-fd33-f0a4-2d8805856025" testName="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;malformed&quot;, expected: 503)" computerName="MSI" duration="00:00:00.3370062" startTime="2026-12-04T09:41:28.9964526-05:00" endTime="2026-12-04T09:41:29.3760807-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="47243e30-034d-4b28-ae81-2eeb9a3b0843" />
+    <UnitTestResult executionId="fa708b1d-bd0a-4c68-8069-b370dbf81734" testId="f41917c5-5d42-0041-7bd3-e3f6392be84e" testName="Registration.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: null)" computerName="MSI" duration="00:00:00.0000227" startTime="2026-12-04T09:41:23.8232677-05:00" endTime="2026-12-04T09:41:23.8234095-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fa708b1d-bd0a-4c68-8069-b370dbf81734" />
+    <UnitTestResult executionId="41686a1c-9c4c-4552-abcb-6af6095f6bc7" testId="5ad80249-8637-3bc0-3939-aabbd811f1f5" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;unsigned&quot;)" computerName="MSI" duration="00:00:00.0735853" startTime="2026-12-04T09:41:29.5269408-05:00" endTime="2026-12-04T09:41:29.5579333-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="41686a1c-9c4c-4552-abcb-6af6095f6bc7" />
+    <UnitTestResult executionId="63210e5a-a13a-411f-ab55-27336afbf65e" testId="e1ff2698-6dc3-5b8e-922f-1ad940259fef" testName="Registration.IntegrationTests.RegistrationSettingsServiceTests.UnpublishedEventIsRejectedWithoutWriting" computerName="MSI" duration="00:00:00.0015504" startTime="2026-12-04T09:41:24.0972680-05:00" endTime="2026-12-04T09:41:24.0974174-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="63210e5a-a13a-411f-ab55-27336afbf65e" />
+    <UnitTestResult executionId="e85d1e28-8953-4b0d-b989-8ed284e9476e" testId="5b6da0ad-f68a-1a55-61ba-fad22cc1266a" testName="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Testing&quot;, address: &quot;http://127.0.0.1:5102&quot;, allowed: True)" computerName="MSI" duration="00:00:00.2760344" startTime="2026-12-04T09:41:23.8104088-05:00" endTime="2026-12-04T09:41:24.0860931-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e85d1e28-8953-4b0d-b989-8ed284e9476e" />
+    <UnitTestResult executionId="1dff8bf4-5f6f-4456-863b-9f521d879de3" testId="1572d726-1199-3dc8-21d9-e71c57aa12b3" testName="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Staging&quot;, address: &quot;http://127.0.0.1:5102&quot;, allowed: False)" computerName="MSI" duration="00:00:00.0000261" startTime="2026-12-04T09:41:24.0962768-05:00" endTime="2026-12-04T09:41:24.0964164-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1dff8bf4-5f6f-4456-863b-9f521d879de3" />
+    <UnitTestResult executionId="f41fe7c0-543d-4066-b507-685391be56d3" testId="cb25364c-1f1c-7507-5507-7ea0f64d7f08" testName="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;offline&quot;, expected: 503)" computerName="MSI" duration="00:00:00.1243944" startTime="2026-12-04T09:41:30.0761882-05:00" endTime="2026-12-04T09:41:30.2012356-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f41fe7c0-543d-4066-b507-685391be56d3" />
+    <UnitTestResult executionId="b04ec246-1a9a-42b1-ad1d-336d38b1e364" testId="63755705-f3b3-a943-b2a5-1a2ea5facb61" testName="Registration.IntegrationTests.HealthEndpointTests.Health_Cors_AllowsOnlyConfiguredClient(origin: &quot;http://localhost:5175&quot;, allowed: True)" computerName="MSI" duration="00:00:00.4296366" startTime="2026-12-04T09:41:27.4807527-05:00" endTime="2026-12-04T09:41:27.9661434-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b04ec246-1a9a-42b1-ad1d-336d38b1e364" />
+    <UnitTestResult executionId="be8dd28b-1420-405c-89ee-2e96bd287259" testId="b73ce806-671e-a7c2-e9b7-95d45a294439" testName="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;forbidden&quot;, expected: 403)" computerName="MSI" duration="00:00:00.1332374" startTime="2026-12-04T09:41:29.8183720-05:00" endTime="2026-12-04T09:41:29.9514363-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="be8dd28b-1420-405c-89ee-2e96bd287259" />
+    <UnitTestResult executionId="6164018f-a2c8-4f2e-8ae1-be25d5df5e8f" testId="6a4e7f56-2d4c-f96c-2bd1-7cd808be09e0" testName="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;wrong-id&quot;, expected: 503)" computerName="MSI" duration="00:00:04.8283621" startTime="2026-12-04T09:41:23.0375516-05:00" endTime="2026-12-04T09:41:27.9264968-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6164018f-a2c8-4f2e-8ae1-be25d5df5e8f" />
+    <UnitTestResult executionId="0eb2501d-cb21-4fed-ac9b-b2ed55eb08f3" testId="3e8959c1-d544-fdf3-2870-74eab2173b1e" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;missing-sub&quot;, role: &quot;student&quot;)" computerName="MSI" duration="00:00:00.1344016" startTime="2026-12-04T09:41:28.2585444-05:00" endTime="2026-12-04T09:41:28.4240942-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0eb2501d-cb21-4fed-ac9b-b2ed55eb08f3" />
+    <UnitTestResult executionId="2ea5bc9c-7935-4702-ad9e-19a6d0253415" testId="5cedc3b5-8aa7-ed85-bca6-4069422c7940" testName="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;expired&quot;)" computerName="MSI" duration="00:00:00.0866830" startTime="2026-12-04T09:41:30.7414653-05:00" endTime="2026-12-04T09:41:30.8287710-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2ea5bc9c-7935-4702-ad9e-19a6d0253415" />
+    <UnitTestResult executionId="53ec2824-d4fe-492a-ba10-d6bb94f42302" testId="a453df5b-41e0-948c-4df1-142365faa6db" testName="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;server-error&quot;, expected: 503)" computerName="MSI" duration="00:00:00.1213017" startTime="2026-12-04T09:41:29.9518622-05:00" endTime="2026-12-04T09:41:30.0755874-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="53ec2824-d4fe-492a-ba10-d6bb94f42302" />
+    <UnitTestResult executionId="80323ddc-4724-4534-9acb-d01fa98cdbb0" testId="2bd02fc4-903f-4cab-f904-efadedf48578" testName="Registration.IntegrationTests.RegistrationSettingsServiceTests.MissingDependencyFailsClosedWithoutWriting" computerName="MSI" duration="00:00:00.0010543" startTime="2026-12-04T09:41:24.0952921-05:00" endTime="2026-12-04T09:41:24.0968909-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="80323ddc-4724-4534-9acb-d01fa98cdbb0" />
+    <UnitTestResult executionId="ae8e8a23-ea6f-4751-ba6a-304882905da0" testId="74d362be-6e69-2d05-6adf-b82e02529132" testName="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.read&quot;, role: &quot;student&quot;, expectedStatus: 200)" computerName="MSI" duration="00:00:00.0228320" startTime="2026-12-04T09:41:29.7833215-05:00" endTime="2026-12-04T09:41:29.8081682-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ae8e8a23-ea6f-4751-ba6a-304882905da0" />
+    <UnitTestResult executionId="bfe5ae3d-8e5c-45c8-9e85-2e898fd1eee6" testId="e9ac11ed-94a0-ab30-6c83-e9f50a319494" testName="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;unauthorized&quot;, expected: 403)" computerName="MSI" duration="00:00:00.2888797" startTime="2026-12-04T09:41:28.3891012-05:00" endTime="2026-12-04T09:41:28.6960327-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bfe5ae3d-8e5c-45c8-9e85-2e898fd1eee6" />
+    <UnitTestResult executionId="4076155a-35f6-43f2-9d2e-b47cbf9fe84d" testId="e4f4e5ba-2899-c8ff-22d8-5a6b3df4e428" testName="Registration.IntegrationTests.HealthEndpointTests.Persistence_WithoutConfiguration_FailsWithActionableMessage" computerName="MSI" duration="00:00:00.1769532" startTime="2026-12-04T09:41:27.9667387-05:00" endTime="2026-12-04T09:41:28.1432672-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4076155a-35f6-43f2-9d2e-b47cbf9fe84d" />
+    <UnitTestResult executionId="e7fbaf3b-b46b-4f4a-9b09-644e2ffd3687" testId="89ecfb5f-838b-2cbc-b654-1c886b27e80e" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_MissingToken_Returns401" computerName="MSI" duration="00:00:00.0239989" startTime="2026-12-04T09:41:29.9550864-05:00" endTime="2026-12-04T09:41:29.9815573-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e7fbaf3b-b46b-4f4a-9b09-644e2ffd3687" />
+    <UnitTestResult executionId="70757444-952e-4a9e-aac8-5f842375e820" testId="f8bd587b-13f4-a74d-3dbd-86e0dd45d61f" testName="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.manage&quot;, role: null, expectedStatus: 403)" computerName="MSI" duration="00:00:00.0067027" startTime="2026-12-04T09:41:29.8346962-05:00" endTime="2026-12-04T09:41:29.8625424-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="70757444-952e-4a9e-aac8-5f842375e820" />
+    <UnitTestResult executionId="fcb9415e-d24d-4e26-b6d3-bdd2b02e8321" testId="4528fa6e-fc90-260e-f36c-2a0001d883b0" testName="Registration.IntegrationTests.EventRegistrationRepositoryTests.OutsideWindowDoesNotWrite" computerName="MSI" duration="00:00:00.0067053" startTime="2026-12-04T09:41:23.6313947-05:00" endTime="2026-12-04T09:41:23.6316518-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fcb9415e-d24d-4e26-b6d3-bdd2b02e8321" />
+    <UnitTestResult executionId="86715c25-3d3f-47a0-a95b-1bda9362da88" testId="eed022a2-d251-1f39-852a-09ad1b3b70cd" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;organizer&quot;, permissionCount: 3)" computerName="MSI" duration="00:00:00.0223706" startTime="2026-12-04T09:41:29.7084863-05:00" endTime="2026-12-04T09:41:29.7318784-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="86715c25-3d3f-47a0-a95b-1bda9362da88" />
+    <UnitTestResult executionId="218d443d-0130-4076-aac1-2b38d92372b6" testId="53b2645d-aa48-b90a-63a9-2ca97ccf9123" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;metadata-only&quot;, role: null)" computerName="MSI" duration="00:00:04.3889791" startTime="2026-12-04T09:41:23.0756707-05:00" endTime="2026-12-04T09:41:27.5068542-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="218d443d-0130-4076-aac1-2b38d92372b6" />
+    <UnitTestResult executionId="064cd846-61d7-492c-aeb1-d0f911a86071" testId="3a94f7be-8f74-5878-8714-3531a6d9add6" testName="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;http://localhost:5102&quot;, allowed: True)" computerName="MSI" duration="00:00:00.0002665" startTime="2026-12-04T09:41:24.0941976-05:00" endTime="2026-12-04T09:41:24.0943803-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="064cd846-61d7-492c-aeb1-d0f911a86071" />
+    <UnitTestResult executionId="1c7606c0-c1ea-4884-95c0-f1f08da6be2c" testId="8d023aaf-31ab-0105-739a-eaf75115b6ed" testName="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;timeout&quot;, expected: 503)" computerName="MSI" duration="00:00:00.3213260" startTime="2026-12-04T09:41:29.3764760-05:00" endTime="2026-12-04T09:41:29.7019561-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1c7606c0-c1ea-4884-95c0-f1f08da6be2c" />
+    <UnitTestResult executionId="ac7c7e56-6b6d-4537-ac92-a11d793688a0" testId="4beddfe2-86d0-0f18-35cf-cd960ddf7659" testName="Registration.IntegrationTests.EventRegistrationRepositoryTests.ConcurrentSignupsCannotExceedCapacity" computerName="MSI" duration="00:00:00.5064192" startTime="2026-12-04T09:41:23.0981964-05:00" endTime="2026-12-04T09:41:23.6094692-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ac7c7e56-6b6d-4537-ac92-a11d793688a0" />
+    <UnitTestResult executionId="33654d69-1082-4d50-91b7-1c4ddd5f9aea" testId="7af2b832-1d90-e083-5fd3-af8e42017af9" testName="Registration.IntegrationTests.HealthEndpointTests.Health_WithoutTokenOrDatabase_ReturnsServiceLiveness" computerName="MSI" duration="00:00:00.5093419" startTime="2026-12-04T09:41:28.1440445-05:00" endTime="2026-12-04T09:41:28.6744746-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="33654d69-1082-4d50-91b7-1c4ddd5f9aea" />
+    <UnitTestResult executionId="e3170900-0823-4b58-9f31-c6afd70bc8f8" testId="56e0b2a7-bb3e-ea97-4cd2-9e214dec7780" testName="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;missing&quot;)" computerName="MSI" duration="00:00:00.1016243" startTime="2026-12-04T09:41:30.2017717-05:00" endTime="2026-12-04T09:41:30.3037455-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e3170900-0823-4b58-9f31-c6afd70bc8f8" />
+    <UnitTestResult executionId="7a179895-64e7-42e9-8d97-178b3a8bee89" testId="528dd457-9328-be99-865a-960d4e55174e" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;valid&quot;, role: &quot;administrator&quot;)" computerName="MSI" duration="00:00:00.2051476" startTime="2026-12-04T09:41:27.9691812-05:00" endTime="2026-12-04T09:41:28.2581134-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7a179895-64e7-42e9-8d97-178b3a8bee89" />
+    <UnitTestResult executionId="1e3470f0-8e58-434c-997b-520671ec6545" testId="39be519e-5175-8b63-c385-82dc9069b490" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;bad-signature&quot;)" computerName="MSI" duration="00:00:00.1547367" startTime="2026-12-04T09:41:28.9451336-05:00" endTime="2026-12-04T09:41:29.1133434-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1e3470f0-8e58-434c-997b-520671ec6545" />
+    <UnitTestResult executionId="9ff78934-b842-4370-9d19-91850b758b77" testId="5c69bd89-cdb5-daa8-a708-2b9a1c4c934c" testName="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.read&quot;, role: &quot;staff&quot;, expectedStatus: 200)" computerName="MSI" duration="00:00:00.0269419" startTime="2026-12-04T09:41:29.9058974-05:00" endTime="2026-12-04T09:41:29.9343832-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9ff78934-b842-4370-9d19-91850b758b77" />
+    <UnitTestResult executionId="eee3a281-0148-4837-9577-77be4d157334" testId="75f5b555-3bca-74db-c98b-f619be2b6f01" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_UnconfiguredProvider_RejectsEvenOtherwiseValidTestToken" computerName="MSI" duration="00:00:00.1003066" startTime="2026-12-04T09:41:29.5602013-05:00" endTime="2026-12-04T09:41:29.6660927-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eee3a281-0148-4837-9577-77be4d157334" />
+    <UnitTestResult executionId="55119c14-9cae-47ce-b750-f17e11cba70a" testId="08334cdd-012b-ad94-1ce3-acb6b4b87ad5" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;wrong-issuer&quot;)" computerName="MSI" duration="00:00:00.1492764" startTime="2026-12-04T09:41:29.1138443-05:00" endTime="2026-12-04T09:41:29.2762578-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="55119c14-9cae-47ce-b750-f17e11cba70a" />
+    <UnitTestResult executionId="b4242fc0-b839-45d5-b4fb-c8f29d41f76c" testId="d7797091-db65-7dd5-4887-04fe12b30dea" testName="Registration.IntegrationTests.PersistenceConfigurationTests.Model_UsesServiceOwnedSchemaAndMigrationHistory" computerName="MSI" duration="00:00:01.8119383" startTime="2026-12-04T09:41:23.8237944-05:00" endTime="2026-12-04T09:41:25.6346095-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b4242fc0-b839-45d5-b4fb-c8f29d41f76c" />
+    <UnitTestResult executionId="8a124216-ec2d-45ee-be5e-5638a0a6f589" testId="abd636d1-1a67-bdb5-a760-d305019ef82d" testName="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;missing-status&quot;, expected: 503)" computerName="MSI" duration="00:00:00.1110360" startTime="2026-12-04T09:41:29.7024173-05:00" endTime="2026-12-04T09:41:29.8160088-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8a124216-ec2d-45ee-be5e-5638a0a6f589" />
+    <UnitTestResult executionId="2fc12d42-14a1-4d1d-8a8a-d7b96bce8301" testId="29ee0201-d951-053c-af43-70778500ea79" testName="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;bad-signature&quot;)" computerName="MSI" duration="00:00:00.2123263" startTime="2026-12-04T09:41:30.5287118-05:00" endTime="2026-12-04T09:41:30.7411999-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2fc12d42-14a1-4d1d-8a8a-d7b96bce8301" />
+    <UnitTestResult executionId="7a52b196-42ac-44c0-9c9a-19180d883a0d" testId="d5bd567a-956f-cb88-9f0f-fb9bb96f122f" testName="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;https://user:password@events.example.test&quot;, allowed: False)" computerName="MSI" duration="00:00:00.0001822" startTime="2026-12-04T09:41:24.0866766-05:00" endTime="2026-12-04T09:41:24.0868832-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7a52b196-42ac-44c0-9c9a-19180d883a0d" />
+    <UnitTestResult executionId="29b0b757-2b82-47dc-9200-b328ab305291" testId="f27db857-d27e-49af-55e9-a27f18a0df09" testName="Registration.IntegrationTests.RegistrationSettingsServiceTests.PublishedEventCreatesOnceAndReportsRemainingCapacity" computerName="MSI" duration="00:00:00.9453133" startTime="2026-12-04T09:41:23.1417849-05:00" endTime="2026-12-04T09:41:24.0946304-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="29b0b757-2b82-47dc-9200-b328ab305291" />
+    <UnitTestResult executionId="d2b6d5e7-140c-43e1-a0f3-ea3cf639ba7d" testId="2e67668a-f9f1-374b-0a1b-09edef5d0d32" testName="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;success&quot;, expected: 201)" computerName="MSI" duration="00:00:00.4341597" startTime="2026-12-04T09:41:27.9293478-05:00" endTime="2026-12-04T09:41:28.3886946-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d2b6d5e7-140c-43e1-a0f3-ea3cf639ba7d" />
+    <UnitTestResult executionId="311b0d08-cdcc-409c-a243-5ed35f747fbb" testId="4578f72b-f343-b0b9-dfae-001afc161d2b" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;malformed&quot;)" computerName="MSI" duration="00:00:00.1148229" startTime="2026-12-04T09:41:29.2766799-05:00" endTime="2026-12-04T09:41:29.4005284-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="311b0d08-cdcc-409c-a243-5ed35f747fbb" />
+    <UnitTestResult executionId="b6a3e15f-690a-432d-89cf-d3241911e18f" testId="89b3bc73-505e-db31-104e-22a2f0deefd6" testName="Registration.IntegrationTests.OpenApiTests.DevelopmentSwaggerDescribesBusinessRoutes" computerName="MSI" duration="00:00:04.4949208" startTime="2026-12-04T09:41:23.0169541-05:00" endTime="2026-12-04T09:41:27.5506916-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b6a3e15f-690a-432d-89cf-d3241911e18f" />
+    <UnitTestResult executionId="19bc918b-0003-470f-90c3-848f41376a98" testId="7e2698d9-bb4d-71b9-e970-894e4233703a" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;duplicate-role&quot;, role: &quot;student&quot;)" computerName="MSI" duration="00:00:00.1753004" startTime="2026-12-04T09:41:27.5073599-05:00" endTime="2026-12-04T09:41:27.7505308-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="19bc918b-0003-470f-90c3-848f41376a98" />
+    <UnitTestResult executionId="e349d33b-e3f4-4006-933f-9c6a6d4e8980" testId="e54ca86d-d05c-18bd-116c-a5b2873743a1" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;student&quot;, permissionCount: 2)" computerName="MSI" duration="00:00:00.0353067" startTime="2026-12-04T09:41:29.6665880-05:00" endTime="2026-12-04T09:41:29.7080726-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e349d33b-e3f4-4006-933f-9c6a6d4e8980" />
+    <UnitTestResult executionId="aa912b72-72a2-469e-930e-7f663642d5f3" testId="13a950f7-3636-706c-80c6-77b330a9d903" testName="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;wrong-scope&quot;, role: null)" computerName="MSI" duration="00:00:00.1888517" startTime="2026-12-04T09:41:27.7510415-05:00" endTime="2026-12-04T09:41:27.9687453-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aa912b72-72a2-469e-930e-7f663642d5f3" />
+    <UnitTestResult executionId="4666bb87-9920-4ed8-a2dd-485f3316bb98" testId="89df274b-a23a-c8fd-eafb-fbe02cae8ac3" testName="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;wrong-audience&quot;)" computerName="MSI" duration="00:00:00.1046252" startTime="2026-12-04T09:41:30.3042100-05:00" endTime="2026-12-04T09:41:30.4108575-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4666bb87-9920-4ed8-a2dd-485f3316bb98" />
+    <UnitTestResult executionId="f9c24d02-74ed-4b2a-9f67-77c2227067eb" testId="8e12fc61-e9da-83b1-f5b6-7abe5ea0c228" testName="Registration.IntegrationTests.HealthEndpointTests.Health_Cors_AllowsOnlyConfiguredClient(origin: &quot;https://untrusted.example&quot;, allowed: False)" computerName="MSI" duration="00:00:04.5430535" startTime="2026-12-04T09:41:23.0117286-05:00" endTime="2026-12-04T09:41:27.4785095-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f9c24d02-74ed-4b2a-9f67-77c2227067eb" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;server-error&quot;, expected: 503)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="a453df5b-41e0-948c-4df1-142365faa6db">
+      <Execution id="53ec2824-d4fe-492a-ba10-d6bb94f42302" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;http://localhost:5102&quot;, allowed: True)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="3a94f7be-8f74-5878-8714-3531a6d9add6">
+      <Execution id="064cd846-61d7-492c-aeb1-d0f911a86071" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: &quot;&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="1fa219af-877a-e38c-cf1f-0ed1e5f02b61">
+      <Execution id="d2ddcb37-4242-41a0-8eea-7995b1f88d8c" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.PersistenceConfigurationTests" name="Configuration_MissingConnection_FailsBeforeDatabaseAccess" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;offline&quot;, expected: 503)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="cb25364c-1f1c-7507-5507-7ea0f64d7f08">
+      <Execution id="f41fe7c0-543d-4066-b507-685391be56d3" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;wrong-audience&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="89df274b-a23a-c8fd-eafb-fbe02cae8ac3">
+      <Execution id="4666bb87-9920-4ed8-a2dd-485f3316bb98" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;not-found&quot;, expected: 400)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="0079073e-96cd-b701-c2f6-8820790872e2">
+      <Execution id="fc944693-d182-4042-9b42-7b84f5e56dad" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;wrong-issuer&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="80f5bd16-ead3-e12c-77fc-bd452a996d62">
+      <Execution id="84950bbc-a555-44e8-bc62-313da0975fb8" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;https://user:password@events.example.test&quot;, allowed: False)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="d5bd567a-956f-cb88-9f0f-fb9bb96f122f">
+      <Execution id="7a52b196-42ac-44c0-9c9a-19180d883a0d" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;unauthorized&quot;, expected: 403)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="e9ac11ed-94a0-ab30-6c83-e9f50a319494">
+      <Execution id="bfe5ae3d-8e5c-45c8-9e85-2e898fd1eee6" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;malformed&quot;, expected: 503)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="375a1a83-d8ac-fd33-f0a4-2d8805856025">
+      <Execution id="47243e30-034d-4b28-ae81-2eeb9a3b0843" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Staging&quot;, address: &quot;http://127.0.0.1:5102&quot;, allowed: False)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="1572d726-1199-3dc8-21d9-e71c57aa12b3">
+      <Execution id="1dff8bf4-5f6f-4456-863b-9f521d879de3" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;success&quot;, expected: 201)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="2e67668a-f9f1-374b-0a1b-09edef5d0d32">
+      <Execution id="d2b6d5e7-140c-43e1-a0f3-ea3cf639ba7d" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.HealthEndpointTests.Persistence_WithoutConfiguration_FailsWithActionableMessage" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="e4f4e5ba-2899-c8ff-22d8-5a6b3df4e428">
+      <Execution id="4076155a-35f6-43f2-9d2e-b47cbf9fe84d" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.HealthEndpointTests" name="Persistence_WithoutConfiguration_FailsWithActionableMessage" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.RegistrationSettingsServiceTests.MissingDependencyFailsClosedWithoutWriting" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="2bd02fc4-903f-4cab-f904-efadedf48578">
+      <Execution id="80323ddc-4724-4534-9acb-d01fa98cdbb0" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.RegistrationSettingsServiceTests" name="MissingDependencyFailsClosedWithoutWriting" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.manage&quot;, role: &quot;student&quot;, expectedStatus: 403)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="d0bfbc98-331b-2764-80a2-1162835433fd">
+      <Execution id="4451f70f-86fc-4e1a-b9e7-3cbc4f8e9b2b" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Production&quot;, address: &quot;https://events.example.test&quot;, allowed: True)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="71964536-b3fe-b98d-b15d-a606d334a391">
+      <Execution id="095249dd-bfef-4238-94ce-c1db1f710067" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;https://events.example.test?secret=x&quot;, allowed: False)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="ff671aa7-4670-74e9-0262-f76a03dc97ff">
+      <Execution id="b907c0ad-9f61-41c6-9d60-9483482fb947" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.read&quot;, role: &quot;student&quot;, expectedStatus: 200)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="74d362be-6e69-2d05-6adf-b82e02529132">
+      <Execution id="ae8e8a23-ea6f-4751-ba6a-304882905da0" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;missing-status&quot;, expected: 503)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="abd636d1-1a67-bdb5-a760-d305019ef82d">
+      <Execution id="8a124216-ec2d-45ee-be5e-5638a0a6f589" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;unsigned&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="5ad80249-8637-3bc0-3939-aabbd811f1f5">
+      <Execution id="41686a1c-9c4c-4552-abcb-6af6095f6bc7" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventRegistrationRepositoryTests.ConcurrentSignupsCannotExceedCapacity" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="4beddfe2-86d0-0f18-35cf-cd960ddf7659">
+      <Execution id="ac7c7e56-6b6d-4537-ac92-a11d793688a0" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventRegistrationRepositoryTests" name="ConcurrentSignupsCannotExceedCapacity" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.RegistrationSettingsServiceTests.UnpublishedEventIsRejectedWithoutWriting" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="e1ff2698-6dc3-5b8e-922f-1ad940259fef">
+      <Execution id="63210e5a-a13a-411f-ab55-27336afbf65e" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.RegistrationSettingsServiceTests" name="UnpublishedEventIsRejectedWithoutWriting" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;forbidden&quot;, expected: 403)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="b73ce806-671e-a7c2-e9b7-95d45a294439">
+      <Execution id="be8dd28b-1420-405c-89ee-2e96bd287259" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: &quot; &quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="484c58f2-587c-60ad-703d-c19c71bd0682">
+      <Execution id="9a79c0e6-64d7-47b6-abc1-97387df3ca85" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.PersistenceConfigurationTests" name="Configuration_MissingConnection_FailsBeforeDatabaseAccess" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;wrong-issuer&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="08334cdd-012b-ad94-1ce3-acb6b4b87ad5">
+      <Execution id="55119c14-9cae-47ce-b750-f17e11cba70a" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.BusinessEndpointTests.DependencyFailureDoesNotCreateSettings" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="5a6a5838-7d31-6a93-f1de-848a897cd078">
+      <Execution id="3ad6e8e6-16cb-49dc-867d-c0db3c41d49f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.BusinessEndpointTests" name="DependencyFailureDoesNotCreateSettings" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.PersistenceConfigurationTests.Model_UsesServiceOwnedSchemaAndMigrationHistory" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="d7797091-db65-7dd5-4887-04fe12b30dea">
+      <Execution id="b4242fc0-b839-45d5-b4fb-c8f29d41f76c" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.PersistenceConfigurationTests" name="Model_UsesServiceOwnedSchemaAndMigrationHistory" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;missing-sub&quot;, role: &quot;student&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="3e8959c1-d544-fdf3-2870-74eab2173b1e">
+      <Execution id="0eb2501d-cb21-4fed-ac9b-b2ed55eb08f3" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.OpenApiTests.DevelopmentSwaggerDescribesBusinessRoutes" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="89b3bc73-505e-db31-104e-22a2f0deefd6">
+      <Execution id="b6a3e15f-690a-432d-89cf-d3241911e18f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.OpenApiTests" name="DevelopmentSwaggerDescribesBusinessRoutes" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;bad-sub&quot;, role: &quot;student&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="b322e2fd-c0da-8024-7df9-1e918a3f2ed4">
+      <Execution id="24423f64-4d17-4eb4-843e-082a514200a1" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.BusinessEndpointTests.SetupRequiresManagerAndPublishedEventAndRejectsDuplicate" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="96e6351d-17a4-fa75-e0e7-43575b2f407c">
+      <Execution id="7097a70b-0f6f-42e6-a691-86b8cffcdf0c" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.BusinessEndpointTests" name="SetupRequiresManagerAndPublishedEventAndRejectsDuplicate" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;wrong-scope&quot;, role: null)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="13a950f7-3636-706c-80c6-77b330a9d903">
+      <Execution id="aa912b72-72a2-469e-930e-7f663642d5f3" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.PersistenceConfigurationTests.Configuration_MissingConnection_FailsBeforeDatabaseAccess(connection: null)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="f41917c5-5d42-0041-7bd3-e3f6392be84e">
+      <Execution id="fa708b1d-bd0a-4c68-8069-b370dbf81734" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.PersistenceConfigurationTests" name="Configuration_MissingConnection_FailsBeforeDatabaseAccess" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;bad-signature&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="39be519e-5175-8b63-c385-82dc9069b490">
+      <Execution id="1e3470f0-8e58-434c-997b-520671ec6545" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;staff&quot;, permissionCount: 3)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="822a6672-a7a7-1c6b-a23b-1e6077f7a1d4">
+      <Execution id="18022eb2-6038-41dc-af33-63d705d8240e" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;valid&quot;, role: null)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="9ef69684-e614-3dfc-ad7c-c8952bd1b414">
+      <Execution id="b3fec28c-4b4e-442c-a4b4-8385a31b8f50" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Health_WithoutToken_RemainsPublic" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="fa0d9596-edf5-1561-c891-e7771594b99b">
+      <Execution id="b5ef7dc7-b1c9-4c36-8b9d-981db24020bc" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Health_WithoutToken_RemainsPublic" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Testing&quot;, address: &quot;http://127.0.0.1:5102&quot;, allowed: True)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="5b6da0ad-f68a-1a55-61ba-fad22cc1266a">
+      <Execution id="e85d1e28-8953-4b0d-b989-8ed284e9476e" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;bad-signature&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="29ee0201-d951-053c-af43-70778500ea79">
+      <Execution id="2fc12d42-14a1-4d1d-8a8a-d7b96bce8301" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.RegistrationSettingsServiceTests.PublishedEventCreatesOnceAndReportsRemainingCapacity" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="f27db857-d27e-49af-55e9-a27f18a0df09">
+      <Execution id="29b0b757-2b82-47dc-9200-b328ab305291" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.RegistrationSettingsServiceTests" name="PublishedEventCreatesOnceAndReportsRemainingCapacity" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.manage&quot;, role: &quot;organizer&quot;, expectedStatus: 200)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="13474391-ba30-e33f-ad46-6eaa35075f38">
+      <Execution id="b9fd5d41-a678-4ade-b2bc-a7919c9ffef9" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.write&quot;, role: &quot;staff&quot;, expectedStatus: 200)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="313267bd-3081-3892-707e-469df883df95">
+      <Execution id="7e140a9c-f4b6-4803-882b-4845889e4b53" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;malformed&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="4578f72b-f343-b0b9-dfae-001afc161d2b">
+      <Execution id="311b0d08-cdcc-409c-a243-5ed35f747fbb" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;missing&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="56e0b2a7-bb3e-ea97-4cd2-9e214dec7780">
+      <Execution id="e3170900-0823-4b58-9f31-c6afd70bc8f8" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;wrong-audience&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="3a32878e-63d6-2ff2-5656-779a40f4f82f">
+      <Execution id="a355c4c4-a46e-4803-89e5-2173449587d5" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Production&quot;, address: &quot;http://localhost:5102&quot;, allowed: False)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="5dbe4d39-d08b-1243-7845-ce63c3afabd8">
+      <Execution id="626dc063-53ae-4b34-bddc-c5c4a575dca8" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;student&quot;, permissionCount: 2)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="e54ca86d-d05c-18bd-116c-a5b2873743a1">
+      <Execution id="e349d33b-e3f4-4006-933f-9c6a6d4e8980" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;valid&quot;, role: &quot;administrator&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="528dd457-9328-be99-865a-960d4e55174e">
+      <Execution id="7a179895-64e7-42e9-8d97-178b3a8bee89" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventRegistrationRepositoryTests.DuplicateActiveSignupIsRejectedAndCancellationReleasesPlace" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="eb879896-9fb2-3abb-18e6-a1d701640856">
+      <Execution id="cc4f975e-bc06-4659-a35c-7fe515dc206a" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventRegistrationRepositoryTests" name="DuplicateActiveSignupIsRejectedAndCancellationReleasesPlace" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;timeout&quot;, expected: 503)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="8d023aaf-31ab-0105-739a-eaf75115b6ed">
+      <Execution id="1c7606c0-c1ea-4884-95c0-f1f08da6be2c" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.RegistrationSettingsServiceTests.DownstreamFailureNeverCreatesConfiguration" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="6984a557-6d62-a31a-328c-19942589b417">
+      <Execution id="8cada72e-5711-4556-8bd8-cf7372f98f40" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.RegistrationSettingsServiceTests" name="DownstreamFailureNeverCreatesConfiguration" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventRegistrationRepositoryTests.OutsideWindowDoesNotWrite" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="4528fa6e-fc90-260e-f36c-2a0001d883b0">
+      <Execution id="fcb9415e-d24d-4e26-b6d3-bdd2b02e8321" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventRegistrationRepositoryTests" name="OutsideWindowDoesNotWrite" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.manage&quot;, role: null, expectedStatus: 403)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="f8bd587b-13f4-a74d-3dbd-86e0dd45d61f">
+      <Execution id="70757444-952e-4a9e-aac8-5f842375e820" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.HealthEndpointTests.Health_Cors_AllowsOnlyConfiguredClient(origin: &quot;http://localhost:5175&quot;, allowed: True)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="63755705-f3b3-a943-b2a5-1a2ea5facb61">
+      <Execution id="b04ec246-1a9a-42b1-ad1d-336d38b1e364" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.HealthEndpointTests" name="Health_Cors_AllowsOnlyConfiguredClient" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.HealthEndpointTests.Health_Cors_AllowsOnlyConfiguredClient(origin: &quot;https://untrusted.example&quot;, allowed: False)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="8e12fc61-e9da-83b1-f5b6-7abe5ea0c228">
+      <Execution id="f9c24d02-74ed-4b2a-9f67-77c2227067eb" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.HealthEndpointTests" name="Health_Cors_AllowsOnlyConfiguredClient" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.manage&quot;, role: &quot;staff&quot;, expectedStatus: 200)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="d2e5315e-7c8b-5cb9-4eda-3f6718f996c2">
+      <Execution id="4aead1e3-c60d-48cb-8edd-00bb4977730c" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity(role: &quot;organizer&quot;, permissionCount: 3)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="eed022a2-d251-1f39-852a-09ad1b3b70cd">
+      <Execution id="86715c25-3d3f-47a0-a95b-1bda9362da88" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_RecognizedRole_ReturnsOnlyOwnValidatedIdentity" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;malformed&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="708cc757-844e-43ab-576a-1289bbb1e59b">
+      <Execution id="16fb85c9-e1ce-46ee-b2f1-17686d3edf8c" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.BusinessEndpointTests.Signup_NonMemberRole_Returns403AndPreservesCapacity" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="a5f0f9d7-b947-11a5-ca7c-f0dda12cff21">
+      <Execution id="169c1d98-9a80-4a20-bc92-912d626df91c" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.BusinessEndpointTests" name="Signup_NonMemberRole_Returns403AndPreservesCapacity" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.write&quot;, role: &quot;student&quot;, expectedStatus: 200)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="7895eef4-2d1c-d276-18a5-c37bf7098bdc">
+      <Execution id="3db898e5-79e7-4d72-8239-8c92fe88d0c2" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.HealthEndpointTests.Health_WithoutTokenOrDatabase_ReturnsServiceLiveness" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="7af2b832-1d90-e083-5fd3-af8e42017af9">
+      <Execution id="33654d69-1082-4d50-91b7-1c4ddd5f9aea" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.HealthEndpointTests" name="Health_WithoutTokenOrDatabase_ReturnsServiceLiveness" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.DependencyAddressTests.OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer(environment: &quot;Development&quot;, address: &quot;http://events.example.test&quot;, allowed: False)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="366880a8-47b7-6de5-3d83-58734c0b5892">
+      <Execution id="c45e743f-3509-4676-a780-45c8763df044" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.DependencyAddressTests" name="OnlyHttpsOrExplicitLocalDevelopmentCanReceiveBearer" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InvalidToken_Returns401(scenario: &quot;expired&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="20ceb1fa-0436-4ccd-5833-b516fccd48c1">
+      <Execution id="8775fd1d-a756-49ca-b29b-7c67cbadf00f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InvalidToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.BusinessEndpointTests.SignupOwnershipCancellationAndCapacityAreEnforcedOverHttp" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="bc1b2474-528d-aefb-bc3b-3bedad2ffc25">
+      <Execution id="5a13f3bc-8a1f-40b0-8048-39bc2e2334b3" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.BusinessEndpointTests" name="SignupOwnershipCancellationAndCapacityAreEnforcedOverHttp" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_MissingToken_Returns401" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="89ecfb5f-838b-2cbc-b654-1c886b27e80e">
+      <Execution id="e7fbaf3b-b46b-4f4a-9b09-644e2ffd3687" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_MissingToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;metadata-only&quot;, role: null)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="53b2645d-aa48-b90a-63a9-2ca97ccf9123">
+      <Execution id="218d443d-0130-4076-aac1-2b38d92372b6" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.InvalidCallerCannotReachDependency(scenario: &quot;expired&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="5cedc3b5-8aa7-ed85-bca6-4069422c7940">
+      <Execution id="2ea5bc9c-7935-4702-ad9e-19a6d0253415" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="InvalidCallerCannotReachDependency" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_UnconfiguredProvider_RejectsEvenOtherwiseValidTestToken" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="75f5b555-3bca-74db-c98b-f619be2b6f01">
+      <Execution id="eee3a281-0148-4837-9577-77be4d157334" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_UnconfiguredProvider_RejectsEvenOtherwiseValidTestToken" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.NamedPolicy_EnforcesOperationPermission(permission: &quot;registration.read&quot;, role: &quot;staff&quot;, expectedStatus: 200)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="5c69bd89-cdb5-daa8-a708-2b9a1c4c934c">
+      <Execution id="9ff78934-b842-4370-9d19-91850b758b77" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="NamedPolicy_EnforcesOperationPermission" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.SecurityEndpointTests.Access_InsufficientOrAmbiguousClaims_Returns403(scenario: &quot;duplicate-role&quot;, role: &quot;student&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="7e2698d9-bb4d-71b9-e970-894e4233703a">
+      <Execution id="19bc918b-0003-470f-90c3-848f41376a98" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.SecurityEndpointTests" name="Access_InsufficientOrAmbiguousClaims_Returns403" />
+    </UnitTest>
+    <UnitTest name="Registration.IntegrationTests.EventPlanningSecurityTests.LookupForwardsCallerTokenAndFailuresNeverWrite(scenario: &quot;wrong-id&quot;, expected: 503)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\registration.integrationtests\bin\debug\net10.0\registration.integrationtests.dll" id="6a4e7f56-2d4c-f96c-2bd1-7cd808be09e0">
+      <Execution id="6164018f-a2c8-4f2e-8ae1-be25d5df5e8f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Registration.IntegrationTests.EventPlanningSecurityTests" name="LookupForwardsCallerTokenAndFailuresNeverWrite" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="eb879896-9fb2-3abb-18e6-a1d701640856" executionId="cc4f975e-bc06-4659-a35c-7fe515dc206a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="80f5bd16-ead3-e12c-77fc-bd452a996d62" executionId="84950bbc-a555-44e8-bc62-313da0975fb8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d0bfbc98-331b-2764-80a2-1162835433fd" executionId="4451f70f-86fc-4e1a-b9e7-3cbc4f8e9b2b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ff671aa7-4670-74e9-0262-f76a03dc97ff" executionId="b907c0ad-9f61-41c6-9d60-9483482fb947" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="71964536-b3fe-b98d-b15d-a606d334a391" executionId="095249dd-bfef-4238-94ce-c1db1f710067" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0079073e-96cd-b701-c2f6-8820790872e2" executionId="fc944693-d182-4042-9b42-7b84f5e56dad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="484c58f2-587c-60ad-703d-c19c71bd0682" executionId="9a79c0e6-64d7-47b6-abc1-97387df3ca85" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a5f0f9d7-b947-11a5-ca7c-f0dda12cff21" executionId="169c1d98-9a80-4a20-bc92-912d626df91c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5dbe4d39-d08b-1243-7845-ce63c3afabd8" executionId="626dc063-53ae-4b34-bddc-c5c4a575dca8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="313267bd-3081-3892-707e-469df883df95" executionId="7e140a9c-f4b6-4803-882b-4845889e4b53" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6984a557-6d62-a31a-328c-19942589b417" executionId="8cada72e-5711-4556-8bd8-cf7372f98f40" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1fa219af-877a-e38c-cf1f-0ed1e5f02b61" executionId="d2ddcb37-4242-41a0-8eea-7995b1f88d8c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b322e2fd-c0da-8024-7df9-1e918a3f2ed4" executionId="24423f64-4d17-4eb4-843e-082a514200a1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7895eef4-2d1c-d276-18a5-c37bf7098bdc" executionId="3db898e5-79e7-4d72-8239-8c92fe88d0c2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="13474391-ba30-e33f-ad46-6eaa35075f38" executionId="b9fd5d41-a678-4ade-b2bc-a7919c9ffef9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3a32878e-63d6-2ff2-5656-779a40f4f82f" executionId="a355c4c4-a46e-4803-89e5-2173449587d5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d2e5315e-7c8b-5cb9-4eda-3f6718f996c2" executionId="4aead1e3-c60d-48cb-8edd-00bb4977730c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bc1b2474-528d-aefb-bc3b-3bedad2ffc25" executionId="5a13f3bc-8a1f-40b0-8048-39bc2e2334b3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="20ceb1fa-0436-4ccd-5833-b516fccd48c1" executionId="8775fd1d-a756-49ca-b29b-7c67cbadf00f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9ef69684-e614-3dfc-ad7c-c8952bd1b414" executionId="b3fec28c-4b4e-442c-a4b4-8385a31b8f50" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fa0d9596-edf5-1561-c891-e7771594b99b" executionId="b5ef7dc7-b1c9-4c36-8b9d-981db24020bc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5a6a5838-7d31-6a93-f1de-848a897cd078" executionId="3ad6e8e6-16cb-49dc-867d-c0db3c41d49f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="96e6351d-17a4-fa75-e0e7-43575b2f407c" executionId="7097a70b-0f6f-42e6-a691-86b8cffcdf0c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="366880a8-47b7-6de5-3d83-58734c0b5892" executionId="c45e743f-3509-4676-a780-45c8763df044" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="822a6672-a7a7-1c6b-a23b-1e6077f7a1d4" executionId="18022eb2-6038-41dc-af33-63d705d8240e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="708cc757-844e-43ab-576a-1289bbb1e59b" executionId="16fb85c9-e1ce-46ee-b2f1-17686d3edf8c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="375a1a83-d8ac-fd33-f0a4-2d8805856025" executionId="47243e30-034d-4b28-ae81-2eeb9a3b0843" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f41917c5-5d42-0041-7bd3-e3f6392be84e" executionId="fa708b1d-bd0a-4c68-8069-b370dbf81734" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5ad80249-8637-3bc0-3939-aabbd811f1f5" executionId="41686a1c-9c4c-4552-abcb-6af6095f6bc7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1ff2698-6dc3-5b8e-922f-1ad940259fef" executionId="63210e5a-a13a-411f-ab55-27336afbf65e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5b6da0ad-f68a-1a55-61ba-fad22cc1266a" executionId="e85d1e28-8953-4b0d-b989-8ed284e9476e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1572d726-1199-3dc8-21d9-e71c57aa12b3" executionId="1dff8bf4-5f6f-4456-863b-9f521d879de3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cb25364c-1f1c-7507-5507-7ea0f64d7f08" executionId="f41fe7c0-543d-4066-b507-685391be56d3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="63755705-f3b3-a943-b2a5-1a2ea5facb61" executionId="b04ec246-1a9a-42b1-ad1d-336d38b1e364" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b73ce806-671e-a7c2-e9b7-95d45a294439" executionId="be8dd28b-1420-405c-89ee-2e96bd287259" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6a4e7f56-2d4c-f96c-2bd1-7cd808be09e0" executionId="6164018f-a2c8-4f2e-8ae1-be25d5df5e8f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3e8959c1-d544-fdf3-2870-74eab2173b1e" executionId="0eb2501d-cb21-4fed-ac9b-b2ed55eb08f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5cedc3b5-8aa7-ed85-bca6-4069422c7940" executionId="2ea5bc9c-7935-4702-ad9e-19a6d0253415" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a453df5b-41e0-948c-4df1-142365faa6db" executionId="53ec2824-d4fe-492a-ba10-d6bb94f42302" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2bd02fc4-903f-4cab-f904-efadedf48578" executionId="80323ddc-4724-4534-9acb-d01fa98cdbb0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="74d362be-6e69-2d05-6adf-b82e02529132" executionId="ae8e8a23-ea6f-4751-ba6a-304882905da0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e9ac11ed-94a0-ab30-6c83-e9f50a319494" executionId="bfe5ae3d-8e5c-45c8-9e85-2e898fd1eee6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e4f4e5ba-2899-c8ff-22d8-5a6b3df4e428" executionId="4076155a-35f6-43f2-9d2e-b47cbf9fe84d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="89ecfb5f-838b-2cbc-b654-1c886b27e80e" executionId="e7fbaf3b-b46b-4f4a-9b09-644e2ffd3687" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f8bd587b-13f4-a74d-3dbd-86e0dd45d61f" executionId="70757444-952e-4a9e-aac8-5f842375e820" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4528fa6e-fc90-260e-f36c-2a0001d883b0" executionId="fcb9415e-d24d-4e26-b6d3-bdd2b02e8321" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eed022a2-d251-1f39-852a-09ad1b3b70cd" executionId="86715c25-3d3f-47a0-a95b-1bda9362da88" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="53b2645d-aa48-b90a-63a9-2ca97ccf9123" executionId="218d443d-0130-4076-aac1-2b38d92372b6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3a94f7be-8f74-5878-8714-3531a6d9add6" executionId="064cd846-61d7-492c-aeb1-d0f911a86071" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8d023aaf-31ab-0105-739a-eaf75115b6ed" executionId="1c7606c0-c1ea-4884-95c0-f1f08da6be2c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4beddfe2-86d0-0f18-35cf-cd960ddf7659" executionId="ac7c7e56-6b6d-4537-ac92-a11d793688a0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7af2b832-1d90-e083-5fd3-af8e42017af9" executionId="33654d69-1082-4d50-91b7-1c4ddd5f9aea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="56e0b2a7-bb3e-ea97-4cd2-9e214dec7780" executionId="e3170900-0823-4b58-9f31-c6afd70bc8f8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="528dd457-9328-be99-865a-960d4e55174e" executionId="7a179895-64e7-42e9-8d97-178b3a8bee89" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="39be519e-5175-8b63-c385-82dc9069b490" executionId="1e3470f0-8e58-434c-997b-520671ec6545" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5c69bd89-cdb5-daa8-a708-2b9a1c4c934c" executionId="9ff78934-b842-4370-9d19-91850b758b77" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="75f5b555-3bca-74db-c98b-f619be2b6f01" executionId="eee3a281-0148-4837-9577-77be4d157334" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="08334cdd-012b-ad94-1ce3-acb6b4b87ad5" executionId="55119c14-9cae-47ce-b750-f17e11cba70a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d7797091-db65-7dd5-4887-04fe12b30dea" executionId="b4242fc0-b839-45d5-b4fb-c8f29d41f76c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="abd636d1-1a67-bdb5-a760-d305019ef82d" executionId="8a124216-ec2d-45ee-be5e-5638a0a6f589" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="29ee0201-d951-053c-af43-70778500ea79" executionId="2fc12d42-14a1-4d1d-8a8a-d7b96bce8301" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d5bd567a-956f-cb88-9f0f-fb9bb96f122f" executionId="7a52b196-42ac-44c0-9c9a-19180d883a0d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f27db857-d27e-49af-55e9-a27f18a0df09" executionId="29b0b757-2b82-47dc-9200-b328ab305291" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2e67668a-f9f1-374b-0a1b-09edef5d0d32" executionId="d2b6d5e7-140c-43e1-a0f3-ea3cf639ba7d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4578f72b-f343-b0b9-dfae-001afc161d2b" executionId="311b0d08-cdcc-409c-a243-5ed35f747fbb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="89b3bc73-505e-db31-104e-22a2f0deefd6" executionId="b6a3e15f-690a-432d-89cf-d3241911e18f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7e2698d9-bb4d-71b9-e970-894e4233703a" executionId="19bc918b-0003-470f-90c3-848f41376a98" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e54ca86d-d05c-18bd-116c-a5b2873743a1" executionId="e349d33b-e3f4-4006-933f-9c6a6d4e8980" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="13a950f7-3636-706c-80c6-77b330a9d903" executionId="aa912b72-72a2-469e-930e-7f663642d5f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="89df274b-a23a-c8fd-eafb-fbe02cae8ac3" executionId="4666bb87-9920-4ed8-a2dd-485f3316bb98" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8e12fc61-e9da-83b1-f5b6-7abe5ea0c228" executionId="f9c24d02-74ed-4b2a-9f67-77c2227067eb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="71" executed="71" passed="71" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.01] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:03.36]   Discovering: Registration.IntegrationTests&#xD;
+[xUnit.net 00:00:03.61]   Discovered:  Registration.IntegrationTests&#xD;
+[xUnit.net 00:00:03.75]   Starting:    Registration.IntegrationTests&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/73178d74-9ba5-47ec-bd85-94998cbbb6b5&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/1e3e2a3e-ee82-4a9b-ba87-f8d183632ce7&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/1e3e2a3e-ee82-4a9b-ba87-f8d183632ce7&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/73178d74-9ba5-47ec-bd85-94998cbbb6b5&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 2.033ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 21.8308ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 95.6732ms&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 86.2076ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 114.9012ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 278.8716ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/1e3e2a3e-ee82-4a9b-ba87-f8d183632ce7&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/1e3e2a3e-ee82-4a9b-ba87-f8d183632ce7&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.1303ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 1.6319ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 2.29ms - 200&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/a7177ae9-53cc-4153-a36b-dead48a207b1&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/a7177ae9-53cc-4153-a36b-dead48a207b1&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0513ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 0.2934ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.5609ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/92353cc7-2051-402c-a0d1-bd0dcf037338&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/92353cc7-2051-402c-a0d1-bd0dcf037338&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.2529ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 1.5025ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 1.7982ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/a14ee46d-a4db-4c57-9635-4258341f8ddc&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/a14ee46d-a4db-4c57-9635-4258341f8ddc&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.1866ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 0.8045ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 1.0466ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/d3fce2a6-5aad-4c0f-b81e-cd6cf388f7db&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/d3fce2a6-5aad-4c0f-b81e-cd6cf388f7db&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.041ms - 401&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '401', Handled: 'False', Attempt: '0', Execution Time: 0.5978ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.8283ms - 401&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/55da886d-d44c-4c4c-b7bc-f21d50abd7a6&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/55da886d-d44c-4c4c-b7bc-f21d50abd7a6&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[104]&#xD;
+      HTTP request failed after 0.2663ms&#xD;
+      System.Net.Http.HttpRequestException: offline&#xD;
+         at Registration.IntegrationTests.BusinessEndpointTests.&lt;&gt;c.&lt;DependencyFailureDoesNotCreateSettings&gt;b__3_0(Guid _, HttpRequestMessage _) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\BusinessEndpointTests.cs:line 39&#xD;
+         at Registration.IntegrationTests.BusinessEndpointTests.EventHandler.SendAsync(HttpRequestMessage request, CancellationToken ct) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\BusinessEndpointTests.cs:line 126&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;&gt;n__0(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: 'offline', Handled: 'False', Attempt: '0', Execution Time: 47.4377ms&#xD;
+      System.Net.Http.HttpRequestException: offline&#xD;
+         at Registration.IntegrationTests.BusinessEndpointTests.&lt;&gt;c.&lt;DependencyFailureDoesNotCreateSettings&gt;b__3_0(Guid _, HttpRequestMessage _) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\BusinessEndpointTests.cs:line 39&#xD;
+         at Registration.IntegrationTests.BusinessEndpointTests.EventHandler.SendAsync(HttpRequestMessage request, CancellationToken ct) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\BusinessEndpointTests.cs:line 126&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;&gt;n__0(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.ServiceDiscovery.Http.ResolvingHttpDelegatingHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Resilience.ResilienceHandler.&lt;&gt;c.&lt;&lt;SendAsync&gt;b__3_0&gt;d.MoveNext()&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[104]&#xD;
+      HTTP request failed after 48.875ms&#xD;
+      System.Net.Http.HttpRequestException: offline&#xD;
+         at Registration.IntegrationTests.BusinessEndpointTests.&lt;&gt;c.&lt;DependencyFailureDoesNotCreateSettings&gt;b__3_0(Guid _, HttpRequestMessage _) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\BusinessEndpointTests.cs:line 39&#xD;
+         at Registration.IntegrationTests.BusinessEndpointTests.EventHandler.SendAsync(HttpRequestMessage request, CancellationToken ct) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\BusinessEndpointTests.cs:line 126&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;&gt;n__0(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.ServiceDiscovery.Http.ResolvingHttpDelegatingHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Resilience.ResilienceHandler.&lt;&gt;c.&lt;&lt;SendAsync&gt;b__3_0&gt;d.MoveNext()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Polly.Outcome`1.ThrowIfException()&#xD;
+         at Microsoft.Extensions.Http.Resilience.ResilienceHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/11965fb6-8b18-4770-afb2-ee5195cd6e69&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/11965fb6-8b18-4770-afb2-ee5195cd6e69&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.228ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 0.6782ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.8744ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/2e843666-b8b1-433f-ad72-deae538de82a&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/2e843666-b8b1-433f-ad72-deae538de82a&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0405ms - 404&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '404', Handled: 'False', Attempt: '0', Execution Time: 0.5706ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.8595ms - 404&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/f45f4c6f-8e9b-4fd3-b4cf-c278a9fdb55f&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/f45f4c6f-8e9b-4fd3-b4cf-c278a9fdb55f&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.048ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 0.5703ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.8287ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/6192f9ba-7052-40a1-8af8-ef0728125d0d&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/6192f9ba-7052-40a1-8af8-ef0728125d0d&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: 'A task was canceled.', Handled: 'False', Attempt: '0', Execution Time: 117.1068ms&#xD;
+      System.Threading.Tasks.TaskCanceledException: A task was canceled.&#xD;
+         at Registration.IntegrationTests.EventPlanningSecurityTests.&lt;&gt;c__DisplayClass2_0.&lt;&lt;LookupForwardsCallerTokenAndFailuresNeverWrite&gt;b__0&gt;d.MoveNext() in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\EventPlanningSecurityTests.cs:line 48&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.ServiceDiscovery.Http.ResolvingHttpDelegatingHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Resilience.ResilienceHandler.&lt;&gt;c.&lt;&lt;SendAsync&gt;b__3_0&gt;d.MoveNext()&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/0d3bd182-c938-45dd-81be-aca645e2294c&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/0d3bd182-c938-45dd-81be-aca645e2294c&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 1.1538ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 1.7139ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 1.9775ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/134e9db3-1e95-4624-ac9b-24ae53e0571a&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/134e9db3-1e95-4624-ac9b-24ae53e0571a&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0402ms - 403&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '403', Handled: 'False', Attempt: '0', Execution Time: 0.6149ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.8497ms - 403&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/bb019df9-0588-4d86-ac98-d6af0e45c809&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/bb019df9-0588-4d86-ac98-d6af0e45c809&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0337ms - 500&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '500', Handled: 'False', Attempt: '0', Execution Time: 0.4833ms&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.8321ms - 500&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5102/events/0cb0f005-dba4-4dc3-9492-27308b8045b1&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5102/events/0cb0f005-dba4-4dc3-9492-27308b8045b1&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.ClientHandler[104]&#xD;
+      HTTP request failed after 0.1464ms&#xD;
+      System.Net.Http.HttpRequestException: sensitive-upstream-detail&#xD;
+         at Registration.IntegrationTests.EventPlanningSecurityTests.&lt;&gt;c__DisplayClass2_0.&lt;&lt;LookupForwardsCallerTokenAndFailuresNeverWrite&gt;b__0&gt;d.MoveNext() in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\EventPlanningSecurityTests.cs:line 56&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: 'sensitive-upstream-detail', Handled: 'False', Attempt: '0', Execution Time: 1.0573ms&#xD;
+      System.Net.Http.HttpRequestException: sensitive-upstream-detail&#xD;
+         at Registration.IntegrationTests.EventPlanningSecurityTests.&lt;&gt;c__DisplayClass2_0.&lt;&lt;LookupForwardsCallerTokenAndFailuresNeverWrite&gt;b__0&gt;d.MoveNext() in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\EventPlanningSecurityTests.cs:line 56&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.ServiceDiscovery.Http.ResolvingHttpDelegatingHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Resilience.ResilienceHandler.&lt;&gt;c.&lt;&lt;SendAsync&gt;b__3_0&gt;d.MoveNext()&#xD;
+info: System.Net.Http.HttpClient.EventPlanning.LogicalHandler[104]&#xD;
+      HTTP request failed after 1.7033ms&#xD;
+      System.Net.Http.HttpRequestException: sensitive-upstream-detail&#xD;
+         at Registration.IntegrationTests.EventPlanningSecurityTests.&lt;&gt;c__DisplayClass2_0.&lt;&lt;LookupForwardsCallerTokenAndFailuresNeverWrite&gt;b__0&gt;d.MoveNext() in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\EventPlanningSecurityTests.cs:line 56&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.ServiceDiscovery.Http.ResolvingHttpDelegatingHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Resilience.ResilienceHandler.&lt;&gt;c.&lt;&lt;SendAsync&gt;b__3_0&gt;d.MoveNext()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Polly.Outcome`1.ThrowIfException()&#xD;
+         at Microsoft.Extensions.Http.Resilience.ResilienceHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\src\Registration.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[xUnit.net 00:00:11.79]   Finished:    Registration.IntegrationTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

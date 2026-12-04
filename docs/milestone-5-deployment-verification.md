@@ -55,3 +55,7 @@ The script tests public host health only. Internal health, private ingress isola
 ## Publication
 
 PR #111: https://github.com/Web-III-Team/Web_III_FinalProject/pull/111 . Targets feature/milestone-5-aspire-azure, not merged; different-member review pending. Planning checkpoint c3042e2 and implementation checkpoint 3422e27 are retained. #106 remains open for actual Azure deployment/evidence.
+
+## Dylan completion handoff
+
+See [ready work and remaining handoff](milestone-5-dylan-handoff.md), [combined local evidence](evidence/milestone-5/dylan-combined/README.md), [individual contribution](milestone-5-dylan-contribution.md) and [demo segment](milestone-5-dylan-demo-script.md). Combined code checks passed; real Azure deployment and presentation execution remain pending. No remote PR was merged by this handoff checkpoint.
