@@ -1,108 +1,86 @@
-import { useState } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { getEventSummary, type FeedbackSummary } from '../api/feedbackApi';
+import { Loading } from '../components/Shell';
 
-function RatingBar({ label, count, total }: { label: string; count: number; total: number }) {
-  const pct = total > 0 ? (count / total) * 100 : 0;
-  return (
-    <div className="rating-bar-row">
-      <span className="rating-bar-label">★ {label}</span>
-      <div className="bar-track">
-        <div className="bar-fill" style={{ width: `${pct}%` }} />
-      </div>
-      <span className="rating-bar-count">{count}</span>
-    </div>
-  );
-}
+const UUID = '[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}';
 
-function StarDisplay({ rating }: { rating: number }) {
-  return (
-    <span style={{ color: 'var(--star-on)', fontSize: '0.9rem' }}>
-      {[1,2,3,4,5].map(n => (
-        <span key={n} style={{ color: n <= Math.round(rating) ? 'var(--star-on)' : 'var(--star-off)' }}>★</span>
-      ))}
-    </span>
-  );
+function Stars({ rating }: { rating: number }) {
+  const rounded = Math.round(rating);
+  return <span className="stars" aria-label={`${rating.toFixed(1)} out of 5`}>
+    {[1, 2, 3, 4, 5].map(n => <span key={n} className={n <= rounded ? '' : 'off'} aria-hidden="true">★</span>)}
+  </span>;
 }
 
 export function SummaryPage() {
-  const [eventId, setEventId] = useState('');
+  const [params, setParams] = useSearchParams();
+  const [eventId, setEventId] = useState(params.get('eventId') ?? '');
   const [summary, setSummary] = useState<FeedbackSummary | null>(null);
-  const [error, setError]     = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
-  async function handleLookup(e: React.FormEvent) {
-    e.preventDefault();
+  async function lookup(id: string) {
     setError(null);
     setSummary(null);
     setLoading(true);
     try {
-      setSummary(await getEventSummary(eventId));
+      setSummary(await getEventSummary(id));
+      setParams({ eventId: id }, { replace: true });
     } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : 'Lookup failed — check the event ID.');
+      setError(err instanceof Error ? err.message : 'Lookup failed. Check the event ID.');
     } finally {
       setLoading(false);
     }
   }
 
-  return (
-    <>
-      <div className="page-header">
-        <div>
-          <div className="page-title">Event feedback summary</div>
-          <div className="page-subtitle">Public — no sign-in required.</div>
-        </div>
-      </div>
+  // Opened from "See the summary": look it up straight away.
+  useEffect(() => {
+    const initial = params.get('eventId');
+    if (initial) void lookup(initial);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
-      <form onSubmit={handleLookup} className="lookup-row">
-        <div className="field">
-          <label htmlFor="eventId">Event ID</label>
-          <input
-            id="eventId"
-            value={eventId}
-            onChange={e => setEventId(e.target.value)}
-            required
-            pattern="[0-9a-fA-F\-]{36}"
-            placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
-          />
-        </div>
-        <button type="submit" className="btn btn-primary" disabled={loading}>
-          {loading ? 'Loading…' : 'Look up'}
-        </button>
+  function handleSubmit(e: FormEvent) {
+    e.preventDefault();
+    void lookup(eventId.trim());
+  }
+
+  return <div className="workspace-grid">
+    <section className="panel">
+      <div className="panel-header"><div><h2>Find an event</h2><p>Paste the event’s ID to see its ratings.</p></div></div>
+      <form onSubmit={handleSubmit} className="lookup">
+        <label className="field">Event ID
+          <input value={eventId} onChange={e => setEventId(e.target.value)} required pattern={UUID} placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" />
+        </label>
+        <button type="submit" className="button primary" disabled={loading}>{loading ? 'Looking up…' : 'Look up'}</button>
       </form>
+      {error && <p className="notice error" role="alert">{error}</p>}
+      {loading && <Loading label="Loading summary…" />}
+    </section>
 
-      {error && <div className="alert alert-error">{error}</div>}
-
-      {loading && <div className="loading"><div className="spinner" />Loading summary…</div>}
-
-      {summary && (
-        summary.responseCount === 0 ? (
-          <div className="empty">No feedback recorded for this event yet.</div>
-        ) : (
-          <div className="summary-card">
-            <div className="summary-header">
-              <div>
-                <div className="summary-avg">
-                  {summary.averageRating != null ? summary.averageRating.toFixed(1) : '—'}
-                </div>
-                {summary.averageRating != null && (
-                  <StarDisplay rating={summary.averageRating} />
-                )}
-              </div>
-              <div className="summary-meta">
-                {summary.responseCount} response{summary.responseCount !== 1 ? 's' : ''}
-              </div>
-            </div>
-            {[5,4,3,2,1].map(n => (
-              <RatingBar
-                key={n}
-                label={String(n)}
-                count={summary.ratingCounts[String(n)] ?? 0}
-                total={summary.responseCount}
-              />
-            ))}
+    <section className="panel" aria-live="polite">
+      {!summary ? <div className="empty-state"><h2>No event selected</h2><p>Look up an event to see its average rating and how responses break down.</p></div>
+        : summary.responseCount === 0 ? <div className="empty-state"><h2>No feedback yet</h2><p>Nobody has rated this event yet. Check back after people have had a chance to respond.</p></div>
+        : <>
+          <p className="eyebrow">AVERAGE RATING</p>
+          <div className="score">
+            <strong>{summary.averageRating?.toFixed(1) ?? '–'}</strong>
+            {summary.averageRating != null && <Stars rating={summary.averageRating} />}
+            <span className="muted">{summary.responseCount} response{summary.responseCount === 1 ? '' : 's'}</span>
           </div>
-        )
-      )}
-    </>
-  );
+          <div className="rating-bars">
+            {[5, 4, 3, 2, 1].map(n => {
+              const count = summary.ratingCounts[String(n)] ?? 0;
+              const pct = (count / summary.responseCount) * 100;
+              return <div key={n} className="rating-bar">
+                <span>{n} ★</span>
+                <div className="bar-track" role="img" aria-label={`${count} of ${summary.responseCount} rated ${n}`}><div className="bar-fill" style={{ width: `${pct}%` }} /></div>
+                <span>{count}</span>
+              </div>;
+            })}
+          </div>
+          <p className="record-id" style={{ marginTop: 18 }}>{summary.eventId}</p>
+        </>}
+    </section>
+  </div>;
 }
