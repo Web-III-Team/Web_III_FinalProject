@@ -1,0 +1,112 @@
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Clubs.IntegrationTests\bin\Debug\net10.0\Clubs.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Events.IntegrationTests\bin\Debug\net10.0\Events.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Events.UnitTests\bin\Debug\net10.0\Events.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Profile.IntegrationTests\bin\Debug\net10.0\Profile.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Profile.UnitTests\bin\Debug\net10.0\Profile.UnitTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Registration.UnitTests\bin\Debug\net10.0\Registration.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Venues.UnitTests\bin\Debug\net10.0\Venues.UnitTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094117.trx
+
+Passed!  - Failed:     0, Passed:    19, Skipped:     0, Total:    19, Duration: 344 ms - Clubs.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094118.trx
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 1 s - Attendance.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094119.trx
+
+Passed!  - Failed:     0, Passed:    20, Skipped:     0, Total:    20, Duration: 1 s - Events.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094120.trx
+
+Passed!  - Failed:     0, Passed:    56, Skipped:     0, Total:    56, Duration: 513 ms - Profile.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094121.trx
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 1 s - Registration.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094124.trx
+
+Passed!  - Failed:     0, Passed:     6, Skipped:     0, Total:     6, Duration: 6 s - Profile.E2ETests.dll (net10.0)
+[xUnit.net 00:00:13.10]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys [SKIP]
+[xUnit.net 00:00:13.10]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection [SKIP]
+[xUnit.net 00:00:13.10]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields [SKIP]
+[xUnit.net 00:00:13.10]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields [SKIP]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094127.trx
+
+Passed!  - Failed:     0, Passed:    36, Skipped:     4, Total:    40, Duration: 7 s - Feedback.Api.Tests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094128.trx
+
+Passed!  - Failed:     0, Passed:    38, Skipped:     0, Total:    38, Duration: 10 s - Feedback.ContractTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094130.trx
+
+Passed!  - Failed:     0, Passed:    75, Skipped:     0, Total:    75, Duration: 12 s - Attendance.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094131.trx
+
+Passed!  - Failed:     0, Passed:    45, Skipped:     0, Total:    45, Duration: 6 s - Feedback.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094132.trx
+
+Passed!  - Failed:     0, Passed:     7, Skipped:     0, Total:     7, Duration: 10 s - ServiceDefaults.Tests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094133.trx
+
+Passed!  - Failed:     0, Passed:    74, Skipped:     0, Total:    74, Duration: 7 s - Venues.UnitTests.dll (net10.0)
+[xUnit.net 00:00:14.71]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_ConcurrentCanonicalDuplicates_OnlyOneInsertSucceeds [SKIP]
+[xUnit.net 00:00:14.72]     Clubs.IntegrationTests.PostgresClubRepositoryTests.StatusAndEligibility_FreshContext_PreserveInactiveMembershipAndIdempotence [SKIP]
+[xUnit.net 00:00:14.72]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_DuplicatePrimaryKey_IsNotMisreportedAsDuplicateName [SKIP]
+[xUnit.net 00:00:14.72]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_MissingLocalClub_ReturnsClubNotFound [SKIP]
+[xUnit.net 00:00:14.72]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Migration_ReapplyAndFreshContext_ReloadsPersistedClub [SKIP]
+[xUnit.net 00:00:14.72]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_ConcurrentAssignments_OnlyOneSucceeds [SKIP]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_ConcurrentCanonicalDuplicates_OnlyOneInsertSucceeds [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.StatusAndEligibility_FreshContext_PreserveInactiveMembershipAndIdempotence [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_DuplicatePrimaryKey_IsNotMisreportedAsDuplicateName [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_MissingLocalClub_ReturnsClubNotFound [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Migration_ReapplyAndFreshContext_ReloadsPersistedClub [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_ConcurrentAssignments_OnlyOneSucceeds [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094134.trx
+
+Passed!  - Failed:     0, Passed:   110, Skipped:     6, Total:   116, Duration: 12 s - Clubs.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094135.trx
+
+Passed!  - Failed:     0, Passed:    71, Skipped:     0, Total:    71, Duration: 7 s - Registration.IntegrationTests.dll (net10.0)
+[xUnit.net 00:00:14.20]     Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_ConcurrentExpectedVersion_OnlyOneWriteSucceeds [SKIP]
+[xUnit.net 00:00:14.20]     Events.IntegrationTests.PostgresEventRepositoryTests.Migrations_ReapplyAndFreshContext_ReloadsUtcDraft [SKIP]
+[xUnit.net 00:00:14.21]     Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_WrongOwnerOrPublishedState_DoesNotOverwrite [SKIP]
+[xUnit.net 00:00:14.21]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_PublicationAndCancellationRace_OnlyOneTransitionWins [SKIP]
+[xUnit.net 00:00:14.21]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_EditAndPublishRace_OnlyOneWriteWins [SKIP]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_ConcurrentExpectedVersion_OnlyOneWriteSucceeds [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Migrations_ReapplyAndFreshContext_ReloadsUtcDraft [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_WrongOwnerOrPublishedState_DoesNotOverwrite [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_PublicationAndCancellationRace_OnlyOneTransitionWins [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_EditAndPublishRace_OnlyOneWriteWins [1 ms]
+[xUnit.net 00:00:14.22]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_GuardsRejectWrongOwnerAndStaleState_ValidCancellationPersists [SKIP]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_GuardsRejectWrongOwnerAndStaleState_ValidCancellationPersists [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094136.trx
+
+Passed!  - Failed:     0, Passed:   163, Skipped:     6, Total:   169, Duration: 12 s - Events.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-deployment-verification\docs\evidence\milestone-5\dylan-combined\combined_net10.0_20261204094142.trx
+
+Passed!  - Failed:     0, Passed:    64, Skipped:     0, Total:    64, Duration: 3 s - Profile.IntegrationTests.dll (net10.0)

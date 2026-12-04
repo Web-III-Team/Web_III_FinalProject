@@ -1,0 +1,26 @@
+# Dylan — ready work and remaining handoff
+
+2026-12-04. Authority: Jaden's docs/milestone-5-plan.md. The discarded milestone-5-team-assignments.md filename was checked absent from Web3 and is not used. This handoff does not reassign Jaden/Felipe's work.
+
+| Dylan task | Completed work | Remaining gate |
+|---|---|---|
+| M5-01 / #103 | PR #110: seven APIs reference ServiceDefaults; probes/telemetry/discovery registration/resilience, 14 standalone probe checks | Different-member review and merge; actual AppHost endpoint wiring belongs to #105 |
+| M5-07 / #97 | PR #109: 2048-pixel cap with both formats/axes, inclusive success and unchanged-data HTTP rejection tests | Different-member review/merge and live deployed confirmation |
+| M5-04 / #106 | PR #111: pinned local Aspire CLI, 24 offline verifier cases, operator runbook and evidence guards; combined local integration tested | Actual Azure deployment, inventory/images/URLs, protected journey/private ingress/persistence/TLS evidence, recording and teardown |
+| Individual contribution | [Paragraph](milestone-5-dylan-contribution.md) uses Dylan's supplied difficulty and confirmed next-time reflection; [timed demo script](milestone-5-dylan-demo-script.md) and fictional fixtures ready | Team deck assembly/actual .pptx, Dylan rehearsal/live presentation, real fallback recording |
+
+## Combined local verification
+
+Merged the three exact published component heads only in a detached local checkout, not on the remote milestone branch. Combined commit 21c9818, parents b819496 (#110), 0aeb7a2 (#109), 1d70a64 (#111). Build 0 warnings/errors; **788 passed / 0 failed / 16 PostgreSQL skips**, plus **24 passed / 0 failed / 0 skipped offline verifier cases**. [Evidence and full SHAs](evidence/milestone-5/dylan-combined/README.md). These totals are a new combined result, not sums of earlier runs. No cloud checks executed.
+
+## What must happen next
+
+- Jaden or another different team member reviews #109/#110/#111; no submitted reviews were present when checked. Do not manufacture approval or merge under an assumed signoff.
+- Jaden delivers #104 Contracts and #107 configuration. Felipe delivers #105 AppHost and #108 README/architecture. Their work was absent from milestone tip e52659e when checked; follow actual branch updates rather than this dated snapshot.
+- Team agrees on one Azure resource group and region; user explicitly said they have not agreed. Configure private Azure deployment access and a supported container runtime. The Aspire CLI tooling gap is addressed in #111; the other prerequisites remain.
+- Then Dylan can execute #106 and fill the actual deployment evidence. Do not create pretend URLs, screenshots, cloud output or recordings to close the task.
+- Team must still deliver the .pptx and each member's experience/live segment, actual deployed fallback, reviewed milestone PR and Lea submission. Azure DevOps PR versus accepted GitHub alternative remains an explicit course decision.
+
+## Review disposition
+
+Local component merge was conflict-free; combined build/tests pass. No additional source fix was required. Deferred gates above are external review/team/cloud prerequisites, not passed checks. Header validation is not full image decoding; host health is not database readiness. The user supplied personal experience; no additional personal experience or completed cloud work is invented.

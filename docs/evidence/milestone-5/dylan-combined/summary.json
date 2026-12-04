@@ -1,0 +1,111 @@
+{
+  "base": "e52659eec1cc583ef0ae92a4701df0a7b9407ac4",
+  "localCombinedCommit": "21c981807f7143302d53e4e8293aba8da041ff24",
+  "components": {
+    "PR110": "b819496ccb6b9b3d0841a3df58a4ef3a5c4183d0",
+    "PR109": "0aeb7a20f1817cdc000123a017a81d2703a4b5a6",
+    "PR111": "1d70a64246304761f7bc4bccee43689c39135090"
+  },
+  "scope": "local integration only; no remote PR merged; no AppHost or Azure deployment",
+  "passed": 788,
+  "failed": 0,
+  "skipped": 16,
+  "projects": [
+    {
+      "file": "combined_net10.0_20261204094117.trx",
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094118.trx",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094119.trx",
+      "passed": 20,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094120.trx",
+      "passed": 56,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094121.trx",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094124.trx",
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094127.trx",
+      "passed": 36,
+      "failed": 0,
+      "skipped": 4
+    },
+    {
+      "file": "combined_net10.0_20261204094128.trx",
+      "passed": 38,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094130.trx",
+      "passed": 75,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094131.trx",
+      "passed": 45,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094132.trx",
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094133.trx",
+      "passed": 74,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094134.trx",
+      "passed": 110,
+      "failed": 0,
+      "skipped": 6
+    },
+    {
+      "file": "combined_net10.0_20261204094135.trx",
+      "passed": 71,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "combined_net10.0_20261204094136.trx",
+      "passed": 163,
+      "failed": 0,
+      "skipped": 6
+    },
+    {
+      "file": "combined_net10.0_20261204094142.trx",
+      "passed": 64,
+      "failed": 0,
+      "skipped": 0
+    }
+  ]
+}
