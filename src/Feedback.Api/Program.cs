@@ -8,6 +8,7 @@ using Microsoft.EntityFrameworkCore;
 using Feedback.Data.Context;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.AddServiceDefaults();
 
 // ── Authentication & Authorization ────────────────────────────────────────────
 var authority = builder.Configuration["Auth:Authority"]?.Trim().TrimEnd('/') ?? string.Empty;
@@ -132,6 +133,7 @@ builder.Services.AddCors(options => options.AddDefaultPolicy(policy =>
     policy.WithOrigins(allowedOrigins).WithMethods("GET", "POST").WithHeaders("Authorization", "Content-Type")));
 
 var app = builder.Build();
+app.MapDefaultEndpoints();
 
 // Swagger is Development-only docs; it runs before authorization so the fallback policy doesn't block it.
 if (app.Environment.IsDevelopment())

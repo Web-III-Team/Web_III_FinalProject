@@ -1,0 +1,142 @@
+[
+  {
+    "service": "Clubs",
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "service": "Clubs",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Clubs",
+    "path": "/alive",
+    "status": 200,
+    "body": {
+      "service": "Clubs",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Events",
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "service": "Events",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Events",
+    "path": "/alive",
+    "status": 200,
+    "body": {
+      "service": "Events",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Registration",
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "service": "Registration",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Registration",
+    "path": "/alive",
+    "status": 200,
+    "body": {
+      "service": "Registration",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Attendance",
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "service": "Attendance",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Attendance",
+    "path": "/alive",
+    "status": 200,
+    "body": {
+      "service": "Attendance",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Venues",
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "service": "Venues",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Venues",
+    "path": "/alive",
+    "status": 200,
+    "body": {
+      "service": "Venues",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Feedback",
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "service": "Feedback",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Feedback",
+    "path": "/alive",
+    "status": 200,
+    "body": {
+      "service": "Feedback",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Profile",
+    "path": "/health",
+    "status": 200,
+    "body": {
+      "service": "Profile",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  },
+  {
+    "service": "Profile",
+    "path": "/alive",
+    "status": 200,
+    "body": {
+      "service": "Profile",
+      "status": "ok"
+    },
+    "mode": "standalone Development; host self-check only"
+  }
+]

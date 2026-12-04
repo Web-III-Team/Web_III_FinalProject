@@ -12,4 +12,7 @@
     <ProjectReference Include="../Attendance.Data/Attendance.Data.csproj" />
     <ProjectReference Include="../Attendance.Domain/Attendance.Domain.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../ServiceDefaults/ServiceDefaults.csproj" />
+  </ItemGroup>
 </Project>

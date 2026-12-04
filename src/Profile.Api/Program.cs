@@ -10,6 +10,7 @@ using Profile.Data.Repositories;
 using Profile.Data.Storage;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.AddServiceDefaults();
 
 // ── Authentication & authorization ───────────────────────────────────────────
 builder.Services.AddProfileSecurity(builder.Configuration);
@@ -69,6 +70,7 @@ builder.Services.AddSwaggerGen(options =>
 });
 
 var app = builder.Build();
+app.MapDefaultEndpoints();
 
 // Unhandled dependency failures (e.g. missing configuration found while resolving services) become a generic
 // 503; anything else a generic 500. Neither response includes exception details.
@@ -94,10 +96,6 @@ app.UseCors();
 app.UseAuthentication();
 app.UseAuthorization();
 
-app.MapGet("/health", () => TypedResults.Ok(new HealthResponse("Profile", "ok")))
-    .AllowAnonymous()
-    .WithName("GetProfileHealth")
-    .WithSummary("Reports host liveness without checking database or storage.");
 
 app.MapProfileEndpoints();
 
