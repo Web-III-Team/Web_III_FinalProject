@@ -214,6 +214,60 @@ The README and architecture diagram must reflect the new Aspire + container + Az
 
 ---
 
+---
+
+### M5-07 · Profile picture — dimension limit (issue #97)
+**Owner: Dylan**
+
+Peer review (McGillPortal) confirmed that `ProfileImageValidator` reads PNG/JPEG dimensions from
+the header but only rejects zero values. Files under 2 MB with arbitrarily large declared
+dimensions are accepted and stored.
+
+**What to do:**
+1. Add `MaxWidth` and `MaxHeight` (or a single `MaxDimension`) constant to `ProfileImageRules`
+2. Update `ProfileImageValidator.ReadPng` and `ReadJpeg` to reject images whose declared
+   dimensions exceed the limit — return a validation failure before writing to storage
+3. Update the threat model to document the dimension limit
+4. Add unit tests: image within limit → accepted; image over limit → rejected, profile unchanged
+5. Add integration tests covering both results
+6. Close issue #97 in the PR description
+
+**Acceptance criteria:**
+- Max dimension defined in `ProfileImageRules` and documented in threat model
+- Image within limit stores and returns correctly
+- Image over limit returns 4xx and leaves the profile picture unchanged
+- Unit + integration tests cover both paths
+
+---
+
+### M5-08 · Profile picture — upload rate limit (issue #98)
+**Owner: Jaden**
+
+Peer review confirmed no per-user upload rate limiter is registered in `Profile.Api`. An
+authenticated user can upload pictures at an unlimited rate.
+
+**What to do:**
+1. Document a bounded per-authenticated-user upload rate and window in `ProfileImageRules`
+   (e.g. 10 uploads per hour per user) and note multi-instance behavior limitations
+2. Register a rate limiter in `Profile.Api/Program.cs` using ASP.NET Core's built-in
+   `RateLimiterMiddleware` with a fixed/sliding window policy keyed on the user's `sub` claim
+3. Return `429 Too Many Requests` with a `Retry-After` header when the limit is exceeded
+4. Rejected attempts must leave the current profile picture unchanged
+5. Other users retain independent allowances; anonymous/cross-owner requests still get the
+   normal auth denial
+6. Add deterministic HTTP tests: allowed upload, rejection (429), unchanged state, window
+   recovery — no `Thread.Sleep` in tests
+7. Update threat model T14 and verification evidence
+8. Close issue #98 in the PR description
+
+**Acceptance criteria:**
+- Documented rate/window in `ProfileImageRules`
+- 429 + Retry-After returned when limit exceeded
+- Rejected upload leaves profile unchanged
+- Tests cover all required scenarios without sleeping
+
+---
+
 ## Suggested order of work
 
 ```
@@ -223,6 +277,9 @@ M5-01 (ServiceDefs) ──┘
                                                     │
 M5-05 (Config/Secrets) ─────────────────────────── ┘ (needed before deploy)
 M5-06 (README/Diagram) — can run in parallel, finish before PR
+
+M5-07 (Dimension limit)  ─┐  can be worked in parallel with
+M5-08 (Rate limit)        ─┘  Aspire work; must be merged before final PR
 ```
 
 M5-01 and M5-02 can be worked in parallel since they don't touch the same files.
@@ -250,5 +307,7 @@ Link each PR to its work item number (M5-01 through M5-06) in the PR description
 - [ ] `docs/configuration.md` — required secrets documented
 - [ ] Updated `README.md` with Aspire-first run instructions
 - [ ] Updated architecture diagram
+- [ ] Profile picture dimension limit implemented and tested (issue #97)
+- [ ] Profile picture upload rate limit implemented and tested (issue #98)
 - [ ] GitHub PR: `feature/milestone-5-aspire-azure` → integration branch
 - [ ] Presentation deck — `.pptx` submitted on Lea (covered separately)
