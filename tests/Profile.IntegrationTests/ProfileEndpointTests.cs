@@ -204,4 +204,51 @@ public sealed class ProfileEndpointTests(ProfileApiFactory factory) : IClassFixt
         var response = await SignedIn(Guid.NewGuid()).GetAsync("/profiles/not-a-guid");
         Assert.Equal(HttpStatusCode.NotFound, response.StatusCode);
     }
+
+    [Theory]
+    [InlineData("image/png")]
+    [InlineData("image/jpeg")]
+    public async Task PutPicture_MaximumDimensions_AreReturnedToAnotherOwnerClient(string contentType)
+    {
+        var user = Guid.NewGuid();
+        var limit = ProfileImageRules.MaxDimension;
+        var bytes = contentType == "image/png" ? TestImages.Png(limit, limit) : TestImages.Jpeg(limit, limit);
+        using var first = SignedIn(user);
+        using var second = SignedIn(user);
+        var put = await first.PutAsync(PictureRoute(user), ProfileRequests.Picture(bytes, contentType));
+        Assert.Equal(HttpStatusCode.OK, put.StatusCode);
+        var response = await second.GetAsync(PictureRoute(user));
+        Assert.Equal(HttpStatusCode.OK, response.StatusCode);
+        Assert.Equal(contentType, response.Content.Headers.ContentType!.MediaType);
+        Assert.Equal(bytes, await response.Content.ReadAsByteArrayAsync());
+    }
+
+    [Theory]
+    [InlineData("image/png", true)]
+    [InlineData("image/png", false)]
+    [InlineData("image/jpeg", true)]
+    [InlineData("image/jpeg", false)]
+    public async Task PutPicture_ExcessiveDimension_Returns400AndKeepsProfileObjectAndBytes(string contentType, bool overWidth)
+    {
+        var user = Guid.NewGuid();
+        using var client = SignedIn(user);
+        var original = TestImages.Png();
+        Assert.Equal(HttpStatusCode.OK, (await client.PutAsync(PictureRoute(user), ProfileRequests.Picture(original, "image/png"))).StatusCode);
+        var before = await client.GetFromJsonAsync<ProfileResponse>(ProfileRoute(user));
+        var oldKey = (await factory.Repository.GetAsync(user, CancellationToken.None))!.PictureObjectKey;
+        var keyCount = factory.Store.Keys.Count;
+        var width = overWidth ? ProfileImageRules.MaxDimension + 1 : 1;
+        var height = overWidth ? 1 : ProfileImageRules.MaxDimension + 1;
+        var invalid = contentType == "image/png" ? TestImages.Png(width, height) : TestImages.Jpeg(width, height);
+        var rejected = await client.PutAsync(PictureRoute(user), ProfileRequests.Picture(invalid, contentType));
+        Assert.Equal(HttpStatusCode.BadRequest, rejected.StatusCode);
+        var error = await rejected.Content.ReadFromJsonAsync<ApiErrorResponse>();
+        Assert.Equal("invalid_image", error!.Code);
+        Assert.Contains("2048 x 2048", error.Title);
+        Assert.Equal(before, await client.GetFromJsonAsync<ProfileResponse>(ProfileRoute(user)));
+        Assert.Equal(oldKey, (await factory.Repository.GetAsync(user, CancellationToken.None))!.PictureObjectKey);
+        Assert.Equal(keyCount, factory.Store.Keys.Count);
+        using var second = SignedIn(user);
+        Assert.Equal(original, await second.GetByteArrayAsync(PictureRoute(user)));
+    }
 }

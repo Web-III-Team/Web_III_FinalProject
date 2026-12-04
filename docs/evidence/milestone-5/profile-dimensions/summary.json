@@ -1,0 +1,99 @@
+{
+  "base": "e52659e",
+  "checkpoint": "M5-07 dimensions",
+  "passed": 781,
+  "failed": 0,
+  "skipped": 16,
+  "projects": [
+    {
+      "file": "dimensions_net10.0_20261204091116.trx",
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091117.trx",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091118.trx",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091121.trx",
+      "passed": 20,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091122.trx",
+      "passed": 38,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091123.trx",
+      "passed": 56,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091124.trx",
+      "passed": 45,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091125.trx",
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091126.trx",
+      "passed": 74,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091127.trx",
+      "passed": 75,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091128.trx",
+      "passed": 71,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "dimensions_net10.0_20261204091129.trx",
+      "passed": 36,
+      "failed": 0,
+      "skipped": 4
+    },
+    {
+      "file": "dimensions_net10.0_20261204091130.trx",
+      "passed": 163,
+      "failed": 0,
+      "skipped": 6
+    },
+    {
+      "file": "dimensions_net10.0_20261204091131.trx",
+      "passed": 110,
+      "failed": 0,
+      "skipped": 6
+    },
+    {
+      "file": "dimensions_net10.0_20261204091135.trx",
+      "passed": 64,
+      "failed": 0,
+      "skipped": 0
+    }
+  ]
+}
