@@ -51,3 +51,7 @@ pwsh -NoProfile -File scripts/verify-azure-health.ps1 `
 Fill in actual values and remove the example marker only for an actual deployment. All seven service names must be present exactly once. Set non-public services to ingress=internal with no baseUrl; do not make them public just to pass this script. Only standard HTTPS *.azurecontainerapps.io root URLs are supported by this verifier. Custom domains require a separately reviewed policy update. Output includes sourceRevision/time and separates passed/failed/skipped/unexecuted. A failed HTTP/body check throws (nonzero exit under pwsh -File); invalid inputs fail before network calls and produce no new result file. Never reuse an older result file as evidence for a failed invocation.
 
 The script tests public host health only. Internal health, private ingress isolation, sign-in, cross-service behavior, database readiness, persistent images, registry/resource inventory and teardown still need separate real operator evidence. Public 200 responses do not prove the whole deployment is ready or the protected journey works.
+
+## Publication
+
+PR #111: https://github.com/Web-III-Team/Web_III_FinalProject/pull/111 . Targets feature/milestone-5-aspire-azure, not merged; different-member review pending. Planning checkpoint c3042e2 and implementation checkpoint 3422e27 are retained. #106 remains open for actual Azure deployment/evidence.
