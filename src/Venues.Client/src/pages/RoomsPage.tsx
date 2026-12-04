@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { listRooms, type Room } from '../api/venuesApi';
+import { Loading } from '../components/Shell';
 
 export function RoomsPage() {
   const [rooms, setRooms] = useState<Room[]>([]);
@@ -10,56 +11,32 @@ export function RoomsPage() {
   useEffect(() => {
     listRooms()
       .then(setRooms)
-      .catch(e => setError(e.message))
+      .catch((e: Error) => setError(e.message))
       .finally(() => setLoading(false));
   }, []);
 
-  return (
-    <>
-      <div className="page-header">
-        <div>
-          <div className="page-title">Available rooms</div>
-          <div className="page-subtitle">Select a room to book it for your event.</div>
-        </div>
-        <Link to="/book" className="btn btn-primary">Book a room</Link>
-      </div>
+  return <section className="panel">
+    <div className="panel-header">
+      <div><h2>Rooms</h2><p>Every bookable space, with its building and capacity.</p></div>
+      <Link to="/book" className="button primary">Book a room</Link>
+    </div>
 
-      {error && <div className="alert alert-error">{error}</div>}
+    {error && <p className="notice error" role="alert">{error}</p>}
 
-      {loading ? (
-        <div className="loading"><div className="spinner" />Loading rooms…</div>
-      ) : rooms.length === 0 ? (
-        <div className="empty">No rooms are configured yet.</div>
-      ) : (
+    {loading ? <Loading label="Loading rooms…" />
+      : !error && rooms.length === 0 ? <div className="empty-state"><h2>No rooms yet</h2><p>No rooms have been set up. Check back soon.</p></div>
+      : rooms.length > 0 && <div className="table-wrap">
         <table className="data-table">
-          <thead>
-            <tr>
-              <th>Room name</th>
-              <th>Building</th>
-              <th>Capacity</th>
-              <th></th>
-            </tr>
-          </thead>
+          <thead><tr><th>Room</th><th className="hide-sm">Building</th><th>Capacity</th><th className="actions"><span className="sr-only">Book</span></th></tr></thead>
           <tbody>
-            {rooms.map(r => (
-              <tr key={r.id}>
-                <td style={{ fontWeight: 500 }}>{r.name}</td>
-                <td>{r.building}</td>
-                <td>{r.capacity} seats</td>
-                <td style={{ textAlign: 'right' }}>
-                  <Link
-                    to={`/book?roomId=${r.id}`}
-                    className="btn btn-ghost"
-                    style={{ padding: '0.3rem 0.75rem', fontSize: '0.8rem' }}
-                  >
-                    Book
-                  </Link>
-                </td>
-              </tr>
-            ))}
+            {rooms.map(room => <tr key={room.id}>
+              <td><strong>{room.name}</strong></td>
+              <td className="hide-sm">{room.building}</td>
+              <td>{room.capacity} seats</td>
+              <td className="actions"><Link to={`/book?roomId=${room.id}`} className="button secondary" aria-label={`Book ${room.name}`}>Book</Link></td>
+            </tr>)}
           </tbody>
         </table>
-      )}
-    </>
-  );
+      </div>}
+  </section>;
 }
