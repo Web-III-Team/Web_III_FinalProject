@@ -38,11 +38,16 @@ defaults. Keep Feedback's attendance verification enabled.
 Bootstrap each fresh local database with its service's schema. The Clubs,
 Events, Registration, and Attendance Data projects already contain EF Core
 migrations. Venues and Feedback have SQL schemas under `database/venues` and
-`database/feedback`. Profile's `database/profile/schema.sql` combines the
-metadata table with hosted roles and private bucket setup. Separate the
-PostgreSQL-compatible table setup from the hosted storage setup before wiring
-it into local bootstrap. A fresh-volume run must create the tables, and a
-repeat run must preserve records. The Registration and Attendance
+`database/feedback`, but those scripts also create policies for Supabase's
+`service_role`; their unguarded `CREATE POLICY` statements are not repeat-safe.
+Profile's `database/profile/schema.sql` additionally references hosted roles
+and `storage.buckets`. Do not run any of these three hosted setup scripts
+unchanged against a fresh stock PostgreSQL container. Provide a reviewed,
+idempotent local bootstrap for each service's owned tables and intended local
+role/permissions; keep hosted auth/storage provisioning separate. Do not remove
+or weaken production policy setup to make local startup pass. A fresh-volume
+run must create the tables, and a repeat run must preserve records and complete
+without duplicate-policy errors. The Registration and Attendance
 `auth-hook.sql` is for hosted auth, separate from their business migrations.
 
 ## Service-to-service HTTP
