@@ -1,0 +1,166 @@
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Clubs.IntegrationTests\bin\Debug\net10.0\Clubs.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Events.UnitTests\bin\Debug\net10.0\Events.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Events.IntegrationTests\bin\Debug\net10.0\Events.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.UnitTests\bin\Debug\net10.0\Profile.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.IntegrationTests\bin\Debug\net10.0\Profile.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Registration.UnitTests\bin\Debug\net10.0\Registration.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Venues.UnitTests\bin\Debug\net10.0\Venues.UnitTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091047.trx
+
+Passed!  - Failed:     0, Passed:    19, Skipped:     0, Total:    19, Duration: 204 ms - Clubs.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091048.trx
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 62 ms - Registration.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091049.trx
+
+Passed!  - Failed:     0, Passed:    20, Skipped:     0, Total:    20, Duration: 201 ms - Events.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091050.trx
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 71 ms - Attendance.UnitTests.dll (net10.0)
+[xUnit.net 00:00:01.94]     ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Development", path: "/health") [FAIL]
+[xUnit.net 00:00:02.44]     ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Production", path: "/health") [FAIL]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091051.trx
+
+Passed!  - Failed:     0, Passed:    50, Skipped:     0, Total:    50, Duration: 208 ms - Profile.UnitTests.dll (net10.0)
+  Failed ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Development", path: "/health") [1 s]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: MethodNotAllowed
+Actual:   InternalServerError
+  Stack Trace:
+     at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 31
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 32
+--- End of stack trace from previous location ---
+  Failed ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Production", path: "/health") [361 ms]
+  Error Message:
+   System.InvalidOperationException : Unable to find the required 'IAuthenticationService' service. Please add all the required services by calling 'IServiceCollection.AddAuthentication' in the application startup code.
+  Stack Trace:
+     at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.GetAuthenticationService(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.ChallengeAsync(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.<>c__DisplayClass0_0.<<HandleAsync>g__Handle|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.<>c__DisplayClass23_0.<<SendAsync>g__RunRequestAsync|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 31
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 32
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:02.84]     ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Production", path: "/alive") [FAIL]
+[xUnit.net 00:00:03.18]     ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Development", path: "/alive") [FAIL]
+  Failed ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Production", path: "/alive") [364 ms]
+  Error Message:
+   System.InvalidOperationException : Unable to find the required 'IAuthenticationService' service. Please add all the required services by calling 'IServiceCollection.AddAuthentication' in the application startup code.
+  Stack Trace:
+     at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.GetAuthenticationService(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.ChallengeAsync(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.<>c__DisplayClass0_0.<<HandleAsync>g__Handle|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.<>c__DisplayClass23_0.<<SendAsync>g__RunRequestAsync|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 31
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 32
+--- End of stack trace from previous location ---
+  Failed ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Development", path: "/alive") [203 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: MethodNotAllowed
+Actual:   InternalServerError
+  Stack Trace:
+     at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 31
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 32
+--- End of stack trace from previous location ---
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091052.trx
+
+Failed!  - Failed:     4, Passed:     1, Skipped:     0, Total:     5, Duration: 2 s - ServiceDefaults.Tests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091053.trx
+
+Passed!  - Failed:     0, Passed:     6, Skipped:     0, Total:     6, Duration: 3 s - Profile.E2ETests.dll (net10.0)
+[xUnit.net 00:00:06.95]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys [SKIP]
+[xUnit.net 00:00:06.95]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection [SKIP]
+[xUnit.net 00:00:06.96]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields [SKIP]
+[xUnit.net 00:00:06.96]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields [SKIP]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091054.trx
+
+Passed!  - Failed:     0, Passed:    36, Skipped:     4, Total:    40, Duration: 6 s - Feedback.Api.Tests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091055.trx
+
+Passed!  - Failed:     0, Passed:    38, Skipped:     0, Total:    38, Duration: 6 s - Feedback.ContractTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091056.trx
+
+Passed!  - Failed:     0, Passed:    74, Skipped:     0, Total:    74, Duration: 6 s - Venues.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091057.trx
+
+Passed!  - Failed:     0, Passed:    45, Skipped:     0, Total:    45, Duration: 6 s - Feedback.UnitTests.dll (net10.0)
+[xUnit.net 00:00:08.44]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_ConcurrentCanonicalDuplicates_OnlyOneInsertSucceeds [SKIP]
+[xUnit.net 00:00:08.44]     Clubs.IntegrationTests.PostgresClubRepositoryTests.StatusAndEligibility_FreshContext_PreserveInactiveMembershipAndIdempotence [SKIP]
+[xUnit.net 00:00:08.44]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_DuplicatePrimaryKey_IsNotMisreportedAsDuplicateName [SKIP]
+[xUnit.net 00:00:08.45]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_MissingLocalClub_ReturnsClubNotFound [SKIP]
+[xUnit.net 00:00:08.45]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Migration_ReapplyAndFreshContext_ReloadsPersistedClub [SKIP]
+[xUnit.net 00:00:08.45]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_ConcurrentAssignments_OnlyOneSucceeds [SKIP]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091058.trx
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_ConcurrentCanonicalDuplicates_OnlyOneInsertSucceeds [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.StatusAndEligibility_FreshContext_PreserveInactiveMembershipAndIdempotence [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_DuplicatePrimaryKey_IsNotMisreportedAsDuplicateName [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_MissingLocalClub_ReturnsClubNotFound [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Migration_ReapplyAndFreshContext_ReloadsPersistedClub [1 ms]
+
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_ConcurrentAssignments_OnlyOneSucceeds [1 ms]
+Passed!  - Failed:     0, Passed:    75, Skipped:     0, Total:    75, Duration: 6 s - Attendance.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091059.trx
+
+Passed!  - Failed:     0, Passed:    71, Skipped:     0, Total:    71, Duration: 6 s - Registration.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091100.trx
+
+Passed!  - Failed:     0, Passed:   110, Skipped:     6, Total:   116, Duration: 6 s - Clubs.IntegrationTests.dll (net10.0)
+[xUnit.net 00:00:13.90]     Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_ConcurrentExpectedVersion_OnlyOneWriteSucceeds [SKIP]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_ConcurrentExpectedVersion_OnlyOneWriteSucceeds [1 ms]
+[xUnit.net 00:00:13.91]     Events.IntegrationTests.PostgresEventRepositoryTests.Migrations_ReapplyAndFreshContext_ReloadsUtcDraft [SKIP]
+[xUnit.net 00:00:13.91]     Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_WrongOwnerOrPublishedState_DoesNotOverwrite [SKIP]
+[xUnit.net 00:00:13.91]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_PublicationAndCancellationRace_OnlyOneTransitionWins [SKIP]
+[xUnit.net 00:00:13.91]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_EditAndPublishRace_OnlyOneWriteWins [SKIP]
+[xUnit.net 00:00:13.91]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_GuardsRejectWrongOwnerAndStaleState_ValidCancellationPersists [SKIP]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Migrations_ReapplyAndFreshContext_ReloadsUtcDraft [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_WrongOwnerOrPublishedState_DoesNotOverwrite [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_PublicationAndCancellationRace_OnlyOneTransitionWins [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_EditAndPublishRace_OnlyOneWriteWins [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_GuardsRejectWrongOwnerAndStaleState_ValidCancellationPersists [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091102.trx
+
+Passed!  - Failed:     0, Passed:   163, Skipped:     6, Total:   169, Duration: 10 s - Events.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\final\m5-final_net10.0_20261204091121.trx
+
+Passed!  - Failed:     0, Passed:    58, Skipped:     0, Total:    58, Duration: 4 s - Profile.IntegrationTests.dll (net10.0)

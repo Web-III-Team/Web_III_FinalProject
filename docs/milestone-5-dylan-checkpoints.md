@@ -43,4 +43,14 @@ Official ServiceDefaults documentation: https://learn.microsoft.com/dotnet/aspir
 
 ## Results
 
-Pending implementation/validation; no check is passed by this planning record.
+M5-01 implemented in this branch; build 0 warnings/errors, final suite 776 passed / 0 failed / 16 PostgreSQL skips. Shared probes add 7 cases. Standalone check results are in docs/evidence/milestone-5/service-defaults/standalone/results.json. Earlier compatibility regressions and the probe-fixture correction were fixed before the final full run; see evidence README. Different-member review/merge pending.
+
+M5-07 implemented and validated separately on codex/m5-profile-dimensions to keep reviews independent: full suite 781 passed / 0 failed / 16 skips, including 12 new PNG/JPEG boundary/preservation cases. Its own PR/commit evidence is separate; these two totals are not a claim of a combined-tip run.
+
+M5-04 remains blocked by AppHost/configuration/tooling and deployment-context/location prerequisites. See docs/milestone-5-azure-readiness.md. No cloud output or screenshots fabricated. The presentation/deployed demo and Azure DevOps/GitHub acceptance gates remain team work.
+
+## Diff review disposition
+
+Fixed during validation: initial shared health registration changed GET-only behavior and Swagger discovery; replaced it with GET routes backed by HealthCheckService, retaining anonymous metadata and the original JSON. Fixed: separated method-only test assertions from a fallback-auth fixture without an authentication handler. Fixed in operator script: use configured localhost host instead of weakening AllowedHosts. Deferred: real OTLP collector export, AppHost/logical service discovery journey, dependency readiness and Azure rollout require #105/#107/#106 and were not certified here. Final diff inspected for layer boundaries, duplicate routes, retry side effects and secret exposure; independent teammate review is still required.
+
+Verified standalone Development checks: 14/14 (health and alive on seven independently started services). All test processes stopped. A self-check success does not establish database connectivity or application readiness.

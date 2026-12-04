@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="a302c8e1-cf96-444f-bf5e-08fa6383adf1" name="dylan@MSI 2026-12-04 09:12:20" runUser="MSI\dylan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-04T09:12:20.8751689-05:00" queuing="2026-12-04T09:12:20.8751695-05:00" start="2026-12-04T09:12:18.2928256-05:00" finish="2026-12-04T09:12:21.2129157-05:00" />
+  <TestSettings name="default" id="3f32092e-55a8-440a-a77c-24f853011835">
+    <Deployment runDeploymentRoot="dylan_MSI_2026-12-04_09_12_20" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="123ce8d8-2145-4da0-b69a-360c7fd92118" testId="b4342757-e51c-856b-6fc4-c3dffc0b0dd3" testName="ServiceDefaults.Tests.ProbeTests.ReadinessFailure_DoesNotLeakDetails_AndLivenessRemainsHealthy" computerName="MSI" duration="00:00:00.0429960" startTime="2026-12-04T09:12:21.0148793-05:00" endTime="2026-12-04T09:12:21.0581764-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="123ce8d8-2145-4da0-b69a-360c7fd92118" />
+    <UnitTestResult executionId="7891c47d-f7b9-4941-b695-8e0d2c115fc9" testId="a488a84f-8021-d2b1-417e-b31a5377282a" testName="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Production&quot;, path: &quot;/health&quot;)" computerName="MSI" duration="00:00:00.1140662" startTime="2026-12-04T09:12:20.6185024-05:00" endTime="2026-12-04T09:12:20.7100251-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7891c47d-f7b9-4941-b695-8e0d2c115fc9" />
+    <UnitTestResult executionId="85ae0b94-8745-4f98-a143-db74c2c2afd3" testId="ee84cafb-0f84-9532-652b-907329d91819" testName="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Development&quot;, path: &quot;/health&quot;)" computerName="MSI" duration="00:00:00.7054672" startTime="2026-12-04T09:12:19.8635234-05:00" endTime="2026-12-04T09:12:20.5933734-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="85ae0b94-8745-4f98-a143-db74c2c2afd3" />
+    <UnitTestResult executionId="c3e3700e-5da4-4d33-ad64-79b57c438fdf" testId="f4800b21-b6f5-105a-0487-99efb666b542" testName="ServiceDefaults.Tests.ProbeTests.Probes_WithoutFallbackPolicy_AreGetOnly(path: &quot;/health&quot;)" computerName="MSI" duration="00:00:00.0266413" startTime="2026-12-04T09:12:20.9568053-05:00" endTime="2026-12-04T09:12:20.9894909-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c3e3700e-5da4-4d33-ad64-79b57c438fdf" />
+    <UnitTestResult executionId="f2581568-0f9a-492d-ae4d-6dba70aa2917" testId="a0c426f4-3c55-592f-9714-2ba85fc4657a" testName="ServiceDefaults.Tests.ProbeTests.Probes_WithoutFallbackPolicy_AreGetOnly(path: &quot;/alive&quot;)" computerName="MSI" duration="00:00:00.0233384" startTime="2026-12-04T09:12:20.9899222-05:00" endTime="2026-12-04T09:12:21.0141700-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f2581568-0f9a-492d-ae4d-6dba70aa2917" />
+    <UnitTestResult executionId="2b457b99-e5b6-42bb-87cd-ec62c9e64f93" testId="67f323df-c626-544e-a393-ffb70f4a8664" testName="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Production&quot;, path: &quot;/alive&quot;)" computerName="MSI" duration="00:00:00.0750936" startTime="2026-12-04T09:12:20.8077826-05:00" endTime="2026-12-04T09:12:20.8080607-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2b457b99-e5b6-42bb-87cd-ec62c9e64f93" />
+    <UnitTestResult executionId="49b32535-80ba-4be5-ae5b-07c6858879df" testId="7f5a23d2-1e67-9415-4e72-a2c6897aa4e9" testName="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Development&quot;, path: &quot;/alive&quot;)" computerName="MSI" duration="00:00:00.1318274" startTime="2026-12-04T09:12:20.8085389-05:00" endTime="2026-12-04T09:12:20.9525486-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="49b32535-80ba-4be5-ae5b-07c6858879df" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Production&quot;, path: &quot;/health&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="a488a84f-8021-d2b1-417e-b31a5377282a">
+      <Execution id="7891c47d-f7b9-4941-b695-8e0d2c115fc9" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus" />
+    </UnitTest>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.Probes_WithoutFallbackPolicy_AreGetOnly(path: &quot;/alive&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="a0c426f4-3c55-592f-9714-2ba85fc4657a">
+      <Execution id="f2581568-0f9a-492d-ae4d-6dba70aa2917" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="Probes_WithoutFallbackPolicy_AreGetOnly" />
+    </UnitTest>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Development&quot;, path: &quot;/alive&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="7f5a23d2-1e67-9415-4e72-a2c6897aa4e9">
+      <Execution id="49b32535-80ba-4be5-ae5b-07c6858879df" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus" />
+    </UnitTest>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.ReadinessFailure_DoesNotLeakDetails_AndLivenessRemainsHealthy" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="b4342757-e51c-856b-6fc4-c3dffc0b0dd3">
+      <Execution id="123ce8d8-2145-4da0-b69a-360c7fd92118" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="ReadinessFailure_DoesNotLeakDetails_AndLivenessRemainsHealthy" />
+    </UnitTest>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Development&quot;, path: &quot;/health&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="ee84cafb-0f84-9532-652b-907329d91819">
+      <Execution id="85ae0b94-8745-4f98-a143-db74c2c2afd3" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus" />
+    </UnitTest>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Production&quot;, path: &quot;/alive&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="67f323df-c626-544e-a393-ffb70f4a8664">
+      <Execution id="2b457b99-e5b6-42bb-87cd-ec62c9e64f93" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus" />
+    </UnitTest>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.Probes_WithoutFallbackPolicy_AreGetOnly(path: &quot;/health&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="f4800b21-b6f5-105a-0487-99efb666b542">
+      <Execution id="c3e3700e-5da4-4d33-ad64-79b57c438fdf" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="Probes_WithoutFallbackPolicy_AreGetOnly" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="b4342757-e51c-856b-6fc4-c3dffc0b0dd3" executionId="123ce8d8-2145-4da0-b69a-360c7fd92118" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a488a84f-8021-d2b1-417e-b31a5377282a" executionId="7891c47d-f7b9-4941-b695-8e0d2c115fc9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ee84cafb-0f84-9532-652b-907329d91819" executionId="85ae0b94-8745-4f98-a143-db74c2c2afd3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f4800b21-b6f5-105a-0487-99efb666b542" executionId="c3e3700e-5da4-4d33-ad64-79b57c438fdf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a0c426f4-3c55-592f-9714-2ba85fc4657a" executionId="f2581568-0f9a-492d-ae4d-6dba70aa2917" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="67f323df-c626-544e-a393-ffb70f4a8664" executionId="2b457b99-e5b6-42bb-87cd-ec62c9e64f93" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f5a23d2-1e67-9415-4e72-a2c6897aa4e9" executionId="49b32535-80ba-4be5-ae5b-07c6858879df" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="7" executed="7" passed="7" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:00.24]   Discovering: ServiceDefaults.Tests&#xD;
+[xUnit.net 00:00:00.41]   Discovered:  ServiceDefaults.Tests&#xD;
+[xUnit.net 00:00:00.46]   Starting:    ServiceDefaults.Tests&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/health - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/health - 200 - application/json;+charset=utf-8 146.4775ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/health - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/health - 200 - application/json;+charset=utf-8 18.3073ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/alive - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/alive - 200 - application/json;+charset=utf-8 39.0461ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/alive - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/alive - 200 - application/json;+charset=utf-8 24.3268ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/health - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint '405 HTTP Method Not Supported'&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint '405 HTTP Method Not Supported'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/health - 405 - - 8.7268ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/alive - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint '405 HTTP Method Not Supported'&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint '405 HTTP Method Not Supported'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/alive - 405 - - 3.5526ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/health - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /health'&#xD;
+fail: Microsoft.Extensions.Diagnostics.HealthChecks.DefaultHealthCheckService[103]&#xD;
+      Health check private-dependency with status Unhealthy completed after 0.2154ms with message 'sensitive diagnostic'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 503.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/health - 503 - application/json;+charset=utf-8 23.5601ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/alive - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/alive - 200 - application/json;+charset=utf-8 2.0698ms&#xD;
+[xUnit.net 00:00:01.73]   Finished:    ServiceDefaults.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

@@ -12,4 +12,7 @@
     <ProjectReference Include="../Registration.Data/Registration.Data.csproj" />
     <ProjectReference Include="../Registration.Domain/Registration.Domain.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../ServiceDefaults/ServiceDefaults.csproj" />
+  </ItemGroup>
 </Project>

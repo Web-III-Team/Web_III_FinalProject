@@ -1,0 +1,11 @@
+# M5-01 ServiceDefaults evidence
+
+2026-12-04. Base e52659e, branch codex/m5-dylan-foundation. Aspire.ProjectTemplates@17.0.0, .NET 10.0.400. Shared project package versions are pinned in ServiceDefaults.csproj.
+
+Final commands: dotnet build ClubEvents.slnx --verbosity minimal; dotnet test ClubEvents.slnx --verbosity minimal --logger "trx;LogFilePrefix=m5-verified" --results-directory docs/evidence/milestone-5/service-defaults/verified . Build 0 warnings/errors. Verified TRX outcomes: 776 passed, 0 failed, 16 PostgreSQL skips, 16 suites. Seven shared-probe cases test anonymous Production/Development health and liveness, GET-only behavior without fallback, and readiness-failure sanitization with healthy liveness. Existing endpoint/auth/HTTP contracts remain tested.
+
+Earlier runs are retained as diagnostic history: initial replacement accepted POST and omitted health from Swagger (four existing failures); corrected to shared MapGet-backed health service checks. A new test fixture then incorrectly expected 405 from an unmatched route under fallback auth without an authentication handler; separated that method-contract check from anonymous GET/fallback tests. No existing assertion was removed. Final run supersedes those failures; historical failed logs are not counted as final passes.
+
+Standalone command: ./scripts/verify-standalone-health.ps1 . It starts/stops only its own dotnet run processes on isolated localhost ports. The initial script used 127.0.0.1 and Registration's host allowlist correctly rejected it; script corrected to localhost without weakening AllowedHosts. See standalone/results.json for actual final checks. These are host self-checks, not database/provider readiness or a dashboard/Azure run. Production-safe minimal routes are also tested in TestServer.
+
+Runtime changes are the ServiceDefaults reference/setup and shared health routes. Existing JSON service/status and Swagger presence preserved. Retry remains disabled to preserve single-attempt contracts; circuit-breaker/timeouts and discovery registration remain. AppHost/logical-URI wiring belongs to #105. No live provider, database/TLS, Aspire dashboard or Azure deployment check was executed; 16 database skips remain explicit. No source outside the seven APIs/shared infrastructure/test project changed.

@@ -17,6 +17,7 @@ public partial class Program
     public static void Main(string[] args)
     {
         var builder = WebApplication.CreateBuilder(args);
+        builder.AddServiceDefaults();
         builder.Services.AddApiSecurity();
         builder.Services.AddScoped<IClubRepository>(services =>
         {
@@ -70,6 +71,7 @@ public partial class Program
         });
 
         var app = builder.Build();
+        app.MapDefaultEndpoints();
         app.UseAuthentication();
         app.UseAuthorization();
         if (app.Environment.IsDevelopment())
@@ -79,10 +81,6 @@ public partial class Program
                 options.SwaggerEndpoint("/swagger/v1/swagger.json", "Clubs API v1"));
         }
 
-        app.MapGet("/health", () => TypedResults.Ok(new HealthResponse("Clubs", "ok")))
-            .AllowAnonymous()
-            .WithName("GetClubsHealth")
-            .WithSummary("Reports host liveness without checking database or dependency readiness.");
 
         // All service operations explicitly declare their public/protected classification.
         // Both policies require a nonblank validated sub before either handler executes.

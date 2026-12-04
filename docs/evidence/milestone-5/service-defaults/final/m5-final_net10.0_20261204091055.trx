@@ -1,0 +1,366 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="0bf7bd1a-40cb-49f0-98f2-bd66bcac4f5b" name="dylan@MSI 2026-12-04 09:10:49" runUser="MSI\dylan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-04T09:10:49.0975047-05:00" queuing="2026-12-04T09:10:49.0975053-05:00" start="2026-12-04T09:10:44.9470851-05:00" finish="2026-12-04T09:10:55.0685371-05:00" />
+  <TestSettings name="default" id="b02da3de-287a-45a8-889b-acd4e445750f">
+    <Deployment runDeploymentRoot="dylan_MSI_2026-12-04_09_10_49" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="40472aad-6f19-4c97-b75f-c8775cb383ad" testId="7e98456b-c650-36ea-5bb4-8adc3df91a45" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;{}&quot;)" computerName="MSI" duration="00:00:00.0000887" startTime="2026-12-04T09:10:49.1113846-05:00" endTime="2026-12-04T09:10:49.1115557-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="40472aad-6f19-4c97-b75f-c8775cb383ad" />
+    <UnitTestResult executionId="f174a0ba-356b-40ac-b9d3-2e30ebc1f3d1" testId="d2b00308-6aaa-d680-d2e6-229531f03445" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderOtherStatus_IsUnavailable(status: ServiceUnavailable)" computerName="MSI" duration="00:00:00.0000503" startTime="2026-12-04T09:10:49.0717082-05:00" endTime="2026-12-04T09:10:49.0718819-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f174a0ba-356b-40ac-b9d3-2e30ebc1f3d1" />
+    <UnitTestResult executionId="df174102-8b20-48b1-97b1-a954898af7f8" testId="02fb02c4-2a4d-67ad-4f3c-6759ff9a234b" testName="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: &quot;&quot;)" computerName="MSI" duration="00:00:00.0451754" startTime="2026-12-04T09:10:48.8334195-05:00" endTime="2026-12-04T09:10:48.8772528-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="df174102-8b20-48b1-97b1-a954898af7f8" />
+    <UnitTestResult executionId="d1bb5885-216f-4d3e-9877-24c05113ade0" testId="756040bf-2750-d8a1-60da-26df24a67ac6" testName="Feedback.ContractTests.AttendanceVerifierContractTests.PlainHttpToNonLoopbackHost_IsUnavailableEvenInTesting" computerName="MSI" duration="00:00:00.0006409" startTime="2026-12-04T09:10:49.0979583-05:00" endTime="2026-12-04T09:10:49.0981531-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d1bb5885-216f-4d3e-9877-24c05113ade0" />
+    <UnitTestResult executionId="817b18a8-7eb3-42ad-949c-8a742a990cdc" testId="67361d8b-7058-bfb2-c0cc-893cf2e6624b" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;not json&quot;)" computerName="MSI" duration="00:00:00.0006854" startTime="2026-12-04T09:10:49.5088231-05:00" endTime="2026-12-04T09:10:49.5089995-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="817b18a8-7eb3-42ad-949c-8a742a990cdc" />
+    <UnitTestResult executionId="b87f0203-5299-4bf9-9e28-d60a5673567f" testId="64b93037-548f-fafe-03f5-9ca2f25366cf" testName="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_AttendanceConfirmsCallersRecord_Returns201AndForwardsToken" computerName="MSI" duration="00:00:00.1472951" startTime="2026-12-04T09:10:53.3487740-05:00" endTime="2026-12-04T09:10:53.6442057-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b87f0203-5299-4bf9-9e28-d60a5673567f" />
+    <UnitTestResult executionId="488fb21c-60bf-43ed-9b47-ed35a6aed2fc" testId="fec48164-c9a7-a8a1-e81c-b1bab2f5ad30" testName="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: &quot;https://user:pass@attendance.example/&quot;)" computerName="MSI" duration="00:00:00.0000413" startTime="2026-12-04T09:10:48.9254726-05:00" endTime="2026-12-04T09:10:48.9256546-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="488fb21c-60bf-43ed-9b47-ed35a6aed2fc" />
+    <UnitTestResult executionId="90a8a11a-4ed5-4998-a191-319b22f3039e" testId="4826f516-7f93-8182-184e-8c131e6e0edb" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;{\&quot;id\&quot;:\&quot;a1a1a1a1-0000-4000-8000-000000000001\&quot;,\&quot;···)" computerName="MSI" duration="00:00:00.0005109" startTime="2026-12-04T09:10:49.1109088-05:00" endTime="2026-12-04T09:10:49.1110788-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="90a8a11a-4ed5-4998-a191-319b22f3039e" />
+    <UnitTestResult executionId="48aab32e-3775-41e9-bc20-7f0e4cffe8d1" testId="c02469cf-dbf2-db70-09aa-675789d4cf92" testName="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_SomeoneElsesAttendanceRecord_Returns400AttendanceNotFound" computerName="MSI" duration="00:00:00.6282180" startTime="2026-12-04T09:10:52.6249300-05:00" endTime="2026-12-04T09:10:53.3481404-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="48aab32e-3775-41e9-bc20-7f0e4cffe8d1" />
+    <UnitTestResult executionId="454e86d1-decd-4e3c-95d9-b9b7cb709426" testId="9305a95e-35da-b97d-98f4-7db7c6d93870" testName="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: null)" computerName="MSI" duration="00:00:00.0001088" startTime="2026-12-04T09:10:48.9088887-05:00" endTime="2026-12-04T09:10:48.9090628-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="454e86d1-decd-4e3c-95d9-b9b7cb709426" />
+    <UnitTestResult executionId="ae58b474-03b7-4482-bc67-4fe1eb96e5f8" testId="c5a39e31-2b76-8f64-bd5d-0cb154e8ae13" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderOtherStatus_IsUnavailable(status: InternalServerError)" computerName="MSI" duration="00:00:00.0000335" startTime="2026-12-04T09:10:49.0722151-05:00" endTime="2026-12-04T09:10:49.0724137-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ae58b474-03b7-4482-bc67-4fe1eb96e5f8" />
+    <UnitTestResult executionId="aedd26ab-1872-493c-8c8b-aa2d7664749f" testId="9e407862-4774-4a2e-1585-bcb1e326ce92" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderRecord_DifferentStudent_IsMismatch" computerName="MSI" duration="00:00:00.0008618" startTime="2026-12-04T09:10:49.0992293-05:00" endTime="2026-12-04T09:10:49.0996610-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aedd26ab-1872-493c-8c8b-aa2d7664749f" />
+    <UnitTestResult executionId="95ff5da5-1799-4507-b126-d9695612917f" testId="7d8d6180-e2b4-bc68-583e-ce3c6d5b2bc1" testName="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_AttendanceDown_Returns503WithoutLeakingDetails" computerName="MSI" duration="00:00:00.3800783" startTime="2026-12-04T09:10:53.9721496-05:00" endTime="2026-12-04T09:10:54.4303116-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="95ff5da5-1799-4507-b126-d9695612917f" />
+    <UnitTestResult executionId="ac05d0d3-933b-4368-8339-30ca54840680" testId="cb40c31c-60c6-a386-6ee9-de3026a2ff81" testName="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_AttendanceRefusesCaller_Returns403" computerName="MSI" duration="00:00:00.4427862" startTime="2026-12-04T09:10:52.1013078-05:00" endTime="2026-12-04T09:10:52.6243470-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ac05d0d3-933b-4368-8339-30ca54840680" />
+    <UnitTestResult executionId="54cec6ab-cba7-4fe4-bc48-e8d854796cc0" testId="d8eeb527-fd16-e464-0901-a32bea5b1ef7" testName="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_AttendanceReturnsGarbage_Returns503AndStoresNothing" computerName="MSI" duration="00:00:00.2582999" startTime="2026-12-04T09:10:53.6449405-05:00" endTime="2026-12-04T09:10:53.9715153-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="54cec6ab-cba7-4fe4-bc48-e8d854796cc0" />
+    <UnitTestResult executionId="23b4e755-dca5-4202-8760-1e8281797aa1" testId="9c58d1c3-200e-8628-1f49-18d671af2871" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;{\&quot;id\&quot;:\&quot;a1a1a1a1-0000-4000-8000-000000000001\&quot;,\&quot;···)" computerName="MSI" duration="00:00:00.3980543" startTime="2026-12-04T09:10:49.1118926-05:00" endTime="2026-12-04T09:10:49.5082956-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="23b4e755-dca5-4202-8760-1e8281797aa1" />
+    <UnitTestResult executionId="d8bfea4d-5824-46e3-913a-1901ab23f4f2" testId="c4e8d9fe-0dab-71d6-2b0e-704b1b84bcec" testName="Feedback.ContractTests.AttendanceVerifierContractTests.Provider401Or403_IsForbidden(status: Unauthorized)" computerName="MSI" duration="00:00:00.0009949" startTime="2026-12-04T09:10:49.5183730-05:00" endTime="2026-12-04T09:10:49.5187946-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d8bfea4d-5824-46e3-913a-1901ab23f4f2" />
+    <UnitTestResult executionId="7e5a7d5f-40e8-4506-94c4-1112caac08ed" testId="ae96c9c5-1bf9-707c-a1c0-f89963f6f3c8" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderOtherStatus_IsUnavailable(status: Found)" computerName="MSI" duration="00:00:00.0001568" startTime="2026-12-04T09:10:49.0708630-05:00" endTime="2026-12-04T09:10:49.0710805-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7e5a7d5f-40e8-4506-94c4-1112caac08ed" />
+    <UnitTestResult executionId="805d41ac-1f2d-4f74-988d-8df2a0dc73d3" testId="3af215ee-cb67-4d46-1e2c-c8b437301f81" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderRecord_MatchingEventAndStudent_IsVerified" computerName="MSI" duration="00:00:00.0030495" startTime="2026-12-04T09:10:49.1096504-05:00" endTime="2026-12-04T09:10:49.1098775-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="805d41ac-1f2d-4f74-988d-8df2a0dc73d3" />
+    <UnitTestResult executionId="ff9a3fea-4823-43a9-9441-5bdd37ff055e" testId="c00f0a1e-b934-fa95-57dd-49aa16f10fff" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;[]&quot;)" computerName="MSI" duration="00:00:00.0004929" startTime="2026-12-04T09:10:49.5093797-05:00" endTime="2026-12-04T09:10:49.5095577-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ff9a3fea-4823-43a9-9441-5bdd37ff055e" />
+    <UnitTestResult executionId="dedb8dc7-ff63-49c7-8c9a-87df93c01891" testId="165b701b-6e6d-d6d3-614e-f1d2302de89e" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderRecord_DifferentAttendanceId_IsUnavailable" computerName="MSI" duration="00:00:00.0025736" startTime="2026-12-04T09:10:49.1019872-05:00" endTime="2026-12-04T09:10:49.1044153-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dedb8dc7-ff63-49c7-8c9a-87df93c01891" />
+    <UnitTestResult executionId="dd198c95-11a7-4805-80ab-f49937dc29a8" testId="8ef9cd75-a3b8-652c-479b-2937c6ca809e" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderDown_IsUnavailable" computerName="MSI" duration="00:00:00.0012274" startTime="2026-12-04T09:10:50.0939665-05:00" endTime="2026-12-04T09:10:50.0947775-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dd198c95-11a7-4805-80ab-f49937dc29a8" />
+    <UnitTestResult executionId="d86e7924-3688-4742-b1ed-67b09ff7862d" testId="55a8e5c2-63a4-3695-1ecd-37b247b3ed65" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderRecord_DifferentEvent_IsMismatch" computerName="MSI" duration="00:00:00.0014533" startTime="2026-12-04T09:10:49.1001570-05:00" endTime="2026-12-04T09:10:49.1012733-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d86e7924-3688-4742-b1ed-67b09ff7862d" />
+    <UnitTestResult executionId="2a2e88e2-af99-4a08-994e-b498962e43db" testId="6463ddc1-c847-7134-5ab0-1ef223af2174" testName="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_AttendanceRecordMissing_Returns400" computerName="MSI" duration="00:00:03.2651961" startTime="2026-12-04T09:10:48.8414688-05:00" endTime="2026-12-04T09:10:52.0978812-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2a2e88e2-af99-4a08-994e-b498962e43db" />
+    <UnitTestResult executionId="8861b00f-fb65-4528-9da4-5f2b5d0c0c95" testId="05cc4c8f-46ee-2eff-7176-18371796e353" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderOtherStatus_IsUnavailable(status: BadRequest)" computerName="MSI" duration="00:00:00.0010768" startTime="2026-12-04T09:10:49.0545568-05:00" endTime="2026-12-04T09:10:49.0553390-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8861b00f-fb65-4528-9da4-5f2b5d0c0c95" />
+    <UnitTestResult executionId="43093006-2440-4def-b8dc-3e36cd68bdf4" testId="663b343a-aad0-5ea7-4b7e-f978890310f7" testName="Feedback.ContractTests.AttendanceVerifierContractTests.Provider404_IsNotFound" computerName="MSI" duration="00:00:00.0006462" startTime="2026-12-04T09:10:49.0986112-05:00" endTime="2026-12-04T09:10:49.0987874-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="43093006-2440-4def-b8dc-3e36cd68bdf4" />
+    <UnitTestResult executionId="fe620179-6978-4085-b900-4cddfe3568e2" testId="8a601bd6-ac73-8a14-eac0-e6853a745376" testName="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: &quot;ftp://localhost/&quot;)" computerName="MSI" duration="00:00:00.0005806" startTime="2026-12-04T09:10:48.9093858-05:00" endTime="2026-12-04T09:10:48.9095498-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fe620179-6978-4085-b900-4cddfe3568e2" />
+    <UnitTestResult executionId="91588626-4e07-4c69-8987-5736e8af04b6" testId="ad053f2c-dd2f-a129-d5a0-e3374ab8ce23" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderOtherStatus_IsUnavailable(status: BadGateway)" computerName="MSI" duration="00:00:00.2824603" startTime="2026-12-04T09:10:48.9282009-05:00" endTime="2026-12-04T09:10:49.0540312-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="91588626-4e07-4c69-8987-5736e8af04b6" />
+    <UnitTestResult executionId="32fc8972-5383-4df6-b452-15c1c1755f1c" testId="e5c48438-67f7-d508-19f3-559f56e78ae4" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderTimesOut_IsUnavailable" computerName="MSI" duration="00:00:00.5121199" startTime="2026-12-04T09:10:49.5224142-05:00" endTime="2026-12-04T09:10:50.0898813-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="32fc8972-5383-4df6-b452-15c1c1755f1c" />
+    <UnitTestResult executionId="735b6429-63ba-4432-b40a-b0b7f11ff6d2" testId="99beba07-d993-a203-0f49-e374dc4f8a36" testName="Feedback.ContractTests.AttendanceVerifierContractTests.Request_CallsAttendanceRouteWithCallersBearerToken" computerName="MSI" duration="00:00:00.0079111" startTime="2026-12-04T09:10:49.5100361-05:00" endTime="2026-12-04T09:10:49.5177074-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="735b6429-63ba-4432-b40a-b0b7f11ff6d2" />
+    <UnitTestResult executionId="c6e224f0-e4d5-42ba-8733-fe8983389f1d" testId="02d50599-9a25-6767-f934-7016bb93d776" testName="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: &quot;not a url&quot;)" computerName="MSI" duration="00:00:00.0010158" startTime="2026-12-04T09:10:48.9072371-05:00" endTime="2026-12-04T09:10:48.9074893-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c6e224f0-e4d5-42ba-8733-fe8983389f1d" />
+    <UnitTestResult executionId="9f000042-4c60-4094-b647-aa043772a9b1" testId="23aae54a-41c1-772e-681b-c2b1cbf100b9" testName="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: &quot;https://attendance.example/?x=1&quot;)" computerName="MSI" duration="00:00:00.0001041" startTime="2026-12-04T09:10:48.9098655-05:00" endTime="2026-12-04T09:10:48.9249873-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9f000042-4c60-4094-b647-aa043772a9b1" />
+    <UnitTestResult executionId="565b6083-0ad6-4090-a020-48603252758d" testId="9f2fde51-97ec-4733-b928-844aaf0c8305" testName="Feedback.ContractTests.AttendanceVerifierContractTests.HttpsOutsideDevelopment_IsAllowed" computerName="MSI" duration="00:00:00.0414041" startTime="2026-12-04T09:10:49.0729607-05:00" endTime="2026-12-04T09:10:49.0972874-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="565b6083-0ad6-4090-a020-48603252758d" />
+    <UnitTestResult executionId="eaf2d013-6e25-4b49-981a-7802d5c3160f" testId="9cc47b59-f5f6-fe9b-4ba7-a7d998f00031" testName="Feedback.ContractTests.AttendanceVerifierContractTests.MissingCallerToken_IsForbiddenWithoutCalling" computerName="MSI" duration="00:00:00.0011772" startTime="2026-12-04T09:10:50.0922679-05:00" endTime="2026-12-04T09:10:50.0933884-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eaf2d013-6e25-4b49-981a-7802d5c3160f" />
+    <UnitTestResult executionId="383e297d-9d26-470f-8c92-91185aebbcc0" testId="f94a76ee-2ce6-0d01-dfe8-98bf01af016c" testName="Feedback.ContractTests.AttendanceVerifierContractTests.Provider401Or403_IsForbidden(status: Forbidden)" computerName="MSI" duration="00:00:00.0006782" startTime="2026-12-04T09:10:49.5211800-05:00" endTime="2026-12-04T09:10:49.5213800-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="383e297d-9d26-470f-8c92-91185aebbcc0" />
+    <UnitTestResult executionId="d1a06cfe-a6fa-4f69-9191-58689c2902f0" testId="e206dbf5-5f28-efda-0a09-9a15dc83e0ee" testName="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;null&quot;)" computerName="MSI" duration="00:00:00.0016080" startTime="2026-12-04T09:10:49.1104156-05:00" endTime="2026-12-04T09:10:49.1105875-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d1a06cfe-a6fa-4f69-9191-58689c2902f0" />
+    <UnitTestResult executionId="d73515fa-fa85-4b3a-82be-408d0e534a52" testId="aac96403-e72c-71ad-793c-57b8642654ae" testName="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_NonMemberRole_Returns403WithoutVerifyingAttendanceOrStoringFeedback" computerName="MSI" duration="00:00:00.3514377" startTime="2026-12-04T09:10:54.4337983-05:00" endTime="2026-12-04T09:10:54.8245560-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d73515fa-fa85-4b3a-82be-408d0e534a52" />
+    <UnitTestResult executionId="417c335e-5ff6-4fd7-9ee0-263c80df8223" testId="42a4b62e-2182-6abe-5a69-0ec9e4076ade" testName="Feedback.ContractTests.AttendanceVerifierContractTests.PlainHttpOutsideDevelopment_IsUnavailableWithoutCalling" computerName="MSI" duration="00:00:00.0007790" startTime="2026-12-04T09:10:49.5218392-05:00" endTime="2026-12-04T09:10:49.5220070-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="417c335e-5ff6-4fd7-9ee0-263c80df8223" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;not json&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="67361d8b-7058-bfb2-c0cc-893cf2e6624b">
+      <Execution id="817b18a8-7eb3-42ad-949c-8a742a990cdc" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderInvalidBody_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.HttpsOutsideDevelopment_IsAllowed" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="9f2fde51-97ec-4733-b928-844aaf0c8305">
+      <Execution id="565b6083-0ad6-4090-a020-48603252758d" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="HttpsOutsideDevelopment_IsAllowed" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.PlainHttpToNonLoopbackHost_IsUnavailableEvenInTesting" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="756040bf-2750-d8a1-60da-26df24a67ac6">
+      <Execution id="d1bb5885-216f-4d3e-9877-24c05113ade0" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="PlainHttpToNonLoopbackHost_IsUnavailableEvenInTesting" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.Provider404_IsNotFound" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="663b343a-aad0-5ea7-4b7e-f978890310f7">
+      <Execution id="43093006-2440-4def-b8dc-3e36cd68bdf4" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="Provider404_IsNotFound" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderOtherStatus_IsUnavailable(status: BadGateway)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="ad053f2c-dd2f-a129-d5a0-e3374ab8ce23">
+      <Execution id="91588626-4e07-4c69-8987-5736e8af04b6" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderOtherStatus_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.Request_CallsAttendanceRouteWithCallersBearerToken" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="99beba07-d993-a203-0f49-e374dc4f8a36">
+      <Execution id="735b6429-63ba-4432-b40a-b0b7f11ff6d2" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="Request_CallsAttendanceRouteWithCallersBearerToken" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderOtherStatus_IsUnavailable(status: InternalServerError)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="c5a39e31-2b76-8f64-bd5d-0cb154e8ae13">
+      <Execution id="ae58b474-03b7-4482-bc67-4fe1eb96e5f8" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderOtherStatus_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_SomeoneElsesAttendanceRecord_Returns400AttendanceNotFound" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="c02469cf-dbf2-db70-09aa-675789d4cf92">
+      <Execution id="48aab32e-3775-41e9-bc20-7f0e4cffe8d1" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests" name="Submit_SomeoneElsesAttendanceRecord_Returns400AttendanceNotFound" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderOtherStatus_IsUnavailable(status: BadRequest)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="05cc4c8f-46ee-2eff-7176-18371796e353">
+      <Execution id="8861b00f-fb65-4528-9da4-5f2b5d0c0c95" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderOtherStatus_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.Provider401Or403_IsForbidden(status: Forbidden)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="f94a76ee-2ce6-0d01-dfe8-98bf01af016c">
+      <Execution id="383e297d-9d26-470f-8c92-91185aebbcc0" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="Provider401Or403_IsForbidden" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderRecord_DifferentStudent_IsMismatch" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="9e407862-4774-4a2e-1585-bcb1e326ce92">
+      <Execution id="aedd26ab-1872-493c-8c8b-aa2d7664749f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderRecord_DifferentStudent_IsMismatch" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: &quot;&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="02fb02c4-2a4d-67ad-4f3c-6759ff9a234b">
+      <Execution id="df174102-8b20-48b1-97b1-a954898af7f8" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: null)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="9305a95e-35da-b97d-98f4-7db7c6d93870">
+      <Execution id="454e86d1-decd-4e3c-95d9-b9b7cb709426" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderRecord_DifferentEvent_IsMismatch" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="55a8e5c2-63a4-3695-1ecd-37b247b3ed65">
+      <Execution id="d86e7924-3688-4742-b1ed-67b09ff7862d" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderRecord_DifferentEvent_IsMismatch" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_AttendanceRecordMissing_Returns400" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="6463ddc1-c847-7134-5ab0-1ef223af2174">
+      <Execution id="2a2e88e2-af99-4a08-994e-b498962e43db" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests" name="Submit_AttendanceRecordMissing_Returns400" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderTimesOut_IsUnavailable" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="e5c48438-67f7-d508-19f3-559f56e78ae4">
+      <Execution id="32fc8972-5383-4df6-b452-15c1c1755f1c" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderTimesOut_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: &quot;ftp://localhost/&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="8a601bd6-ac73-8a14-eac0-e6853a745376">
+      <Execution id="fe620179-6978-4085-b900-4cddfe3568e2" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: &quot;https://user:pass@attendance.example/&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="fec48164-c9a7-a8a1-e81c-b1bab2f5ad30">
+      <Execution id="488fb21c-60bf-43ed-9b47-ed35a6aed2fc" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;{\&quot;id\&quot;:\&quot;a1a1a1a1-0000-4000-8000-000000000001\&quot;,\&quot;···)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="9c58d1c3-200e-8628-1f49-18d671af2871">
+      <Execution id="23b4e755-dca5-4202-8760-1e8281797aa1" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderInvalidBody_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.MissingCallerToken_IsForbiddenWithoutCalling" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="9cc47b59-f5f6-fe9b-4ba7-a7d998f00031">
+      <Execution id="eaf2d013-6e25-4b49-981a-7802d5c3160f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="MissingCallerToken_IsForbiddenWithoutCalling" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_NonMemberRole_Returns403WithoutVerifyingAttendanceOrStoringFeedback" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="aac96403-e72c-71ad-793c-57b8642654ae">
+      <Execution id="d73515fa-fa85-4b3a-82be-408d0e534a52" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests" name="Submit_NonMemberRole_Returns403WithoutVerifyingAttendanceOrStoringFeedback" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.Provider401Or403_IsForbidden(status: Unauthorized)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="c4e8d9fe-0dab-71d6-2b0e-704b1b84bcec">
+      <Execution id="d8bfea4d-5824-46e3-913a-1901ab23f4f2" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="Provider401Or403_IsForbidden" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderRecord_DifferentAttendanceId_IsUnavailable" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="165b701b-6e6d-d6d3-614e-f1d2302de89e">
+      <Execution id="dedb8dc7-ff63-49c7-8c9a-87df93c01891" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderRecord_DifferentAttendanceId_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderRecord_MatchingEventAndStudent_IsVerified" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="3af215ee-cb67-4d46-1e2c-c8b437301f81">
+      <Execution id="805d41ac-1f2d-4f74-988d-8df2a0dc73d3" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderRecord_MatchingEventAndStudent_IsVerified" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: &quot;https://attendance.example/?x=1&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="23aae54a-41c1-772e-681b-c2b1cbf100b9">
+      <Execution id="9f000042-4c60-4094-b647-aa043772a9b1" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderDown_IsUnavailable" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="8ef9cd75-a3b8-652c-479b-2937c6ca809e">
+      <Execution id="dd198c95-11a7-4805-80ab-f49937dc29a8" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderDown_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderOtherStatus_IsUnavailable(status: Found)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="ae96c9c5-1bf9-707c-a1c0-f89963f6f3c8">
+      <Execution id="7e5a7d5f-40e8-4506-94c4-1112caac08ed" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderOtherStatus_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;{\&quot;id\&quot;:\&quot;a1a1a1a1-0000-4000-8000-000000000001\&quot;,\&quot;···)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="4826f516-7f93-8182-184e-8c131e6e0edb">
+      <Execution id="90a8a11a-4ed5-4998-a191-319b22f3039e" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderInvalidBody_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;null&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="e206dbf5-5f28-efda-0a09-9a15dc83e0ee">
+      <Execution id="d1a06cfe-a6fa-4f69-9191-58689c2902f0" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderInvalidBody_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_AttendanceConfirmsCallersRecord_Returns201AndForwardsToken" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="64b93037-548f-fafe-03f5-9ca2f25366cf">
+      <Execution id="b87f0203-5299-4bf9-9e28-d60a5673567f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests" name="Submit_AttendanceConfirmsCallersRecord_Returns201AndForwardsToken" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_AttendanceRefusesCaller_Returns403" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="cb40c31c-60c6-a386-6ee9-de3026a2ff81">
+      <Execution id="ac05d0d3-933b-4368-8339-30ca54840680" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests" name="Submit_AttendanceRefusesCaller_Returns403" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.PlainHttpOutsideDevelopment_IsUnavailableWithoutCalling" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="42a4b62e-2182-6abe-5a69-0ec9e4076ade">
+      <Execution id="417c335e-5ff6-4fd7-9ee0-263c80df8223" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="PlainHttpOutsideDevelopment_IsUnavailableWithoutCalling" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_AttendanceReturnsGarbage_Returns503AndStoresNothing" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="d8eeb527-fd16-e464-0901-a32bea5b1ef7">
+      <Execution id="54cec6ab-cba7-4fe4-bc48-e8d854796cc0" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests" name="Submit_AttendanceReturnsGarbage_Returns503AndStoresNothing" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;[]&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="c00f0a1e-b934-fa95-57dd-49aa16f10fff">
+      <Execution id="ff9a3fea-4823-43a9-9441-5bdd37ff055e" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderInvalidBody_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling(baseUrl: &quot;not a url&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="02d50599-9a25-6767-f934-7016bb93d776">
+      <Execution id="c6e224f0-e4d5-42ba-8733-fe8983389f1d" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="MissingOrInvalidBaseUrl_IsUnavailableWithoutCalling" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderOtherStatus_IsUnavailable(status: ServiceUnavailable)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="d2b00308-6aaa-d680-d2e6-229531f03445">
+      <Execution id="f174a0ba-356b-40ac-b9d3-2e30ebc1f3d1" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderOtherStatus_IsUnavailable" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests.Submit_AttendanceDown_Returns503WithoutLeakingDetails" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="7d8d6180-e2b4-bc68-583e-ce3c6d5b2bc1">
+      <Execution id="95ff5da5-1799-4507-b126-d9695612917f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.FeedbackSubmitWithAttendanceTests" name="Submit_AttendanceDown_Returns503WithoutLeakingDetails" />
+    </UnitTest>
+    <UnitTest name="Feedback.ContractTests.AttendanceVerifierContractTests.ProviderInvalidBody_IsUnavailable(body: &quot;{}&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.contracttests\bin\debug\net10.0\feedback.contracttests.dll" id="7e98456b-c650-36ea-5bb4-8adc3df91a45">
+      <Execution id="40472aad-6f19-4c97-b75f-c8775cb383ad" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.ContractTests.AttendanceVerifierContractTests" name="ProviderInvalidBody_IsUnavailable" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="7e98456b-c650-36ea-5bb4-8adc3df91a45" executionId="40472aad-6f19-4c97-b75f-c8775cb383ad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d2b00308-6aaa-d680-d2e6-229531f03445" executionId="f174a0ba-356b-40ac-b9d3-2e30ebc1f3d1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="02fb02c4-2a4d-67ad-4f3c-6759ff9a234b" executionId="df174102-8b20-48b1-97b1-a954898af7f8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="756040bf-2750-d8a1-60da-26df24a67ac6" executionId="d1bb5885-216f-4d3e-9877-24c05113ade0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="67361d8b-7058-bfb2-c0cc-893cf2e6624b" executionId="817b18a8-7eb3-42ad-949c-8a742a990cdc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="64b93037-548f-fafe-03f5-9ca2f25366cf" executionId="b87f0203-5299-4bf9-9e28-d60a5673567f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fec48164-c9a7-a8a1-e81c-b1bab2f5ad30" executionId="488fb21c-60bf-43ed-9b47-ed35a6aed2fc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4826f516-7f93-8182-184e-8c131e6e0edb" executionId="90a8a11a-4ed5-4998-a191-319b22f3039e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c02469cf-dbf2-db70-09aa-675789d4cf92" executionId="48aab32e-3775-41e9-bc20-7f0e4cffe8d1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9305a95e-35da-b97d-98f4-7db7c6d93870" executionId="454e86d1-decd-4e3c-95d9-b9b7cb709426" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c5a39e31-2b76-8f64-bd5d-0cb154e8ae13" executionId="ae58b474-03b7-4482-bc67-4fe1eb96e5f8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9e407862-4774-4a2e-1585-bcb1e326ce92" executionId="aedd26ab-1872-493c-8c8b-aa2d7664749f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7d8d6180-e2b4-bc68-583e-ce3c6d5b2bc1" executionId="95ff5da5-1799-4507-b126-d9695612917f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cb40c31c-60c6-a386-6ee9-de3026a2ff81" executionId="ac05d0d3-933b-4368-8339-30ca54840680" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d8eeb527-fd16-e464-0901-a32bea5b1ef7" executionId="54cec6ab-cba7-4fe4-bc48-e8d854796cc0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9c58d1c3-200e-8628-1f49-18d671af2871" executionId="23b4e755-dca5-4202-8760-1e8281797aa1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c4e8d9fe-0dab-71d6-2b0e-704b1b84bcec" executionId="d8bfea4d-5824-46e3-913a-1901ab23f4f2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ae96c9c5-1bf9-707c-a1c0-f89963f6f3c8" executionId="7e5a7d5f-40e8-4506-94c4-1112caac08ed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3af215ee-cb67-4d46-1e2c-c8b437301f81" executionId="805d41ac-1f2d-4f74-988d-8df2a0dc73d3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c00f0a1e-b934-fa95-57dd-49aa16f10fff" executionId="ff9a3fea-4823-43a9-9441-5bdd37ff055e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="165b701b-6e6d-d6d3-614e-f1d2302de89e" executionId="dedb8dc7-ff63-49c7-8c9a-87df93c01891" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8ef9cd75-a3b8-652c-479b-2937c6ca809e" executionId="dd198c95-11a7-4805-80ab-f49937dc29a8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="55a8e5c2-63a4-3695-1ecd-37b247b3ed65" executionId="d86e7924-3688-4742-b1ed-67b09ff7862d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6463ddc1-c847-7134-5ab0-1ef223af2174" executionId="2a2e88e2-af99-4a08-994e-b498962e43db" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="05cc4c8f-46ee-2eff-7176-18371796e353" executionId="8861b00f-fb65-4528-9da4-5f2b5d0c0c95" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="663b343a-aad0-5ea7-4b7e-f978890310f7" executionId="43093006-2440-4def-b8dc-3e36cd68bdf4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8a601bd6-ac73-8a14-eac0-e6853a745376" executionId="fe620179-6978-4085-b900-4cddfe3568e2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ad053f2c-dd2f-a129-d5a0-e3374ab8ce23" executionId="91588626-4e07-4c69-8987-5736e8af04b6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e5c48438-67f7-d508-19f3-559f56e78ae4" executionId="32fc8972-5383-4df6-b452-15c1c1755f1c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="99beba07-d993-a203-0f49-e374dc4f8a36" executionId="735b6429-63ba-4432-b40a-b0b7f11ff6d2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="02d50599-9a25-6767-f934-7016bb93d776" executionId="c6e224f0-e4d5-42ba-8733-fe8983389f1d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="23aae54a-41c1-772e-681b-c2b1cbf100b9" executionId="9f000042-4c60-4094-b647-aa043772a9b1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9f2fde51-97ec-4733-b928-844aaf0c8305" executionId="565b6083-0ad6-4090-a020-48603252758d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9cc47b59-f5f6-fe9b-4ba7-a7d998f00031" executionId="eaf2d013-6e25-4b49-981a-7802d5c3160f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f94a76ee-2ce6-0d01-dfe8-98bf01af016c" executionId="383e297d-9d26-470f-8c92-91185aebbcc0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e206dbf5-5f28-efda-0a09-9a15dc83e0ee" executionId="d1a06cfe-a6fa-4f69-9191-58689c2902f0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aac96403-e72c-71ad-793c-57b8642654ae" executionId="d73515fa-fa85-4b3a-82be-408d0e534a52" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="42a4b62e-2182-6abe-5a69-0ec9e4076ade" executionId="417c335e-5ff6-4fd7-9ee0-263c80df8223" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="38" executed="38" passed="38" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:01.37]   Discovering: Feedback.ContractTests&#xD;
+[xUnit.net 00:00:01.64]   Discovered:  Feedback.ContractTests&#xD;
+[xUnit.net 00:00:01.74]   Starting:    Feedback.ContractTests&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Api&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5105/attendance/d3e6c8e5-3749-4e02-b1da-be55eff6b0ae&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5105/attendance/d3e6c8e5-3749-4e02-b1da-be55eff6b0ae&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.742ms - 404&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '404', Handled: 'False', Attempt: '0', Execution Time: 125.4116ms&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[101]&#xD;
+      End processing HTTP request after 233.7636ms - 404&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5105/attendance/192b815c-f424-4a1d-a0cb-5a4cb366fbf4&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5105/attendance/192b815c-f424-4a1d-a0cb-5a4cb366fbf4&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0408ms - 403&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '403', Handled: 'False', Attempt: '0', Execution Time: 1.6105ms&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[101]&#xD;
+      End processing HTTP request after 1.945ms - 403&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5105/attendance/44c1f6b9-4aa9-4e77-a414-e9c9ad7c75ee&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5105/attendance/44c1f6b9-4aa9-4e77-a414-e9c9ad7c75ee&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0681ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 0.3559ms&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.6881ms - 200&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5105/attendance/43d5e764-4649-4e84-87f0-21c149a223ef&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5105/attendance/43d5e764-4649-4e84-87f0-21c149a223ef&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.065ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 0.2891ms&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.5343ms - 200&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5105/attendance/76e31965-b2ce-487b-b4f0-d5a124b43718&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5105/attendance/76e31965-b2ce-487b-b4f0-d5a124b43718&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.2459ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 0.5592ms&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.8691ms - 200&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5105/attendance/76e31965-b2ce-487b-b4f0-d5a124b43718&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5105/attendance/76e31965-b2ce-487b-b4f0-d5a124b43718&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0822ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 0.7534ms&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[101]&#xD;
+      End processing HTTP request after 1.878ms - 200&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5105/attendance/8f434a4e-702e-4eb9-b272-67ea79d41a89&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5105/attendance/8f434a4e-702e-4eb9-b272-67ea79d41a89&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[104]&#xD;
+      HTTP request failed after 0.1338ms&#xD;
+      System.Net.Http.HttpRequestException: Connection refused (attendance.internal:5105)&#xD;
+         at Feedback.ContractTests.StubAttendance.&lt;&gt;c.&lt;IsDown&gt;b__7_0(HttpRequestMessage _) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\StubAttendance.cs:line 44&#xD;
+         at Feedback.ContractTests.StubAttendance.SendAsync(HttpRequestMessage request, CancellationToken ct) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\StubAttendance.cs:line 57&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: 'Connection refused (attendance.internal:5105)', Handled: 'False', Attempt: '0', Execution Time: 23.3906ms&#xD;
+      System.Net.Http.HttpRequestException: Connection refused (attendance.internal:5105)&#xD;
+         at Feedback.ContractTests.StubAttendance.&lt;&gt;c.&lt;IsDown&gt;b__7_0(HttpRequestMessage _) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\StubAttendance.cs:line 44&#xD;
+         at Feedback.ContractTests.StubAttendance.SendAsync(HttpRequestMessage request, CancellationToken ct) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\StubAttendance.cs:line 57&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.ServiceDiscovery.Http.ResolvingHttpDelegatingHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Resilience.ResilienceHandler.&lt;&gt;c.&lt;&lt;SendAsync&gt;b__3_0&gt;d.MoveNext()&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[104]&#xD;
+      HTTP request failed after 24.9358ms&#xD;
+      System.Net.Http.HttpRequestException: Connection refused (attendance.internal:5105)&#xD;
+         at Feedback.ContractTests.StubAttendance.&lt;&gt;c.&lt;IsDown&gt;b__7_0(HttpRequestMessage _) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\StubAttendance.cs:line 44&#xD;
+         at Feedback.ContractTests.StubAttendance.SendAsync(HttpRequestMessage request, CancellationToken ct) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\StubAttendance.cs:line 57&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.ServiceDiscovery.Http.ResolvingHttpDelegatingHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Resilience.ResilienceHandler.&lt;&gt;c.&lt;&lt;SendAsync&gt;b__3_0&gt;d.MoveNext()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Polly.Outcome`1.ThrowIfException()&#xD;
+         at Microsoft.Extensions.Http.Resilience.ResilienceHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+         at Microsoft.Extensions.Http.Logging.LoggingScopeHttpMessageHandler.&lt;SendCoreAsync&gt;g__Core|4_0(HttpRequestMessage request, Boolean useAsync, CancellationToken cancellationToken)&#xD;
+warn: Feedback.Api.Integration.HttpAttendanceVerifier[0]&#xD;
+      Attendance could not be reached during verification.&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[100]&#xD;
+      Start processing HTTP request GET http://localhost:5105/attendance/43f6046c-2ff9-4b47-a5b3-3c05b23d5c9d&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[100]&#xD;
+      Sending HTTP request GET http://localhost:5105/attendance/43f6046c-2ff9-4b47-a5b3-3c05b23d5c9d&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.ClientHandler[101]&#xD;
+      Received HTTP response headers after 0.0789ms - 200&#xD;
+info: Polly[3]&#xD;
+      Execution attempt. Source: '-standard//Standard-Retry', Operation Key: '', Result: '200', Handled: 'False', Attempt: '0', Execution Time: 0.3707ms&#xD;
+info: System.Net.Http.HttpClient.IAttendanceVerifier.LogicalHandler[101]&#xD;
+      End processing HTTP request after 0.6634ms - 200&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[xUnit.net 00:00:07.95]   Finished:    Feedback.ContractTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

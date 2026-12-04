@@ -1,0 +1,405 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="55e6e5b5-725c-42cb-8af2-58a17966ea46" name="dylan@MSI 2026-12-04 09:10:48" runUser="MSI\dylan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-04T09:10:48.0493033-05:00" queuing="2026-12-04T09:10:48.0493041-05:00" start="2026-12-04T09:10:44.9348064-05:00" finish="2026-12-04T09:10:54.1365741-05:00" />
+  <TestSettings name="default" id="c2249d16-b9ff-4076-a641-bfa09a52c752">
+    <Deployment runDeploymentRoot="dylan_MSI_2026-12-04_09_10_48" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="ff7a1dd4-b7bb-4adf-a070-b4c5a46bfc51" testId="0e9ce10e-3a92-9bf7-258a-8f6d3c8cca9e" testName="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Production&quot;, sampleMode: &quot;true&quot;)" computerName="MSI" duration="00:00:00.0795748" startTime="2026-12-04T09:10:50.4916855-05:00" endTime="2026-12-04T09:10:50.5711558-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ff7a1dd4-b7bb-4adf-a070-b4c5a46bfc51" />
+    <UnitTestResult executionId="555b26ea-bcd5-49e3-b992-bd3b17169c55" testId="2d5494a9-2018-d228-7afd-74c1d94016aa" testName="Feedback.Api.Tests.FeedbackEndpointTests.UnknownEvent_ReturnsExactEmptySummary" computerName="MSI" duration="00:00:00.2998790" startTime="2026-12-04T09:10:53.4522589-05:00" endTime="2026-12-04T09:10:53.7874185-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="555b26ea-bcd5-49e3-b992-bd3b17169c55" />
+    <UnitTestResult executionId="4ed73d98-f6cd-4a54-8b9f-fd7f50822648" testId="20d45542-9542-9162-539c-a601756141c2" testName="Feedback.Api.Tests.FeedbackEndpointTests.RepositoryFailure_DoesNotReturnSampleSummary" computerName="MSI" duration="00:00:00.7288867" startTime="2026-12-04T09:10:52.6688650-05:00" endTime="2026-12-04T09:10:53.4515396-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4ed73d98-f6cd-4a54-8b9f-fd7f50822648" />
+    <UnitTestResult executionId="4e5fbc42-7f51-492a-a4ef-60ec0b97100e" testId="b9ad53f4-7244-83dd-3eb9-a7aee78884ed" testName="Feedback.Api.Tests.FeedbackDataSourceTests.EnforcesTlsAndDisablesSensitiveDiagnosticsWithoutConnecting" computerName="MSI" duration="00:00:00.1394591" startTime="2026-12-04T09:10:47.9849065-05:00" endTime="2026-12-04T09:10:48.0110536-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4e5fbc42-7f51-492a-a4ef-60ec0b97100e" />
+    <UnitTestResult executionId="1b8dc8f8-3cdb-4cec-abe5-48f8650a3b9a" testId="972a60d9-a7a9-8358-47bf-5063ecb5b3f0" testName="Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields" computerName="MSI" duration="00:00:00.0010000" startTime="2026-12-04T09:10:53.8194878-05:00" endTime="2026-12-04T09:10:53.8195649-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1b8dc8f8-3cdb-4cec-abe5-48f8650a3b9a">
+      <Output>
+        <ErrorInfo>
+          <Message>Dedicated PostgreSQL test connections are not configured; see database/feedback/README.md.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="3972aa57-e142-4d1d-aeb2-9fa67cc616a2" testId="9e7babf6-6e0e-52ce-d466-6db0d89235b4" testName="Feedback.Api.Tests.FeedbackEndpointTests.Summary_ReturnsExactFieldsAndEventSpecificCounts(eventId: &quot;11111111-1111-4111-8111-111111111111&quot;, count: 3, average: 4.333333333333333, one: 0, two: 0, three: 1, four: 0, five: 2)" computerName="MSI" duration="00:00:00.3013776" startTime="2026-12-04T09:10:49.8755603-05:00" endTime="2026-12-04T09:10:50.2145367-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3972aa57-e142-4d1d-aeb2-9fa67cc616a2" />
+    <UnitTestResult executionId="7c2cf904-742d-45d1-8c0c-20238aba5377" testId="63bd546f-708a-9717-733a-9a5b67e8b5a8" testName="Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields" computerName="MSI" duration="00:00:00.0010000" startTime="2026-12-04T09:10:53.8205027-05:00" endTime="2026-12-04T09:10:53.8205794-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7c2cf904-742d-45d1-8c0c-20238aba5377">
+      <Output>
+        <ErrorInfo>
+          <Message>Dedicated PostgreSQL test connections are not configured; see database/feedback/README.md.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="59d6b0d8-a374-4861-beec-c3d2dedc0050" testId="e4fac642-c31f-fe56-225a-d9e0798a3177" testName="Feedback.Api.Tests.FeedbackEndpointTests.InvalidId_ReturnsExactErrorWithoutReadingRepository(eventId: &quot;not-a-uuid&quot;)" computerName="MSI" duration="00:00:00.4736560" startTime="2026-12-04T09:10:52.1069805-05:00" endTime="2026-12-04T09:10:52.6683044-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="59d6b0d8-a374-4861-beec-c3d2dedc0050" />
+    <UnitTestResult executionId="8be58cdc-b080-46c0-8522-2aab243a6314" testId="773c0583-bc4f-398a-fd55-5efb6de3d517" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.ForwardsEventAndCancellationTokenToRepository" computerName="MSI" duration="00:00:00.0145424" startTime="2026-12-04T09:10:47.9853364-05:00" endTime="2026-12-04T09:10:47.9855031-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8be58cdc-b080-46c0-8522-2aab243a6314" />
+    <UnitTestResult executionId="78944de4-3292-4ec7-a3f8-a4f2744513a2" testId="768a2476-43d3-1ab5-d23f-24e164f6f6af" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.InvalidStoredRating_RejectsInvalidSummary(rating: 6)" computerName="MSI" duration="00:00:00.0066367" startTime="2026-12-04T09:10:47.9860314-05:00" endTime="2026-12-04T09:10:47.9861978-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="78944de4-3292-4ec7-a3f8-a4f2744513a2" />
+    <UnitTestResult executionId="2c019db9-b643-432a-8f2a-c401c8f8c922" testId="6e9f69d4-b5e8-8a77-0495-de84b0b3fd3a" testName="Feedback.Api.Tests.FeedbackEndpointTests.InvalidId_ReturnsExactErrorWithoutReadingRepository(eventId: &quot;00000000-0000-0000-0000-000000000000&quot;)" computerName="MSI" duration="00:00:00.7186156" startTime="2026-12-04T09:10:50.7757233-05:00" endTime="2026-12-04T09:10:51.5367826-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2c019db9-b643-432a-8f2a-c401c8f8c922" />
+    <UnitTestResult executionId="404d54c0-8d88-468c-a5d6-8e9f6001ffaa" testId="cb505367-4ee6-3b12-3f45-ae6bcab7a63d" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.SingleRating_PopulatesOnlyItsOwnBucket(rating: 3)" computerName="MSI" duration="00:00:00.0013574" startTime="2026-12-04T09:10:48.0313167-05:00" endTime="2026-12-04T09:10:48.0322596-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="404d54c0-8d88-468c-a5d6-8e9f6001ffaa" />
+    <UnitTestResult executionId="4b8b025d-fcaa-4d7b-869d-46b4829e309a" testId="fd11ab7b-4f0c-dd9a-1f35-867c5c705986" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.RepeatedRatings_ReturnsBreakdownAndUnroundedAverage" computerName="MSI" duration="00:00:00.0015362" startTime="2026-12-04T09:10:48.0397453-05:00" endTime="2026-12-04T09:10:48.0399038-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4b8b025d-fcaa-4d7b-869d-46b4829e309a" />
+    <UnitTestResult executionId="3137d58c-7500-4329-a2a3-bfe4be379c91" testId="b37be989-26c6-2f7d-2b28-dae7dc9ec066" testName="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests.WorkshopSummary_HasRepeatedRatingsAllBucketsAndUnroundedAverage" computerName="MSI" duration="00:00:00.0464694" startTime="2026-12-04T09:10:47.8598873-05:00" endTime="2026-12-04T09:10:47.8605375-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3137d58c-7500-4329-a2a3-bfe4be379c91" />
+    <UnitTestResult executionId="6ff1ab0f-d21f-4e11-a11a-62dd15f7f00f" testId="ff67dfcb-703d-88b5-3fbb-80a371c930fe" testName="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Production&quot;, sampleMode: &quot;false&quot;)" computerName="MSI" duration="00:00:00.0517345" startTime="2026-12-04T09:10:50.6394891-05:00" endTime="2026-12-04T09:10:50.6909669-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6ff1ab0f-d21f-4e11-a11a-62dd15f7f00f" />
+    <UnitTestResult executionId="d4aa80fd-17c3-4674-b5ea-ea2c95e1230b" testId="507a9396-7a6b-1654-0953-16d4ecc9852c" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.InvalidStoredRating_RejectsInvalidSummary(rating: 0)" computerName="MSI" duration="00:00:00.0006228" startTime="2026-12-04T09:10:47.9865352-05:00" endTime="2026-12-04T09:10:47.9867048-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d4aa80fd-17c3-4674-b5ea-ea2c95e1230b" />
+    <UnitTestResult executionId="9a7af40b-a4b0-4bf8-81ec-6419f423ed0e" testId="d7058e3f-c9d7-05e0-3615-ae31307970ea" testName="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests.FiltersEventsWithoutLeakingOtherSubmissions" computerName="MSI" duration="00:00:00.0247495" startTime="2026-12-04T09:10:47.8013461-05:00" endTime="2026-12-04T09:10:47.8029154-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9a7af40b-a4b0-4bf8-81ec-6419f423ed0e" />
+    <UnitTestResult executionId="345cb5fa-df41-4ed9-9e5f-58aff1e619f2" testId="4ce5e781-5879-fb4b-bae8-b6a4f955ef30" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.SingleRating_PopulatesOnlyItsOwnBucket(rating: 1)" computerName="MSI" duration="00:00:00.0005140" startTime="2026-12-04T09:10:48.0324422-05:00" endTime="2026-12-04T09:10:48.0327463-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="345cb5fa-df41-4ed9-9e5f-58aff1e619f2" />
+    <UnitTestResult executionId="57caf825-c083-4763-b531-2b9e3c248efb" testId="41dbd940-fc53-e89f-b1aa-a568c05f0d29" testName="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests.CancelledRead_ObservesCancellation" computerName="MSI" duration="00:00:00.0042978" startTime="2026-12-04T09:10:47.8632188-05:00" endTime="2026-12-04T09:10:47.8633819-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="57caf825-c083-4763-b531-2b9e3c248efb" />
+    <UnitTestResult executionId="5e291b8c-4e06-40ef-94e5-bcacf1c492a0" testId="3ea69822-73a0-371f-da39-e7297a5bf1eb" testName="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests.Samples_AreDeterministicAcrossInstancesAndReads" computerName="MSI" duration="00:00:00.0046794" startTime="2026-12-04T09:10:47.8638035-05:00" endTime="2026-12-04T09:10:47.8639894-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5e291b8c-4e06-40ef-94e5-bcacf1c492a0" />
+    <UnitTestResult executionId="e1ed2a92-f309-4d9a-affc-44724e0a192d" testId="4dfa7b60-bbf4-fd2c-df3c-8210cdbaf988" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.EmptyFeedback_ReturnsNullAverageAndFiveZeroCounts" computerName="MSI" duration="00:00:00.0026842" startTime="2026-12-04T09:10:47.9871219-05:00" endTime="2026-12-04T09:10:47.9873026-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e1ed2a92-f309-4d9a-affc-44724e0a192d" />
+    <UnitTestResult executionId="1d03284f-5e18-468e-be41-e8465e222227" testId="2ae14bff-8c7c-b2d3-2fed-7c0f65b974f5" testName="Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys" computerName="MSI" duration="00:00:00.0010000" startTime="2026-12-04T09:10:53.8087489-05:00" endTime="2026-12-04T09:10:53.8101331-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1d03284f-5e18-468e-be41-e8465e222227">
+      <Output>
+        <ErrorInfo>
+          <Message>Dedicated PostgreSQL test connections are not configured; see database/feedback/README.md.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="23d466b2-4f0c-46d9-a3ec-2813bc3b41fd" testId="88954ad7-2a46-6f97-84ef-9c26d7b461f9" testName="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Development&quot;, sampleMode: null)" computerName="MSI" duration="00:00:00.0677195" startTime="2026-12-04T09:10:50.5716640-05:00" endTime="2026-12-04T09:10:50.6390279-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="23d466b2-4f0c-46d9-a3ec-2813bc3b41fd" />
+    <UnitTestResult executionId="c4dc0db3-3fe0-41b9-9d84-9b5dafd30ac5" testId="a5b04463-8ea0-05c4-4ed7-aa89271b8495" testName="Feedback.Api.Tests.FeedbackEndpointTests.Swagger_DescribesRouteSuccessErrorAndDemoLimitation" computerName="MSI" duration="00:00:01.2054837" startTime="2026-12-04T09:10:47.7773522-05:00" endTime="2026-12-04T09:10:48.9960914-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c4dc0db3-3fe0-41b9-9d84-9b5dafd30ac5" />
+    <UnitTestResult executionId="0d6f9ae8-a060-474a-96bf-3a8dde2c757f" testId="770b2afa-225a-91ac-4c65-c27f2c875433" testName="Feedback.Api.Tests.FeedbackDataSourceTests.RejectsConnectionsWithoutFullCertificateValidation(mode: &quot;Disable&quot;)" computerName="MSI" duration="00:00:00.0717025" startTime="2026-12-04T09:10:47.8603249-05:00" endTime="2026-12-04T09:10:47.8702857-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0d6f9ae8-a060-474a-96bf-3a8dde2c757f" />
+    <UnitTestResult executionId="6a18dcc5-7447-49c5-89c4-d3bd47bef4b4" testId="c3046120-007f-4513-0b79-836a862c871e" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.AllRatings_CountsEachRatingAndCalculatesAverage" computerName="MSI" duration="00:00:00.0043080" startTime="2026-12-04T09:10:48.0391894-05:00" endTime="2026-12-04T09:10:48.0393496-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6a18dcc5-7447-49c5-89c4-d3bd47bef4b4" />
+    <UnitTestResult executionId="6673839e-8df5-461e-8076-9955f152c805" testId="f918252b-5a98-5ba6-ba9b-ccfc009f8535" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.SingleRating_PopulatesOnlyItsOwnBucket(rating: 5)" computerName="MSI" duration="00:00:00.0000243" startTime="2026-12-04T09:10:48.0385688-05:00" endTime="2026-12-04T09:10:48.0387402-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6673839e-8df5-461e-8076-9955f152c805" />
+    <UnitTestResult executionId="efa63537-d97a-4232-a1a8-6a8c2612a7a6" testId="f0a2c8f1-df2d-83d9-58f9-c9fe5217d6be" testName="Feedback.Api.Tests.FeedbackDataSourceTests.RejectsConnectionsWithoutFullCertificateValidation(mode: &quot;Require&quot;)" computerName="MSI" duration="00:00:00.0006607" startTime="2026-12-04T09:10:47.8707639-05:00" endTime="2026-12-04T09:10:47.8710246-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="efa63537-d97a-4232-a1a8-6a8c2612a7a6" />
+    <UnitTestResult executionId="00b8ee51-7e36-49b5-b664-b657cd580590" testId="5c93fa98-aae7-7347-ae1d-330834dc87b6" testName="Feedback.Api.Tests.FeedbackDataSourceTests.RejectsConnectionsWithoutFullCertificateValidation(mode: &quot;VerifyCA&quot;)" computerName="MSI" duration="00:00:00.0001030" startTime="2026-12-04T09:10:47.9831135-05:00" endTime="2026-12-04T09:10:47.9833386-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="00b8ee51-7e36-49b5-b664-b657cd580590" />
+    <UnitTestResult executionId="f74cc7e4-c88c-4a14-b077-aa5e1b16e6f5" testId="b8871e2f-638c-0a53-ae9b-cdfb8c23bacc" testName="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Development&quot;, sampleMode: &quot;not-a-boolean&quot;)" computerName="MSI" duration="00:00:00.0836279" startTime="2026-12-04T09:10:50.6914377-05:00" endTime="2026-12-04T09:10:50.7747975-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f74cc7e4-c88c-4a14-b077-aa5e1b16e6f5" />
+    <UnitTestResult executionId="01f5a70b-bff6-4df8-bd23-fe3f4805a4c6" testId="98aa1a06-84b4-b5b4-aa81-504f42a9857d" testName="Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection" computerName="MSI" duration="00:00:00.0010000" startTime="2026-12-04T09:10:53.8180016-05:00" endTime="2026-12-04T09:10:53.8181565-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="NotExecuted" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="01f5a70b-bff6-4df8-bd23-fe3f4805a4c6">
+      <Output>
+        <ErrorInfo>
+          <Message>Dedicated PostgreSQL test connections are not configured; see database/feedback/README.md.</Message>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="9a2f46b2-f14f-473d-87fe-c54e26b4bdfc" testId="5ffb23e4-e3b5-9153-b11c-5a74b9e2d5c9" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.SingleRating_PopulatesOnlyItsOwnBucket(rating: 2)" computerName="MSI" duration="00:00:00.0000337" startTime="2026-12-04T09:10:48.0380494-05:00" endTime="2026-12-04T09:10:48.0382240-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9a2f46b2-f14f-473d-87fe-c54e26b4bdfc" />
+    <UnitTestResult executionId="6c2d71d4-cfbe-42cb-9896-96d68b9af9e4" testId="ef78cb9b-0d32-027c-4585-134731b4bc64" testName="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Development&quot;, sampleMode: &quot;false&quot;)" computerName="MSI" duration="00:00:00.1424910" startTime="2026-12-04T09:10:50.2152480-05:00" endTime="2026-12-04T09:10:50.3575844-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6c2d71d4-cfbe-42cb-9896-96d68b9af9e4" />
+    <UnitTestResult executionId="6fe0b93d-29a8-4bda-9745-f02dfd8af9f7" testId="f2ada4ef-b258-70a1-0efc-31ec8a38dc57" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.SingleRating_PopulatesOnlyItsOwnBucket(rating: 4)" computerName="MSI" duration="00:00:00.0000636" startTime="2026-12-04T09:10:48.0374071-05:00" endTime="2026-12-04T09:10:48.0376255-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6fe0b93d-29a8-4bda-9745-f02dfd8af9f7" />
+    <UnitTestResult executionId="79766f33-e182-47e4-a915-69945ceb053e" testId="739ab5bd-ee37-d8fe-5366-bb5961dc954a" testName="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Staging&quot;, sampleMode: &quot;true&quot;)" computerName="MSI" duration="00:00:00.1334257" startTime="2026-12-04T09:10:50.3580845-05:00" endTime="2026-12-04T09:10:50.4912176-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="79766f33-e182-47e4-a915-69945ceb053e" />
+    <UnitTestResult executionId="f844d079-5f3a-4cd7-8b0d-f434b1337a75" testId="b1e9edf1-57e6-3aaa-4766-e066833ff9a9" testName="Feedback.Api.Tests.FeedbackEndpointTests.InvalidId_ReturnsExactErrorWithoutReadingRepository(eventId: &quot;11111111-1111-4111-8111-11111111111z&quot;)" computerName="MSI" duration="00:00:00.4576666" startTime="2026-12-04T09:10:51.5373844-05:00" endTime="2026-12-04T09:10:52.1065167-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f844d079-5f3a-4cd7-8b0d-f434b1337a75" />
+    <UnitTestResult executionId="c7670d8a-86ec-46bb-8cba-92df6a909946" testId="14f5ac8b-858b-5e2d-a89a-fb5da4787edb" testName="Feedback.Api.Tests.FeedbackSummaryServiceTests.ResponseSerialization_PreservesFiveStringKeysAndNullAverage" computerName="MSI" duration="00:00:00.1282131" startTime="2026-12-04T09:10:47.9876998-05:00" endTime="2026-12-04T09:10:48.0307547-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c7670d8a-86ec-46bb-8cba-92df6a909946" />
+    <UnitTestResult executionId="a7c1116c-837e-4a96-ade1-6ca121e29801" testId="bdbd21bc-aea2-04f6-e0aa-33e9286346dd" testName="Feedback.Api.Tests.FeedbackDataSourceTests.RejectsConnectionsWithoutFullCertificateValidation(mode: &quot;Prefer&quot;)" computerName="MSI" duration="00:00:00.0001200" startTime="2026-12-04T09:10:47.8713584-05:00" endTime="2026-12-04T09:10:47.8715594-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a7c1116c-837e-4a96-ade1-6ca121e29801" />
+    <UnitTestResult executionId="1ac2eecc-6d12-44f2-a1f8-a2d15a76d1cb" testId="7497bf2b-491d-fd2f-4212-a16cf66ddba4" testName="Feedback.Api.Tests.FeedbackEndpointTests.Summary_ReturnsExactFieldsAndEventSpecificCounts(eventId: &quot;22222222-2222-4222-8222-222222222222&quot;, count: 1, average: 1, one: 1, two: 0, three: 0, four: 0, five: 0)" computerName="MSI" duration="00:00:00.7779547" startTime="2026-12-04T09:10:48.9989848-05:00" endTime="2026-12-04T09:10:49.8749796-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1ac2eecc-6d12-44f2-a1f8-a2d15a76d1cb" />
+    <UnitTestResult executionId="f4f7dc70-b9a2-4da8-82a9-ed4141047cf2" testId="8354a425-f8e2-4760-ea52-ec9e81128e3e" testName="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests.UnknownEvent_ReturnsEmptyRepositoryResultAndSummary" computerName="MSI" duration="00:00:00.0032540" startTime="2026-12-04T09:10:47.8626117-05:00" endTime="2026-12-04T09:10:47.8627875-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f4f7dc70-b9a2-4da8-82a9-ed4141047cf2" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Production&quot;, sampleMode: &quot;true&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="0e9ce10e-3a92-9bf7-258a-8f6d3c8cca9e">
+      <Execution id="ff7a1dd4-b7bb-4adf-a070-b4c5a46bfc51" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="UnsupportedConfiguration_FailsStartupClearly" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.InvalidStoredRating_RejectsInvalidSummary(rating: 6)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="768a2476-43d3-1ab5-d23f-24e164f6f6af">
+      <Execution id="78944de4-3292-4ec7-a3f8-a4f2744513a2" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="InvalidStoredRating_RejectsInvalidSummary" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="2ae14bff-8c7c-b2d3-2fed-7c0f65b974f5">
+      <Execution id="1d03284f-5e18-468e-be41-e8465e222227" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.PostgresFeedbackRepositoryTests" name="SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.Swagger_DescribesRouteSuccessErrorAndDemoLimitation" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="a5b04463-8ea0-05c4-4ed7-aa89271b8495">
+      <Execution id="c4dc0db3-3fe0-41b9-9d84-9b5dafd30ac5" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="Swagger_DescribesRouteSuccessErrorAndDemoLimitation" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Production&quot;, sampleMode: &quot;false&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="ff67dfcb-703d-88b5-3fbb-80a371c930fe">
+      <Execution id="6ff1ab0f-d21f-4e11-a11a-62dd15f7f00f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="UnsupportedConfiguration_FailsStartupClearly" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.ForwardsEventAndCancellationTokenToRepository" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="773c0583-bc4f-398a-fd55-5efb6de3d517">
+      <Execution id="8be58cdc-b080-46c0-8522-2aab243a6314" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="ForwardsEventAndCancellationTokenToRepository" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests.UnknownEvent_ReturnsEmptyRepositoryResultAndSummary" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="8354a425-f8e2-4760-ea52-ec9e81128e3e">
+      <Execution id="f4f7dc70-b9a2-4da8-82a9-ed4141047cf2" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests" name="UnknownEvent_ReturnsEmptyRepositoryResultAndSummary" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackDataSourceTests.RejectsConnectionsWithoutFullCertificateValidation(mode: &quot;VerifyCA&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="5c93fa98-aae7-7347-ae1d-330834dc87b6">
+      <Execution id="00b8ee51-7e36-49b5-b664-b657cd580590" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackDataSourceTests" name="RejectsConnectionsWithoutFullCertificateValidation" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.SingleRating_PopulatesOnlyItsOwnBucket(rating: 3)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="cb505367-4ee6-3b12-3f45-ae6bcab7a63d">
+      <Execution id="404d54c0-8d88-468c-a5d6-8e9f6001ffaa" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="SingleRating_PopulatesOnlyItsOwnBucket" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.SingleRating_PopulatesOnlyItsOwnBucket(rating: 4)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="f2ada4ef-b258-70a1-0efc-31ec8a38dc57">
+      <Execution id="6fe0b93d-29a8-4bda-9745-f02dfd8af9f7" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="SingleRating_PopulatesOnlyItsOwnBucket" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.Summary_ReturnsExactFieldsAndEventSpecificCounts(eventId: &quot;11111111-1111-4111-8111-111111111111&quot;, count: 3, average: 4.333333333333333, one: 0, two: 0, three: 1, four: 0, five: 2)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="9e7babf6-6e0e-52ce-d466-6db0d89235b4">
+      <Execution id="3972aa57-e142-4d1d-aeb2-9fa67cc616a2" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="Summary_ReturnsExactFieldsAndEventSpecificCounts" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.Summary_ReturnsExactFieldsAndEventSpecificCounts(eventId: &quot;22222222-2222-4222-8222-222222222222&quot;, count: 1, average: 1, one: 1, two: 0, three: 0, four: 0, five: 0)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="7497bf2b-491d-fd2f-4212-a16cf66ddba4">
+      <Execution id="1ac2eecc-6d12-44f2-a1f8-a2d15a76d1cb" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="Summary_ReturnsExactFieldsAndEventSpecificCounts" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.AllRatings_CountsEachRatingAndCalculatesAverage" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="c3046120-007f-4513-0b79-836a862c871e">
+      <Execution id="6a18dcc5-7447-49c5-89c4-d3bd47bef4b4" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="AllRatings_CountsEachRatingAndCalculatesAverage" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Development&quot;, sampleMode: null)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="88954ad7-2a46-6f97-84ef-9c26d7b461f9">
+      <Execution id="23d466b2-4f0c-46d9-a3ec-2813bc3b41fd" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="UnsupportedConfiguration_FailsStartupClearly" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests.WorkshopSummary_HasRepeatedRatingsAllBucketsAndUnroundedAverage" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="b37be989-26c6-2f7d-2b28-dae7dc9ec066">
+      <Execution id="3137d58c-7500-4329-a2a3-bfe4be379c91" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests" name="WorkshopSummary_HasRepeatedRatingsAllBucketsAndUnroundedAverage" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests.FiltersEventsWithoutLeakingOtherSubmissions" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="d7058e3f-c9d7-05e0-3615-ae31307970ea">
+      <Execution id="9a7af40b-a4b0-4bf8-81ec-6419f423ed0e" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests" name="FiltersEventsWithoutLeakingOtherSubmissions" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.SingleRating_PopulatesOnlyItsOwnBucket(rating: 5)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="f918252b-5a98-5ba6-ba9b-ccfc009f8535">
+      <Execution id="6673839e-8df5-461e-8076-9955f152c805" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="SingleRating_PopulatesOnlyItsOwnBucket" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackDataSourceTests.EnforcesTlsAndDisablesSensitiveDiagnosticsWithoutConnecting" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="b9ad53f4-7244-83dd-3eb9-a7aee78884ed">
+      <Execution id="4e5fbc42-7f51-492a-a4ef-60ec0b97100e" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackDataSourceTests" name="EnforcesTlsAndDisablesSensitiveDiagnosticsWithoutConnecting" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.SingleRating_PopulatesOnlyItsOwnBucket(rating: 2)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="5ffb23e4-e3b5-9153-b11c-5a74b9e2d5c9">
+      <Execution id="9a2f46b2-f14f-473d-87fe-c54e26b4bdfc" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="SingleRating_PopulatesOnlyItsOwnBucket" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Development&quot;, sampleMode: &quot;false&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="ef78cb9b-0d32-027c-4585-134731b4bc64">
+      <Execution id="6c2d71d4-cfbe-42cb-9896-96d68b9af9e4" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="UnsupportedConfiguration_FailsStartupClearly" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.InvalidStoredRating_RejectsInvalidSummary(rating: 0)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="507a9396-7a6b-1654-0953-16d4ecc9852c">
+      <Execution id="d4aa80fd-17c3-4674-b5ea-ea2c95e1230b" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="InvalidStoredRating_RejectsInvalidSummary" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.RepositoryFailure_DoesNotReturnSampleSummary" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="20d45542-9542-9162-539c-a601756141c2">
+      <Execution id="4ed73d98-f6cd-4a54-8b9f-fd7f50822648" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="RepositoryFailure_DoesNotReturnSampleSummary" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackDataSourceTests.RejectsConnectionsWithoutFullCertificateValidation(mode: &quot;Disable&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="770b2afa-225a-91ac-4c65-c27f2c875433">
+      <Execution id="0d6f9ae8-a060-474a-96bf-3a8dde2c757f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackDataSourceTests" name="RejectsConnectionsWithoutFullCertificateValidation" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="98aa1a06-84b4-b5b4-aa81-504f42a9857d">
+      <Execution id="01f5a70b-bff6-4df8-bd23-fe3f4805a4c6" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.PostgresFeedbackRepositoryTests" name="Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.InvalidId_ReturnsExactErrorWithoutReadingRepository(eventId: &quot;not-a-uuid&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="e4fac642-c31f-fe56-225a-d9e0798a3177">
+      <Execution id="59d6b0d8-a374-4861-beec-c3d2dedc0050" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="InvalidId_ReturnsExactErrorWithoutReadingRepository" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.InvalidId_ReturnsExactErrorWithoutReadingRepository(eventId: &quot;00000000-0000-0000-0000-000000000000&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="6e9f69d4-b5e8-8a77-0495-de84b0b3fd3a">
+      <Execution id="2c019db9-b643-432a-8f2a-c401c8f8c922" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="InvalidId_ReturnsExactErrorWithoutReadingRepository" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests.CancelledRead_ObservesCancellation" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="41dbd940-fc53-e89f-b1aa-a568c05f0d29">
+      <Execution id="57caf825-c083-4763-b531-2b9e3c248efb" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests" name="CancelledRead_ObservesCancellation" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.InvalidId_ReturnsExactErrorWithoutReadingRepository(eventId: &quot;11111111-1111-4111-8111-11111111111z&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="b1e9edf1-57e6-3aaa-4766-e066833ff9a9">
+      <Execution id="f844d079-5f3a-4cd7-8b0d-f434b1337a75" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="InvalidId_ReturnsExactErrorWithoutReadingRepository" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="972a60d9-a7a9-8358-47bf-5063ecb5b3f0">
+      <Execution id="1b8dc8f8-3cdb-4cec-abe5-48f8650a3b9a" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.PostgresFeedbackRepositoryTests" name="Repository_ReadsOnlyRequestedEventAndMapsPersistedFields" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests.Samples_AreDeterministicAcrossInstancesAndReads" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="3ea69822-73a0-371f-da39-e7297a5bf1eb">
+      <Execution id="5e291b8c-4e06-40ef-94e5-bcacf1c492a0" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.DevelopmentFeedbackRepositoryTests" name="Samples_AreDeterministicAcrossInstancesAndReads" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.SingleRating_PopulatesOnlyItsOwnBucket(rating: 1)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="4ce5e781-5879-fb4b-bae8-b6a4f955ef30">
+      <Execution id="345cb5fa-df41-4ed9-9e5f-58aff1e619f2" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="SingleRating_PopulatesOnlyItsOwnBucket" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="63bd546f-708a-9717-733a-9a5b67e8b5a8">
+      <Execution id="7c2cf904-742d-45d1-8c0c-20238aba5377" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.PostgresFeedbackRepositoryTests" name="Schema_EnforcesRatingCommentUniquenessAndRequiredFields" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackDataSourceTests.RejectsConnectionsWithoutFullCertificateValidation(mode: &quot;Prefer&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="bdbd21bc-aea2-04f6-e0aa-33e9286346dd">
+      <Execution id="a7c1116c-837e-4a96-ade1-6ca121e29801" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackDataSourceTests" name="RejectsConnectionsWithoutFullCertificateValidation" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Development&quot;, sampleMode: &quot;not-a-boolean&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="b8871e2f-638c-0a53-ae9b-cdfb8c23bacc">
+      <Execution id="f74cc7e4-c88c-4a14-b077-aa5e1b16e6f5" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="UnsupportedConfiguration_FailsStartupClearly" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.UnknownEvent_ReturnsExactEmptySummary" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="2d5494a9-2018-d228-7afd-74c1d94016aa">
+      <Execution id="555b26ea-bcd5-49e3-b992-bd3b17169c55" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="UnknownEvent_ReturnsExactEmptySummary" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackDataSourceTests.RejectsConnectionsWithoutFullCertificateValidation(mode: &quot;Require&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="f0a2c8f1-df2d-83d9-58f9-c9fe5217d6be">
+      <Execution id="efa63537-d97a-4232-a1a8-6a8c2612a7a6" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackDataSourceTests" name="RejectsConnectionsWithoutFullCertificateValidation" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.EmptyFeedback_ReturnsNullAverageAndFiveZeroCounts" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="4dfa7b60-bbf4-fd2c-df3c-8210cdbaf988">
+      <Execution id="e1ed2a92-f309-4d9a-affc-44724e0a192d" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="EmptyFeedback_ReturnsNullAverageAndFiveZeroCounts" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.ResponseSerialization_PreservesFiveStringKeysAndNullAverage" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="14f5ac8b-858b-5e2d-a89a-fb5da4787edb">
+      <Execution id="c7670d8a-86ec-46bb-8cba-92df6a909946" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="ResponseSerialization_PreservesFiveStringKeysAndNullAverage" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackSummaryServiceTests.RepeatedRatings_ReturnsBreakdownAndUnroundedAverage" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="fd11ab7b-4f0c-dd9a-1f35-867c5c705986">
+      <Execution id="4b8b025d-fcaa-4d7b-869d-46b4829e309a" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackSummaryServiceTests" name="RepeatedRatings_ReturnsBreakdownAndUnroundedAverage" />
+    </UnitTest>
+    <UnitTest name="Feedback.Api.Tests.FeedbackEndpointTests.UnsupportedConfiguration_FailsStartupClearly(environment: &quot;Staging&quot;, sampleMode: &quot;true&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.api.tests\bin\debug\net10.0\feedback.api.tests.dll" id="739ab5bd-ee37-d8fe-5366-bb5961dc954a">
+      <Execution id="79766f33-e182-47e4-a915-69945ceb053e" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Feedback.Api.Tests.FeedbackEndpointTests" name="UnsupportedConfiguration_FailsStartupClearly" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="0e9ce10e-3a92-9bf7-258a-8f6d3c8cca9e" executionId="ff7a1dd4-b7bb-4adf-a070-b4c5a46bfc51" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2d5494a9-2018-d228-7afd-74c1d94016aa" executionId="555b26ea-bcd5-49e3-b992-bd3b17169c55" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="20d45542-9542-9162-539c-a601756141c2" executionId="4ed73d98-f6cd-4a54-8b9f-fd7f50822648" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b9ad53f4-7244-83dd-3eb9-a7aee78884ed" executionId="4e5fbc42-7f51-492a-a4ef-60ec0b97100e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="972a60d9-a7a9-8358-47bf-5063ecb5b3f0" executionId="1b8dc8f8-3cdb-4cec-abe5-48f8650a3b9a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9e7babf6-6e0e-52ce-d466-6db0d89235b4" executionId="3972aa57-e142-4d1d-aeb2-9fa67cc616a2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="63bd546f-708a-9717-733a-9a5b67e8b5a8" executionId="7c2cf904-742d-45d1-8c0c-20238aba5377" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e4fac642-c31f-fe56-225a-d9e0798a3177" executionId="59d6b0d8-a374-4861-beec-c3d2dedc0050" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="773c0583-bc4f-398a-fd55-5efb6de3d517" executionId="8be58cdc-b080-46c0-8522-2aab243a6314" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="768a2476-43d3-1ab5-d23f-24e164f6f6af" executionId="78944de4-3292-4ec7-a3f8-a4f2744513a2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6e9f69d4-b5e8-8a77-0495-de84b0b3fd3a" executionId="2c019db9-b643-432a-8f2a-c401c8f8c922" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cb505367-4ee6-3b12-3f45-ae6bcab7a63d" executionId="404d54c0-8d88-468c-a5d6-8e9f6001ffaa" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fd11ab7b-4f0c-dd9a-1f35-867c5c705986" executionId="4b8b025d-fcaa-4d7b-869d-46b4829e309a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b37be989-26c6-2f7d-2b28-dae7dc9ec066" executionId="3137d58c-7500-4329-a2a3-bfe4be379c91" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ff67dfcb-703d-88b5-3fbb-80a371c930fe" executionId="6ff1ab0f-d21f-4e11-a11a-62dd15f7f00f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="507a9396-7a6b-1654-0953-16d4ecc9852c" executionId="d4aa80fd-17c3-4674-b5ea-ea2c95e1230b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d7058e3f-c9d7-05e0-3615-ae31307970ea" executionId="9a7af40b-a4b0-4bf8-81ec-6419f423ed0e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4ce5e781-5879-fb4b-bae8-b6a4f955ef30" executionId="345cb5fa-df41-4ed9-9e5f-58aff1e619f2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="41dbd940-fc53-e89f-b1aa-a568c05f0d29" executionId="57caf825-c083-4763-b531-2b9e3c248efb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3ea69822-73a0-371f-da39-e7297a5bf1eb" executionId="5e291b8c-4e06-40ef-94e5-bcacf1c492a0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4dfa7b60-bbf4-fd2c-df3c-8210cdbaf988" executionId="e1ed2a92-f309-4d9a-affc-44724e0a192d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2ae14bff-8c7c-b2d3-2fed-7c0f65b974f5" executionId="1d03284f-5e18-468e-be41-e8465e222227" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="88954ad7-2a46-6f97-84ef-9c26d7b461f9" executionId="23d466b2-4f0c-46d9-a3ec-2813bc3b41fd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a5b04463-8ea0-05c4-4ed7-aa89271b8495" executionId="c4dc0db3-3fe0-41b9-9d84-9b5dafd30ac5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="770b2afa-225a-91ac-4c65-c27f2c875433" executionId="0d6f9ae8-a060-474a-96bf-3a8dde2c757f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c3046120-007f-4513-0b79-836a862c871e" executionId="6a18dcc5-7447-49c5-89c4-d3bd47bef4b4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f918252b-5a98-5ba6-ba9b-ccfc009f8535" executionId="6673839e-8df5-461e-8076-9955f152c805" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f0a2c8f1-df2d-83d9-58f9-c9fe5217d6be" executionId="efa63537-d97a-4232-a1a8-6a8c2612a7a6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5c93fa98-aae7-7347-ae1d-330834dc87b6" executionId="00b8ee51-7e36-49b5-b664-b657cd580590" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b8871e2f-638c-0a53-ae9b-cdfb8c23bacc" executionId="f74cc7e4-c88c-4a14-b077-aa5e1b16e6f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="98aa1a06-84b4-b5b4-aa81-504f42a9857d" executionId="01f5a70b-bff6-4df8-bd23-fe3f4805a4c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5ffb23e4-e3b5-9153-b11c-5a74b9e2d5c9" executionId="9a2f46b2-f14f-473d-87fe-c54e26b4bdfc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ef78cb9b-0d32-027c-4585-134731b4bc64" executionId="6c2d71d4-cfbe-42cb-9896-96d68b9af9e4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f2ada4ef-b258-70a1-0efc-31ec8a38dc57" executionId="6fe0b93d-29a8-4bda-9745-f02dfd8af9f7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="739ab5bd-ee37-d8fe-5366-bb5961dc954a" executionId="79766f33-e182-47e4-a915-69945ceb053e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b1e9edf1-57e6-3aaa-4766-e066833ff9a9" executionId="f844d079-5f3a-4cd7-8b0d-f434b1337a75" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="14f5ac8b-858b-5e2d-a89a-fb5da4787edb" executionId="c7670d8a-86ec-46bb-8cba-92df6a909946" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bdbd21bc-aea2-04f6-e0aa-33e9286346dd" executionId="a7c1116c-837e-4a96-ade1-6ca121e29801" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7497bf2b-491d-fd2f-4212-a16cf66ddba4" executionId="1ac2eecc-6d12-44f2-a1f8-a2d15a76d1cb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8354a425-f8e2-4760-ea52-ec9e81128e3e" executionId="f4f7dc70-b9a2-4da8-82a9-ed4141047cf2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="40" executed="36" passed="36" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:00.38]   Discovering: Feedback.Api.Tests&#xD;
+[xUnit.net 00:00:00.71]   Discovered:  Feedback.Api.Tests&#xD;
+[xUnit.net 00:00:00.85]   Starting:    Feedback.Api.Tests&#xD;
+warn: Feedback.Demo[0]&#xD;
+      Development demo: using fictional, nonpersistent feedback samples. No database is connected.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Demo&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+warn: Feedback.Demo[0]&#xD;
+      Development demo: using fictional, nonpersistent feedback samples. No database is connected.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Demo&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+warn: Feedback.Demo[0]&#xD;
+      Development demo: using fictional, nonpersistent feedback samples. No database is connected.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Demo&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+warn: Feedback.Demo[0]&#xD;
+      Development demo: using fictional, nonpersistent feedback samples. No database is connected.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Demo&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+warn: Feedback.Demo[0]&#xD;
+      Development demo: using fictional, nonpersistent feedback samples. No database is connected.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Demo&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+warn: Feedback.Demo[0]&#xD;
+      Development demo: using fictional, nonpersistent feedback samples. No database is connected.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Demo&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+warn: Feedback.Demo[0]&#xD;
+      Development demo: using fictional, nonpersistent feedback samples. No database is connected.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Demo&#xD;
+fail: Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddleware[1]&#xD;
+      An unhandled exception has occurred while executing the request.&#xD;
+      System.InvalidOperationException: Simulated repository failure.&#xD;
+         at Feedback.Api.Tests.FeedbackEndpointTests.FailingRepository.ListForEventAsync(Guid eventId, CancellationToken cancellationToken) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\FeedbackEndpointTests.cs:line 166&#xD;
+         at Feedback.Api.Application.FeedbackSummaryService.GetSummaryAsync(Guid eventId, CancellationToken cancellationToken) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Demo\Application\FeedbackSummaryService.cs:line 11&#xD;
+         at Program.&lt;&gt;c.&lt;&lt;&lt;Main&gt;$&gt;b__0_2&gt;d.MoveNext() in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Demo\Program.cs:line 44&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Http.RequestDelegateFactory.ExecuteTaskResult[T](Task`1 task, HttpContext httpContext)&#xD;
+         at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)&#xD;
+         at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+warn: Feedback.Demo[0]&#xD;
+      Development demo: using fictional, nonpersistent feedback samples. No database is connected.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Feedback.Demo&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[xUnit.net 00:00:06.95]       Dedicated PostgreSQL test connections are not configured; see database/feedback/README.md.&#xD;
+[xUnit.net 00:00:06.96]       Dedicated PostgreSQL test connections are not configured; see database/feedback/README.md.&#xD;
+[xUnit.net 00:00:06.96]       Dedicated PostgreSQL test connections are not configured; see database/feedback/README.md.&#xD;
+[xUnit.net 00:00:06.96]       Dedicated PostgreSQL test connections are not configured; see database/feedback/README.md.&#xD;
+[xUnit.net 00:00:06.96]   Finished:    Feedback.Api.Tests&#xD;
+Test 'Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys' was skipped in the test run.&#xD;
+Test 'Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection' was skipped in the test run.&#xD;
+Test 'Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields' was skipped in the test run.&#xD;
+Test 'Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields' was skipped in the test run.&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="MSI" outcome="Warning" timestamp="2026-12-04T09:10:53.8132381-05:00">
+        <Text>[xUnit.net 00:00:06.95]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="MSI" outcome="Warning" timestamp="2026-12-04T09:10:53.8188685-05:00">
+        <Text>[xUnit.net 00:00:06.95]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="MSI" outcome="Warning" timestamp="2026-12-04T09:10:53.8199514-05:00">
+        <Text>[xUnit.net 00:00:06.96]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields [SKIP]</Text>
+      </RunInfo>
+      <RunInfo computerName="MSI" outcome="Warning" timestamp="2026-12-04T09:10:53.8209015-05:00">
+        <Text>[xUnit.net 00:00:06.96]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields [SKIP]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

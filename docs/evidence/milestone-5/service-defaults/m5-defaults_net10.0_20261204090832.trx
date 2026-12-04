@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="98789301-2a3a-49e8-8ee2-1451a3836048" name="dylan@MSI 2026-12-04 09:08:30" runUser="MSI\dylan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-04T09:08:30.8002443-05:00" queuing="2026-12-04T09:08:30.8002449-05:00" start="2026-12-04T09:08:16.5579987-05:00" finish="2026-12-04T09:08:32.3092025-05:00" />
+  <TestSettings name="default" id="3278f27e-15ba-4342-b4f0-895445915a53">
+    <Deployment runDeploymentRoot="dylan_MSI_2026-12-04_09_08_30" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="28c0be66-8a54-4e30-b352-663d5e76b1ba" testId="d1ac5cfb-6ce2-0278-0ebb-6b2a27cb1cfd" testName="Profile.E2ETests.CrossDeviceJourneyTests.AnotherUserCannotReadOrReplacePictureAndOwnerDataRemainsUnchanged" computerName="MSI" duration="00:00:04.6369642" startTime="2026-12-04T09:08:26.4413906-05:00" endTime="2026-12-04T09:08:31.0994668-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="28c0be66-8a54-4e30-b352-663d5e76b1ba" />
+    <UnitTestResult executionId="0f784329-d7de-4966-841d-5f8394e1f04b" testId="5ab53beb-4328-b055-d6bd-c44ee3c786f8" testName="Profile.E2ETests.ProfileClientOriginTests.DevelopmentSettingsAllowOnlyConfiguredClientOrigins(origin: &quot;http://localhost:5175&quot;, allowed: True)" computerName="MSI" duration="00:00:04.2165652" startTime="2026-12-04T09:08:26.4397351-05:00" endTime="2026-12-04T09:08:30.7079636-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0f784329-d7de-4966-841d-5f8394e1f04b" />
+    <UnitTestResult executionId="69539895-1a5c-45df-bec7-8c887e21c6ab" testId="574d4b85-401f-2607-1e6b-a3728b2be530" testName="Profile.E2ETests.ProfileClientOriginTests.DevelopmentSettingsAllowOnlyConfiguredClientOrigins(origin: &quot;http://localhost:5999&quot;, allowed: False)" computerName="MSI" duration="00:00:00.0966195" startTime="2026-12-04T09:08:31.1613587-05:00" endTime="2026-12-04T09:08:31.4004373-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="69539895-1a5c-45df-bec7-8c887e21c6ab" />
+    <UnitTestResult executionId="c116cdf9-c1f5-4e60-8e34-c592737eda66" testId="d76e2e29-f5e1-decd-dda8-dbd5f77c1eba" testName="Profile.E2ETests.CrossDeviceJourneyTests.IndependentDevicesSeeReplacementAndLocalSignOutDoesNotSignOutOtherDevice" computerName="MSI" duration="00:00:00.7068118" startTime="2026-12-04T09:08:31.1121795-05:00" endTime="2026-12-04T09:08:31.8213981-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c116cdf9-c1f5-4e60-8e34-c592737eda66" />
+    <UnitTestResult executionId="95e4eaf5-9a8f-4c36-8594-9c47f590973d" testId="b5f09ec6-6956-6110-b612-ff1c38fefcf2" testName="Profile.E2ETests.CrossDeviceJourneyTests.InvalidReplacementLeavesOtherDeviceOnPreviousPicture" computerName="MSI" duration="00:00:00.2401453" startTime="2026-12-04T09:08:31.8220217-05:00" endTime="2026-12-04T09:08:32.0840111-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="95e4eaf5-9a8f-4c36-8594-9c47f590973d" />
+    <UnitTestResult executionId="953af20b-6899-4cd2-acd7-0511183ceb3a" testId="c3d61fdf-983b-7147-ff50-99b95366724e" testName="Profile.E2ETests.ProfileClientOriginTests.DevelopmentSettingsAllowOnlyConfiguredClientOrigins(origin: &quot;http://localhost:5177&quot;, allowed: True)" computerName="MSI" duration="00:00:00.3844595" startTime="2026-12-04T09:08:30.7715397-05:00" endTime="2026-12-04T09:08:31.1603330-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="953af20b-6899-4cd2-acd7-0511183ceb3a" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Profile.E2ETests.ProfileClientOriginTests.DevelopmentSettingsAllowOnlyConfiguredClientOrigins(origin: &quot;http://localhost:5999&quot;, allowed: False)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\profile.e2etests\bin\debug\net10.0\profile.e2etests.dll" id="574d4b85-401f-2607-1e6b-a3728b2be530">
+      <Execution id="69539895-1a5c-45df-bec7-8c887e21c6ab" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Profile.E2ETests.ProfileClientOriginTests" name="DevelopmentSettingsAllowOnlyConfiguredClientOrigins" />
+    </UnitTest>
+    <UnitTest name="Profile.E2ETests.CrossDeviceJourneyTests.IndependentDevicesSeeReplacementAndLocalSignOutDoesNotSignOutOtherDevice" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\profile.e2etests\bin\debug\net10.0\profile.e2etests.dll" id="d76e2e29-f5e1-decd-dda8-dbd5f77c1eba">
+      <Execution id="c116cdf9-c1f5-4e60-8e34-c592737eda66" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Profile.E2ETests.CrossDeviceJourneyTests" name="IndependentDevicesSeeReplacementAndLocalSignOutDoesNotSignOutOtherDevice" />
+    </UnitTest>
+    <UnitTest name="Profile.E2ETests.CrossDeviceJourneyTests.InvalidReplacementLeavesOtherDeviceOnPreviousPicture" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\profile.e2etests\bin\debug\net10.0\profile.e2etests.dll" id="b5f09ec6-6956-6110-b612-ff1c38fefcf2">
+      <Execution id="95e4eaf5-9a8f-4c36-8594-9c47f590973d" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Profile.E2ETests.CrossDeviceJourneyTests" name="InvalidReplacementLeavesOtherDeviceOnPreviousPicture" />
+    </UnitTest>
+    <UnitTest name="Profile.E2ETests.ProfileClientOriginTests.DevelopmentSettingsAllowOnlyConfiguredClientOrigins(origin: &quot;http://localhost:5175&quot;, allowed: True)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\profile.e2etests\bin\debug\net10.0\profile.e2etests.dll" id="5ab53beb-4328-b055-d6bd-c44ee3c786f8">
+      <Execution id="0f784329-d7de-4966-841d-5f8394e1f04b" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Profile.E2ETests.ProfileClientOriginTests" name="DevelopmentSettingsAllowOnlyConfiguredClientOrigins" />
+    </UnitTest>
+    <UnitTest name="Profile.E2ETests.CrossDeviceJourneyTests.AnotherUserCannotReadOrReplacePictureAndOwnerDataRemainsUnchanged" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\profile.e2etests\bin\debug\net10.0\profile.e2etests.dll" id="d1ac5cfb-6ce2-0278-0ebb-6b2a27cb1cfd">
+      <Execution id="28c0be66-8a54-4e30-b352-663d5e76b1ba" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Profile.E2ETests.CrossDeviceJourneyTests" name="AnotherUserCannotReadOrReplacePictureAndOwnerDataRemainsUnchanged" />
+    </UnitTest>
+    <UnitTest name="Profile.E2ETests.ProfileClientOriginTests.DevelopmentSettingsAllowOnlyConfiguredClientOrigins(origin: &quot;http://localhost:5177&quot;, allowed: True)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\profile.e2etests\bin\debug\net10.0\profile.e2etests.dll" id="c3d61fdf-983b-7147-ff50-99b95366724e">
+      <Execution id="953af20b-6899-4cd2-acd7-0511183ceb3a" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Profile.E2ETests.ProfileClientOriginTests" name="DevelopmentSettingsAllowOnlyConfiguredClientOrigins" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="d1ac5cfb-6ce2-0278-0ebb-6b2a27cb1cfd" executionId="28c0be66-8a54-4e30-b352-663d5e76b1ba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5ab53beb-4328-b055-d6bd-c44ee3c786f8" executionId="0f784329-d7de-4966-841d-5f8394e1f04b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="574d4b85-401f-2607-1e6b-a3728b2be530" executionId="69539895-1a5c-45df-bec7-8c887e21c6ab" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d76e2e29-f5e1-decd-dda8-dbd5f77c1eba" executionId="c116cdf9-c1f5-4e60-8e34-c592737eda66" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b5f09ec6-6956-6110-b612-ff1c38fefcf2" executionId="95e4eaf5-9a8f-4c36-8594-9c47f590973d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c3d61fdf-983b-7147-ff50-99b95366724e" executionId="953af20b-6899-4cd2-acd7-0511183ceb3a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="6" executed="6" passed="6" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:02.19]   Discovering: Profile.E2ETests&#xD;
+[xUnit.net 00:00:02.34]   Discovered:  Profile.E2ETests&#xD;
+[xUnit.net 00:00:02.39]   Starting:    Profile.E2ETests&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]&#xD;
+      Hosting starting&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\dylan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Profile.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Profile.Api&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]&#xD;
+      Hosting started&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 OPTIONS http://localhost/profiles/0ee00f85-97f9-464a-8c1c-b44a41a9b0e0/picture - - -&#xD;
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]&#xD;
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.&#xD;
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[4]&#xD;
+      CORS policy execution successful.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 OPTIONS http://localhost/profiles/0ee00f85-97f9-464a-8c1c-b44a41a9b0e0/picture - 204 - - 135.0666ms&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]&#xD;
+      Hosting starting&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\dylan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Profile.Api&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]&#xD;
+      Hosting started&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 OPTIONS http://localhost/profiles/7fea2569-1531-43cc-bfa4-5b2b24510826/picture - - -&#xD;
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[4]&#xD;
+      CORS policy execution successful.&#xD;
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]&#xD;
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 OPTIONS http://localhost/profiles/7fea2569-1531-43cc-bfa4-5b2b24510826/picture - 204 - - 46.0670ms&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]&#xD;
+      Hosting starting&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\dylan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Profile.Api&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]&#xD;
+      Hosting started&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 OPTIONS http://localhost/profiles/e513aad6-a2bd-49c0-b1b3-c65b55a18471/picture - - -&#xD;
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[5]&#xD;
+      CORS policy execution failed.&#xD;
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[6]&#xD;
+      Request origin http://localhost:5999 does not have permission to access the resource.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 OPTIONS http://localhost/profiles/e513aad6-a2bd-49c0-b1b3-c65b55a18471/picture - 204 - - 11.8254ms&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Profile.Api&#xD;
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]&#xD;
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.&#xD;
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]&#xD;
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.&#xD;
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]&#xD;
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Testing&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\src\Profile.Api&#xD;
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]&#xD;
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.&#xD;
+warn: Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware[9]&#xD;
+      A request body size limit could not be applied. This server does not support the IHttpMaxRequestBodySizeFeature.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[xUnit.net 00:00:08.12]   Finished:    Profile.E2ETests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

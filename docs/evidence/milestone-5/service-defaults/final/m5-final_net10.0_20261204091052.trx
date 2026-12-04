@@ -1,0 +1,292 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="bb4bed90-9579-4fbd-a025-fce85b1355aa" name="dylan@MSI 2026-12-04 09:10:50" runUser="MSI\dylan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-04T09:10:50.0811764-05:00" queuing="2026-12-04T09:10:50.0811770-05:00" start="2026-12-04T09:10:45.0393334-05:00" finish="2026-12-04T09:10:51.2930673-05:00" />
+  <TestSettings name="default" id="6beba2fc-5728-46b4-9c39-9a932a2d2cef">
+    <Deployment runDeploymentRoot="dylan_MSI_2026-12-04_09_10_50" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="32304281-12a2-44df-8c3d-b2ab2e9fe6c7" testId="ee84cafb-0f84-9532-652b-907329d91819" testName="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Development&quot;, path: &quot;/health&quot;)" computerName="MSI" duration="00:00:01.1444326" startTime="2026-12-04T09:10:48.1163799-05:00" endTime="2026-12-04T09:10:49.3418774-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="32304281-12a2-44df-8c3d-b2ab2e9fe6c7">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: MethodNotAllowed&#xD;
+Actual:   InternalServerError</Message>
+          <StackTrace>   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 31&#xD;
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 32&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="78ae7718-f3be-4bd2-b180-85cd9741795f" testId="a488a84f-8021-d2b1-417e-b31a5377282a" testName="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Production&quot;, path: &quot;/health&quot;)" computerName="MSI" duration="00:00:00.3614930" startTime="2026-12-04T09:10:49.3965157-05:00" endTime="2026-12-04T09:10:49.8409910-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="78ae7718-f3be-4bd2-b180-85cd9741795f">
+      <Output>
+        <ErrorInfo>
+          <Message>System.InvalidOperationException : Unable to find the required 'IAuthenticationService' service. Please add all the required services by calling 'IServiceCollection.AddAuthentication' in the application startup code.</Message>
+          <StackTrace>   at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.GetAuthenticationService(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.ChallengeAsync(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.&lt;&gt;c__DisplayClass0_0.&lt;&lt;HandleAsync&gt;g__Handle|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 31&#xD;
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 32&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="2eba7907-3961-43a6-a2a6-141ed53880a8" testId="7f5a23d2-1e67-9415-4e72-a2c6897aa4e9" testName="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Development&quot;, path: &quot;/alive&quot;)" computerName="MSI" duration="00:00:00.2031017" startTime="2026-12-04T09:10:50.2454159-05:00" endTime="2026-12-04T09:10:50.5809483-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2eba7907-3961-43a6-a2a6-141ed53880a8">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: MethodNotAllowed&#xD;
+Actual:   InternalServerError</Message>
+          <StackTrace>   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 31&#xD;
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 32&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="dc9ff2db-c145-4897-94b1-9a337ee47183" testId="67f323df-c626-544e-a393-ffb70f4a8664" testName="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Production&quot;, path: &quot;/alive&quot;)" computerName="MSI" duration="00:00:00.3647646" startTime="2026-12-04T09:10:49.8458425-05:00" endTime="2026-12-04T09:10:50.2421725-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dc9ff2db-c145-4897-94b1-9a337ee47183">
+      <Output>
+        <ErrorInfo>
+          <Message>System.InvalidOperationException : Unable to find the required 'IAuthenticationService' service. Please add all the required services by calling 'IServiceCollection.AddAuthentication' in the application startup code.</Message>
+          <StackTrace>   at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.GetAuthenticationService(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.ChallengeAsync(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.&lt;&gt;c__DisplayClass0_0.&lt;&lt;HandleAsync&gt;g__Handle|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+   at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+--- End of stack trace from previous location ---&#xD;
+   at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+   at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 31&#xD;
+   at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path) in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs:line 32&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="102c28ed-9941-4413-894e-c69d073ff3b7" testId="b4342757-e51c-856b-6fc4-c3dffc0b0dd3" testName="ServiceDefaults.Tests.ProbeTests.ReadinessFailure_DoesNotLeakDetails_AndLivenessRemainsHealthy" computerName="MSI" duration="00:00:00.3085124" startTime="2026-12-04T09:10:50.5852987-05:00" endTime="2026-12-04T09:10:51.0307308-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="102c28ed-9941-4413-894e-c69d073ff3b7" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Production&quot;, path: &quot;/health&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="a488a84f-8021-d2b1-417e-b31a5377282a">
+      <Execution id="78ae7718-f3be-4bd2-b180-85cd9741795f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus" />
+    </UnitTest>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Development&quot;, path: &quot;/alive&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="7f5a23d2-1e67-9415-4e72-a2c6897aa4e9">
+      <Execution id="2eba7907-3961-43a6-a2a6-141ed53880a8" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus" />
+    </UnitTest>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.ReadinessFailure_DoesNotLeakDetails_AndLivenessRemainsHealthy" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="b4342757-e51c-856b-6fc4-c3dffc0b0dd3">
+      <Execution id="102c28ed-9941-4413-894e-c69d073ff3b7" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="ReadinessFailure_DoesNotLeakDetails_AndLivenessRemainsHealthy" />
+    </UnitTest>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Development&quot;, path: &quot;/health&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="ee84cafb-0f84-9532-652b-907329d91819">
+      <Execution id="32304281-12a2-44df-8c3d-b2ab2e9fe6c7" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus" />
+    </UnitTest>
+    <UnitTest name="ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: &quot;Production&quot;, path: &quot;/alive&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\servicedefaults.tests\bin\debug\net10.0\servicedefaults.tests.dll" id="67f323df-c626-544e-a393-ffb70f4a8664">
+      <Execution id="dc9ff2db-c145-4897-94b1-9a337ee47183" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="ServiceDefaults.Tests.ProbeTests" name="Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="ee84cafb-0f84-9532-652b-907329d91819" executionId="32304281-12a2-44df-8c3d-b2ab2e9fe6c7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a488a84f-8021-d2b1-417e-b31a5377282a" executionId="78ae7718-f3be-4bd2-b180-85cd9741795f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f5a23d2-1e67-9415-4e72-a2c6897aa4e9" executionId="2eba7907-3961-43a6-a2a6-141ed53880a8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="67f323df-c626-544e-a393-ffb70f4a8664" executionId="dc9ff2db-c145-4897-94b1-9a337ee47183" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b4342757-e51c-856b-6fc4-c3dffc0b0dd3" executionId="102c28ed-9941-4413-894e-c69d073ff3b7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="5" executed="5" passed="1" failed="4" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:00.25]   Discovering: ServiceDefaults.Tests&#xD;
+[xUnit.net 00:00:00.57]   Discovered:  ServiceDefaults.Tests&#xD;
+[xUnit.net 00:00:00.66]   Starting:    ServiceDefaults.Tests&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/health - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/health - 200 - application/json;+charset=utf-8 165.9593ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/health - - -&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+fail: Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddleware[1]&#xD;
+      An unhandled exception has occurred while executing the request.&#xD;
+      System.InvalidOperationException: Unable to find the required 'IAuthenticationService' service. Please add all the required services by calling 'IServiceCollection.AddAuthentication' in the application startup code.&#xD;
+         at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.GetAuthenticationService(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.ChallengeAsync(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.&lt;&gt;c__DisplayClass0_0.&lt;&lt;HandleAsync&gt;g__Handle|0&gt;d.MoveNext()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/health - 500 - text/plain;+charset=utf-8 124.7443ms&#xD;
+[xUnit.net 00:00:01.95]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:00:01.95]       Expected: MethodNotAllowed&#xD;
+[xUnit.net 00:00:01.95]       Actual:   InternalServerError&#xD;
+[xUnit.net 00:00:01.95]       Stack Trace:&#xD;
+[xUnit.net 00:00:01.95]         C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs(31,0): at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path)&#xD;
+[xUnit.net 00:00:01.95]         C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs(32,0): at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path)&#xD;
+[xUnit.net 00:00:01.95]         --- End of stack trace from previous location ---&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/health - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/health - 200 - application/json;+charset=utf-8 54.0229ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/health - - -&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/health - 200 - - 3.0882ms&#xD;
+[xUnit.net 00:00:02.44]       System.InvalidOperationException : Unable to find the required 'IAuthenticationService' service. Please add all the required services by calling 'IServiceCollection.AddAuthentication' in the application startup code.&#xD;
+[xUnit.net 00:00:02.44]       Stack Trace:&#xD;
+[xUnit.net 00:00:02.44]            at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.GetAuthenticationService(HttpContext context)&#xD;
+[xUnit.net 00:00:02.44]            at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.ChallengeAsync(HttpContext context)&#xD;
+[xUnit.net 00:00:02.44]            at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.&lt;&gt;c__DisplayClass0_0.&lt;&lt;HandleAsync&gt;g__Handle|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:02.44]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.44]            at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:02.44]            at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:02.44]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.44]            at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.44]            at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+[xUnit.net 00:00:02.44]         C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs(31,0): at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path)&#xD;
+[xUnit.net 00:00:02.44]         C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs(32,0): at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path)&#xD;
+[xUnit.net 00:00:02.44]         --- End of stack trace from previous location ---&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/alive - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/alive - 200 - application/json;+charset=utf-8 82.7484ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/alive - - -&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/alive - 200 - - 1.9112ms&#xD;
+[xUnit.net 00:00:02.84]       System.InvalidOperationException : Unable to find the required 'IAuthenticationService' service. Please add all the required services by calling 'IServiceCollection.AddAuthentication' in the application startup code.&#xD;
+[xUnit.net 00:00:02.84]       Stack Trace:&#xD;
+[xUnit.net 00:00:02.84]            at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.GetAuthenticationService(HttpContext context)&#xD;
+[xUnit.net 00:00:02.84]            at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.ChallengeAsync(HttpContext context)&#xD;
+[xUnit.net 00:00:02.84]            at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.&lt;&gt;c__DisplayClass0_0.&lt;&lt;HandleAsync&gt;g__Handle|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:02.84]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.84]            at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+[xUnit.net 00:00:02.84]            at Microsoft.AspNetCore.TestHost.HttpContextBuilder.&lt;&gt;c__DisplayClass23_0.&lt;&lt;SendAsync&gt;g__RunRequestAsync|0&gt;d.MoveNext()&#xD;
+[xUnit.net 00:00:02.84]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:00:02.84]            at Microsoft.AspNetCore.TestHost.ClientHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)&#xD;
+[xUnit.net 00:00:02.84]            at System.Net.Http.HttpClient.&lt;SendAsync&gt;g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)&#xD;
+[xUnit.net 00:00:02.84]         C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs(31,0): at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path)&#xD;
+[xUnit.net 00:00:02.84]         C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs(32,0): at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path)&#xD;
+[xUnit.net 00:00:02.84]         --- End of stack trace from previous location ---&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/alive - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/alive - 200 - application/json;+charset=utf-8 32.1721ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/alive - - -&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+fail: Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddleware[1]&#xD;
+      An unhandled exception has occurred while executing the request.&#xD;
+      System.InvalidOperationException: Unable to find the required 'IAuthenticationService' service. Please add all the required services by calling 'IServiceCollection.AddAuthentication' in the application startup code.&#xD;
+         at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.GetAuthenticationService(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Authentication.AuthenticationHttpContextExtensions.ChallengeAsync(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Authorization.Policy.AuthorizationMiddlewareResultHandler.&lt;&gt;c__DisplayClass0_0.&lt;&lt;HandleAsync&gt;g__Handle|0&gt;d.MoveNext()&#xD;
+      --- End of stack trace from previous location ---&#xD;
+         at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)&#xD;
+         at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/alive - 500 - text/plain;+charset=utf-8 2.9812ms&#xD;
+[xUnit.net 00:00:03.18]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:00:03.18]       Expected: MethodNotAllowed&#xD;
+[xUnit.net 00:00:03.18]       Actual:   InternalServerError&#xD;
+[xUnit.net 00:00:03.18]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.18]         C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs(31,0): at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path)&#xD;
+[xUnit.net 00:00:03.18]         C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\ProbeTests.cs(32,0): at ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(String environment, String path)&#xD;
+[xUnit.net 00:00:03.18]         --- End of stack trace from previous location ---&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/health - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /health'&#xD;
+fail: Microsoft.Extensions.Diagnostics.HealthChecks.DefaultHealthCheckService[103]&#xD;
+      Health check private-dependency with status Unhealthy completed after 0.1773ms with message 'sensitive diagnostic'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 503.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /health'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/health - 503 - application/json;+charset=utf-8 78.6670ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/alive - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.JsonResult[3]&#xD;
+      Writing value of type 'ServiceHealthResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /alive'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/alive - 200 - application/json;+charset=utf-8 2.7225ms&#xD;
+[xUnit.net 00:00:03.65]   Finished:    ServiceDefaults.Tests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="MSI" outcome="Error" timestamp="2026-12-04T09:10:49.3477674-05:00">
+        <Text>[xUnit.net 00:00:01.94]     ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Development", path: "/health") [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="MSI" outcome="Error" timestamp="2026-12-04T09:10:49.8419072-05:00">
+        <Text>[xUnit.net 00:00:02.44]     ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Production", path: "/health") [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="MSI" outcome="Error" timestamp="2026-12-04T09:10:50.2431259-05:00">
+        <Text>[xUnit.net 00:00:02.84]     ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Production", path: "/alive") [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="MSI" outcome="Error" timestamp="2026-12-04T09:10:50.5816060-05:00">
+        <Text>[xUnit.net 00:00:03.18]     ServiceDefaults.Tests.ProbeTests.Probes_WithoutIdentityOrDatabase_ReturnMinimalHealthyStatus(environment: "Development", path: "/alive") [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>
