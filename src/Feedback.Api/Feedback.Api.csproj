@@ -25,5 +25,6 @@
 
   <ItemGroup>
     <ProjectReference Include="../ServiceDefaults/ServiceDefaults.csproj" />
+    <ProjectReference Include="../Contracts/Contracts.csproj" />
   </ItemGroup>
 </Project>

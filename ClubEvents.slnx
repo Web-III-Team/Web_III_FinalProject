@@ -4,6 +4,7 @@
     <Project Path="src/Attendance.Api/Attendance.Api.csproj" />
     <Project Path="src/Attendance.Data/Attendance.Data.csproj" />
     <Project Path="src/Attendance.Domain/Attendance.Domain.csproj" />
+    <Project Path="src/Contracts/Contracts.csproj" />
     <Project Path="src/Clubs.Api/Clubs.Api.csproj" />
     <Project Path="src/Clubs.Data/Clubs.Data.csproj" />
     <Project Path="src/Clubs.Domain/Clubs.Domain.csproj" />
@@ -29,6 +30,7 @@
     <Project Path="tests/Attendance.IntegrationTests/Attendance.IntegrationTests.csproj" />
     <Project Path="tests/Attendance.UnitTests/Attendance.UnitTests.csproj" />
     <Project Path="tests/Clubs.IntegrationTests/Clubs.IntegrationTests.csproj" />
+    <Project Path="tests/Contracts.Tests/Contracts.Tests.csproj" />
     <Project Path="tests/Clubs.UnitTests/Clubs.UnitTests.csproj" />
     <Project Path="tests/Events.IntegrationTests/Events.IntegrationTests.csproj" />
     <Project Path="tests/Events.UnitTests/Events.UnitTests.csproj" />

@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Contracts\Contracts.csproj" />
+    <!-- Providers: only their response types are used, to prove they still satisfy the shared contracts.
+         Aliased because Registration and Attendance both declare a global Program class. -->
+    <ProjectReference Include="..\..\src\Clubs.Api\Clubs.Api.csproj" Aliases="ClubsProvider" />
+    <ProjectReference Include="..\..\src\Events.Api\Events.Api.csproj" Aliases="EventsProvider" />
+    <ProjectReference Include="..\..\src\Registration.Api\Registration.Api.csproj" Aliases="RegistrationProvider" />
+    <ProjectReference Include="..\..\src\Attendance.Api\Attendance.Api.csproj" Aliases="AttendanceProvider" />
+  </ItemGroup>
+
+</Project>

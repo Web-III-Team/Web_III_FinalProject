@@ -4,6 +4,7 @@ using System.Net.Http.Json;
 using Attendance.Api.Contracts;
 using Attendance.Domain.Entities;
 using Attendance.Domain.Services;
+using ClubEvents.Contracts.Events;
 
 namespace Attendance.Api.Services;
 
@@ -33,7 +34,7 @@ public sealed class CheckInSessionService(ICheckInSessionRepository repository, 
                 return (null, new(403, "Event Planning access denied.", "event_access_denied"));
             if (!response.IsSuccessStatusCode)
                 return (null, new(503, "Event Planning is unavailable.", "dependency_unavailable"));
-            var info = await response.Content.ReadFromJsonAsync<EventStatus>(cancellationToken: ct);
+            var info = await response.Content.ReadFromJsonAsync<EventStatusContract>(cancellationToken: ct);
             if (info?.Id != eventId || string.IsNullOrWhiteSpace(info.Status))
                 return (null, new(503, "Event Planning is unavailable.", "dependency_unavailable"));
             if (!string.Equals(info.Status, "published", StringComparison.OrdinalIgnoreCase))
@@ -58,5 +59,4 @@ public sealed class CheckInSessionService(ICheckInSessionRepository repository, 
         return session is null ? null : Map(session);
     }
     private static SessionResponse Map(CheckInSession x) => new(x.EventId, x.Status, x.OpenedAt, x.ClosedAt);
-    private sealed record EventStatus(Guid Id, string Status);
 }

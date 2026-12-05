@@ -1,6 +1,7 @@
 using System.Net;
 using System.Net.Http.Headers;
 using System.Text.Json;
+using ClubEvents.Contracts.Clubs;
 
 namespace Events.Api.Integration;
 
@@ -23,7 +24,7 @@ public sealed class HttpClubEligibilityClient(HttpClient httpClient, IConfigurat
             using var response = await httpClient.SendAsync(request, ct);
             if (response.StatusCode == HttpStatusCode.NotFound) return ClubEligibilityResult.ClubNotFound;
             if (response.StatusCode != HttpStatusCode.OK) return ClubEligibilityResult.Unavailable;
-            var body = await response.Content.ReadFromJsonAsync<EligibilityPayload>(cancellationToken: ct);
+            var body = await response.Content.ReadFromJsonAsync<OrganizerEligibilityContract>(cancellationToken: ct);
             if (body is null || body.ClubId != clubId || body.OrganizerId != organizerId ||
                 body.IsActive is null || body.IsOrganizer is null)
                 return ClubEligibilityResult.Unavailable;
@@ -50,6 +51,4 @@ public sealed class HttpClubEligibilityClient(HttpClient httpClient, IConfigurat
         baseUrl = new Uri(candidate.AbsoluteUri.TrimEnd('/') + "/");
         return true;
     }
-
-    private sealed record EligibilityPayload(Guid? ClubId, Guid? OrganizerId, bool? IsActive, bool? IsOrganizer);
 }
