@@ -4,29 +4,28 @@ Seven services for managing club events at John Abbott College.
 
 ## Milestone 5 Quick Start
 
-The planned local entry point is `aspire run`. This draft covers the startup
-flow to verify once the [AppHost](https://github.com/Web-III-Team/Web_III_FinalProject/issues/105)
-lands. Use the standalone example or the Milestone 3 instructions below to run
-services in the meantime.
+The Aspire AppHost starts the React client, seven APIs, and their local
+PostgreSQL databases. Use the standalone example to work on one service.
 
 ### Run the full application with Aspire
 
-Use the .NET 10 SDK, the Aspire CLI, Node.js with npm, and a running
-container runtime for the local PostgreSQL resources. The final instructions
-will include the environment configuration from
-[M5-05](https://github.com/Web-III-Team/Web_III_FinalProject/issues/107).
-
-On `feature/milestone-5-aspire-azure`, open a terminal at the repository root
-and start Aspire from the AppHost directory.
+Use the .NET 10 SDK selected by `global.json`, Node.js 22.12+ with npm, and a
+running Linux container engine. From the repository root:
 
 ```sh
-cd src/AppHost
-aspire run
+dotnet tool restore
+dotnet dev-certs https --trust
+dotnet tool run aspire -- run
 ```
 
-Open the dashboard URL printed in the terminal. The expected result is a
-healthy React frontend, seven APIs, and seven PostgreSQL databases. Open the
-frontend from the dashboard to check a workflow that calls more than one API.
+Open the dashboard URL printed in the terminal. The `database-setup` resource
+applies the local schemas before the APIs start. The React client is at
+`http://localhost:5175`. The database volumes preserve data across restarts.
+
+For sign-in and private Profile uploads, set the AppHost parameters in
+[Configuration and secrets](docs/configuration.md#whole-system-aspire-run).
+Without those parameters you can still start the stack and check the
+dashboard and service health.
 
 ### Run a standalone API
 
@@ -227,7 +226,7 @@ See [`docs/architecture-reflection.md`](docs/architecture-reflection.md) for a d
 
 ## Solution Structure
 
-The Milestone 5 plan adds three projects under `src/`:
+Milestone 5 adds three projects under `src/`:
 
 | Project | Purpose |
 |---|---|
@@ -243,7 +242,7 @@ ClubEvents.slnx
 │   ├── Attendance.Api/       # Dylan — Attendance API
 │   ├── Attendance.Data/
 │   ├── Attendance.Domain/
-│   ├── ClubEvents.Client/    # React frontend planned for Aspire
+│   ├── ClubEvents.Client/    # React frontend launched by Aspire
 │   ├── Clubs.Api/            # Felipe — Club Registry API (port 5101)
 │   ├── Clubs.Data/
 │   ├── Clubs.Domain/

@@ -9,7 +9,7 @@ using ClubEvents.Contracts.Registration;
 namespace Attendance.Api.Services;
 
 public sealed class AttendanceService(IAttendanceRecordRepository records, IHttpClientFactory clients,
-    IConfiguration config, TimeProvider clock)
+    IConfiguration config, TimeProvider clock, IHostEnvironment environment)
 {
     public async Task<(AttendanceResponse? Value, ApiErrorResponse? Error)> CheckInAsync(
         Guid eventId, Guid registrationId, string accessToken, CancellationToken ct)
@@ -18,7 +18,8 @@ public sealed class AttendanceService(IAttendanceRecordRepository records, IHttp
             return (null, new(400, "Event and registration IDs are required.", "invalid_check_in"));
         var baseUrl = config["Registration:BaseUrl"];
         if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var uri) ||
-            (uri.Scheme != Uri.UriSchemeHttps && !(uri.Scheme == Uri.UriSchemeHttp && uri.Host == "localhost")))
+            (uri.Scheme != Uri.UriSchemeHttps && !(uri.Scheme == Uri.UriSchemeHttp && uri.Host == "localhost")
+                && !environment.IsLocalAspireEndpoint(uri, "registration")))
             return (null, new(503, "Registration is not configured.", "dependency_unavailable"));
         RegistrationLookupContract? registration;
         try

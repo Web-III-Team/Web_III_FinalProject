@@ -1,11 +1,9 @@
 # Milestone 5 AppHost wiring plan
 
 Work item [M5-03 (#105)](https://github.com/Web-III-Team/Web_III_FinalProject/issues/105).
-ServiceDefaults is on the milestone branch through [PR #110](https://github.com/Web-III-Team/Web_III_FinalProject/pull/110).
-Start implementation after [Contracts (#104)](https://github.com/Web-III-Team/Web_III_FinalProject/issues/104)
-is reviewed and merged. The resource names and frontend port below are proposed
-for team review. The APIs' current configuration keys and dependencies come
-from the code on the milestone branch.
+The AppHost builds on the merged ServiceDefaults and Contracts work.
+The tables below record the implemented local resource names, frontend port,
+and API configuration keys. See [local validation](evidence/milestone-5/apphost-local.md).
 
 ## API and PostgreSQL resources
 
