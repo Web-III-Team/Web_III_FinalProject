@@ -21,6 +21,9 @@ try {
         Assert-Artifact ($taskBicep -match 'allowInsecure: false') "$taskService HTTPS ingress"
         Assert-Artifact ($taskBicep -match "name: 'ConnectionStrings__$($taskConnections[$taskService])'\s+secretRef:") "$taskService secret connection"
         Assert-Artifact ($taskBicep -match "name: 'ASPNETCORE_ENVIRONMENT'\s+value: 'Production'") "$taskService production environment"
+        $taskMinimum = if ($taskService -eq 'profile') { 1 } else { 0 }
+        Assert-Artifact ($taskBicep -match "minReplicas: $taskMinimum") "$taskService intended idle scaling"
+        Assert-Artifact ($taskBicep -match 'maxReplicas: 1') "$taskService classroom replica cap"
         Assert-Artifact ($taskBicep -match "path: '/alive'" -and $taskBicep -match "path: '/health'" -and $taskBicep -match "name: 'Host'\s+value: 'localhost'") "$taskService explicit host-compatible probes"
     }
     foreach ($taskLink in @(@('events','clubs'),@('registration','events'),@('attendance','events'),@('attendance','registration'),@('feedback','attendance'))) {
@@ -29,6 +32,8 @@ try {
     }
     $taskClient = Get-Content -Raw (Join-Path $taskOutput 'client/client.bicep')
     Assert-Artifact ($taskClient -match 'external: true') 'client public ingress'
+    Assert-Artifact ($taskClient -match 'allowInsecure: false') 'client HTTPS ingress'
+    Assert-Artifact ($taskClient -match 'minReplicas: 0' -and $taskClient -match 'maxReplicas: 1') 'client bounded idle scaling'
     Assert-Artifact ($taskClient -notmatch 'service_role|service-role|ConnectionStrings__|Supabase__ServiceRoleKey') 'client has no server credential injection'
     foreach ($taskService in $taskPublicApis) {
         Assert-Artifact ($taskClient -match "name: 'VITE_$($taskService.ToUpperInvariant())_API_URL'\s+value: 'https://") "client $taskService runtime HTTPS URL"

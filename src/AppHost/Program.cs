@@ -71,6 +71,12 @@ else
     // runtime configuration; server-side credentials never reach this resource.
     client.PublishAsNodeServer("dist/server.mjs", outputPath: "dist")
         .WithExternalHttpEndpoints()
+        .PublishAsAzureContainerApp((_, app) =>
+        {
+            app.Configuration.Ingress.AllowInsecure = false;
+            app.Template.Scale.MinReplicas = 0;
+            app.Template.Scale.MaxReplicas = 1;
+        })
         .WithEnvironment("VITE_REGISTRATION_API_URL", registration.GetEndpoint("http"))
         .WithEnvironment("VITE_ATTENDANCE_API_URL", attendance.GetEndpoint("http"))
         .WithEnvironment("VITE_PROFILE_API_URL", profile.GetEndpoint("http"));
@@ -126,10 +132,12 @@ IResourceBuilder<DotnetProjectResource> Api(
             .PublishAsAzureContainerApp((_, app) =>
             {
                 app.Configuration.Ingress.AllowInsecure = false;
-                app.Template.Scale.MinReplicas = 1;
+                // Let idle demo services scale down. Keep Profile warm so an
+                // ordinary idle period does not discard its per-instance limiter.
+                app.Template.Scale.MinReplicas = name == "profile" ? 1 : 0;
                 // Limiting is per instance; one replica preserves the documented
                 // demo limit. A distributed limiter is required before scaling.
-                if (name == "profile") app.Template.Scale.MaxReplicas = 1;
+                app.Template.Scale.MaxReplicas = 1;
                 var container = app.Template.Containers[0].Value
                     ?? throw new InvalidOperationException("The API container is missing from the Azure model.");
                 container.Probes.Add(Probe(ContainerAppProbeType.Liveness, "/alive"));
