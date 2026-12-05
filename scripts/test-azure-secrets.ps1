@@ -19,15 +19,19 @@ foreach ($taskService in @('clubs','events','registration','attendance','venues'
     $taskValid["ConnectionStrings:$taskService-connection"]="Host=db.example.test;Database=$taskService;Username=fictional;Password=fictional-secret-must-not-print;SSL Mode=VerifyFull"
 }
 $taskPassed=0
-function Assert-Readiness([hashtable]$Settings, [bool]$Expected, [string]$Name) {
+function Assert-Readiness([hashtable]$Settings, [bool]$Expected, [string]$Name, [switch]$StorageKeyOnly) {
     $Settings | ConvertTo-Json | Set-Content -LiteralPath $taskFixture
-    $taskText = & pwsh -NoProfile -File (Join-Path $PSScriptRoot 'configure-azure-secrets.ps1') -CheckOnly
+    $taskArguments = @('-NoProfile','-File',(Join-Path $PSScriptRoot 'configure-azure-secrets.ps1'),'-CheckOnly')
+    if ($StorageKeyOnly) { $taskArguments += '-StorageKeyOnly' }
+    $taskText = & pwsh @taskArguments
     $taskExit = $LASTEXITCODE
     $taskResult = ($taskText -join "`n") | ConvertFrom-Json
     if ($taskResult.ready -ne $Expected -or ($Expected -and $taskExit -ne 0) -or (-not $Expected -and $taskExit -eq 0)) {
         throw "Readiness test failed: $Name; setting names: $($taskResult.missingOrInvalidSettingNames -join ', ')"
     }
     if (($taskText -join "`n") -match 'fictional-secret-must-not-print') { throw 'Readiness output exposed a value.' }
+    $taskExpectedScope = if ($StorageKeyOnly) { 'storage-key-only' } else { 'full-deployment' }
+    if ($taskResult.scope -ne $taskExpectedScope) { throw 'Readiness scope is incorrectly labelled.' }
     $script:taskPassed++
 }
 try {
@@ -48,6 +52,8 @@ try {
     Assert-Readiness $taskCase $false 'insecure production origin'
     $taskCase=$taskValid.Clone(); $taskCase.Remove('Parameters:supabase-service-role-key')
     Assert-Readiness $taskCase $false 'missing private storage key'
+    Assert-Readiness @{} $false 'missing storage key in scoped check' -StorageKeyOnly
+    Assert-Readiness @{'Parameters:supabase-service-role-key'='fictional-secret-must-not-print'} $true 'storage-only readiness is explicitly scoped' -StorageKeyOnly
     [pscustomobject]@{passed=$taskPassed;failed=0;liveDatabaseChecks=0;realSecretsRead=0} | ConvertTo-Json
 } finally {
     $env:APPDATA=$taskOriginalAppData

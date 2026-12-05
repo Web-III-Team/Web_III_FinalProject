@@ -1,6 +1,6 @@
 #requires -Version 7.0
 [CmdletBinding()]
-param([switch]$CheckOnly)
+param([switch]$CheckOnly, [switch]$StorageKeyOnly)
 $ErrorActionPreference = 'Stop'
 $taskRoot = Split-Path $PSScriptRoot -Parent
 $taskProject = Join-Path $taskRoot 'src/AppHost/AppHost.csproj'
@@ -16,6 +16,11 @@ if (Test-Path -LiteralPath $taskSecretFile) {
 $taskRequired = @('Parameters:auth-authority','Parameters:auth-audience','Parameters:supabase-url',
     'Parameters:supabase-publishable-key','Parameters:oauth-client-id','Parameters:supabase-service-role-key',
     'Parameters:client-origin') + @('clubs','events','registration','attendance','venues','feedback','profile').ForEach({"ConnectionStrings:$_-connection"})
+$taskScope = 'full-deployment'
+if ($StorageKeyOnly) {
+    $taskRequired = @('Parameters:supabase-service-role-key')
+    $taskScope = 'storage-key-only'
+}
 
 function Test-Setting([string]$Name, [string]$Value) {
     if ([string]::IsNullOrWhiteSpace($Value)) { return $false }
@@ -47,7 +52,7 @@ function Test-Setting([string]$Name, [string]$Value) {
 $taskMissing = @($taskRequired | Where-Object { -not (Test-Setting $_ $taskSettings[$_]) })
 if ($CheckOnly) {
     # Names only. No connection strings, tokens, IDs, passwords or values logged.
-    [pscustomobject]@{ready=($taskMissing.Count -eq 0);missingOrInvalidSettingNames=$taskMissing;databaseHandshake='not executed'} | ConvertTo-Json
+    [pscustomobject]@{scope=$taskScope;ready=($taskMissing.Count -eq 0);missingOrInvalidSettingNames=$taskMissing;databaseHandshake='not executed'} | ConvertTo-Json
     if ($taskMissing.Count) { exit 1 }
     exit 0
 }
