@@ -59,12 +59,14 @@ public static class ProfileEndpoints
                 return result.Error is { } error ? Error(error) : Results.Ok(result.Value);
             })
             .WithMetadata(new RequestSizeLimitAttribute(MaxRequestBytes))
+            .RequireRateLimiting(UploadRateLimiting.PolicyName)
             .WithName("SetProfilePicture")
             .WithSummary("Upload or replace your profile picture (JPEG or PNG, up to 2 MB).")
             .WithDescription("multipart/form-data with one part named \"file\". The part's Content-Type, the file's bytes, and its header must agree.")
             .Produces<ProfileResponse>()
             .Produces<ApiErrorResponse>(400)
             .Produces<ApiErrorResponse>(413)
+            .Produces<ApiErrorResponse>(429)
             .Produces<ApiErrorResponse>(503);
 
         profiles.MapGet("/picture", async (Guid userId, HttpContext http, ProfileService service, CancellationToken ct) =>

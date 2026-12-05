@@ -44,6 +44,9 @@ else
 builder.Services.AddSingleton(TimeProvider.System);
 builder.Services.AddScoped<ProfileService>();
 
+// ── Upload rate limit (M5-08): per signed-in user, see ProfileImageRules ────
+builder.Services.AddProfileUploadRateLimiting();
+
 // ── CORS (browser clients only; listed origins from configuration) ───────────
 var allowedOrigins = builder.Configuration.GetSection("Cors:AllowedOrigins").Get<string[]>() ?? [];
 builder.Services.AddCors(options => options.AddDefaultPolicy(policy =>
@@ -95,7 +98,8 @@ if (app.Environment.IsDevelopment())
 app.UseCors();
 app.UseAuthentication();
 app.UseAuthorization();
-
+// After authorization: anonymous callers get 401 and other users get 403 before any upload allowance is used.
+app.UseRateLimiter();
 
 app.MapProfileEndpoints();
 
