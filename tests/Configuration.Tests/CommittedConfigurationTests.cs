@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 using System.Xml.Linq;
@@ -23,11 +24,46 @@ public sealed partial class CommittedConfigurationTests
         !new[] { "bin", "obj", "node_modules", "dist" }
             .Any(skip => path.Contains($"{Path.DirectorySeparatorChar}{skip}{Path.DirectorySeparatorChar}"));
 
+    /// <summary>
+    /// Files under <c>src/</c> that Git would commit: tracked files plus new files that aren't ignored. Ignored local
+    /// files (for example <c>appsettings.Development.Local.json</c> holding a developer's real secrets) are never
+    /// scanned, because they never reach the repository. Fails loudly if Git can't be run, instead of silently
+    /// falling back to scanning the disk.
+    /// </summary>
+    private static IReadOnlyList<string> RepositoryFiles()
+    {
+        var start = new ProcessStartInfo("git", "ls-files --cached --others --exclude-standard -z -- src")
+        {
+            WorkingDirectory = Root,
+            RedirectStandardOutput = true,
+            RedirectStandardError = true,
+            UseShellExecute = false,
+        };
+        try
+        {
+            using var git = Process.Start(start) ?? throw new InvalidOperationException("git did not start.");
+            var output = git.StandardOutput.ReadToEnd();
+            var error = git.StandardError.ReadToEnd();
+            git.WaitForExit();
+            if (git.ExitCode != 0)
+                throw new InvalidOperationException($"`git ls-files` failed (exit {git.ExitCode}): {error.Trim()}");
+            return output.Split('\0', StringSplitOptions.RemoveEmptyEntries)
+                .Select(p => Path.GetFullPath(Path.Combine(Root, p)))
+                .Distinct(StringComparer.OrdinalIgnoreCase)
+                .ToList();
+        }
+        catch (System.ComponentModel.Win32Exception e)
+        {
+            throw new InvalidOperationException(
+                "Configuration tests need git on PATH to list committable files; they will not fall back to scanning the disk.", e);
+        }
+    }
+
     private static IEnumerable<string> SettingsFiles() =>
-        Directory.EnumerateFiles(Path.Combine(Root, "src"), "appsettings*.json", SearchOption.AllDirectories).Where(IsSourceFile);
+        RepositoryFiles().Where(f => Regex.IsMatch(Path.GetFileName(f), @"^appsettings.*\.json$", RegexOptions.IgnoreCase) && IsSourceFile(f));
 
     private static IEnumerable<string> EnvExamples() =>
-        Directory.EnumerateFiles(Path.Combine(Root, "src"), ".env.example", SearchOption.AllDirectories).Where(IsSourceFile);
+        RepositoryFiles().Where(f => Path.GetFileName(f).Equals(".env.example", StringComparison.Ordinal) && IsSourceFile(f));
 
     /// <summary>Every leaf setting as (path, value), e.g. ("ConnectionStrings:ProfileDb", "").</summary>
     private static IEnumerable<(string Key, string? Value)> Leaves(JsonElement element, string prefix = "")
@@ -163,6 +199,41 @@ public sealed partial class CommittedConfigurationTests
     {
         var lines = File.ReadAllLines(Path.Combine(Root, ".gitignore")).Select(l => l.Trim());
         Assert.Contains(pattern, lines);
+    }
+
+    [Fact]
+    public void IgnoredLocalSettingsFile_WithASecret_IsNotScanned()
+    {
+        // Matches the .gitignore rule **/appsettings.*.Local.json, like a developer's real local secrets file.
+        var probe = Path.Combine(Root, "src", "Profile.Api", $"appsettings.ConfigProbe{Guid.NewGuid():N}.Local.json");
+        try
+        {
+            File.WriteAllText(probe, """{ "Supabase": { "ServiceRoleKey": "sb_secret_REALLOOKINGLOCALVALUE123" } }""");
+
+            Assert.DoesNotContain(SettingsFiles(), f => f.Equals(probe, StringComparison.OrdinalIgnoreCase));
+            Assert.DoesNotContain(AllSettings(), s => s.Value?.Contains("sb_secret_REALLOOKING", StringComparison.Ordinal) == true);
+        }
+        finally
+        {
+            File.Delete(probe);
+        }
+    }
+
+    [Fact]
+    public void NewUnignoredSettingsFile_IsScannedBeforeItIsCommitted()
+    {
+        // Not ignored and not yet tracked: Git would commit it, so it must be checked.
+        var probe = Path.Combine(Root, "src", "Profile.Api", $"appsettings.ConfigProbe{Guid.NewGuid():N}.json");
+        try
+        {
+            File.WriteAllText(probe, """{ "Profile": { "UseInMemory": false } }""");
+
+            Assert.Contains(SettingsFiles(), f => f.Equals(probe, StringComparison.OrdinalIgnoreCase));
+        }
+        finally
+        {
+            File.Delete(probe);
+        }
     }
 
     [Fact]

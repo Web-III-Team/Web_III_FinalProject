@@ -83,8 +83,10 @@ public sealed class SlidingLogRateLimiter : RateLimiter
         {
             lock (_gate)
             {
-                Expire(_clock.GetUtcNow());
-                return _acquired.Count == 0 ? _clock.GetUtcNow() - _lastActivity : null;
+                // One clock read, so expiry and idle time are measured at the same instant.
+                var now = _clock.GetUtcNow();
+                Expire(now);
+                return _acquired.Count == 0 ? now - _lastActivity : null;
             }
         }
     }
@@ -109,9 +111,11 @@ public sealed class SlidingLogRateLimiter : RateLimiter
     protected override RateLimitLease AttemptAcquireCore(int permitCount)
     {
         if (permitCount != 1) throw new ArgumentOutOfRangeException(nameof(permitCount), "Only single permits are supported.");
-        var now = _clock.GetUtcNow();
         lock (_gate)
         {
+            // Read the clock inside the lock so concurrent requests enqueue timestamps in order; Expire and
+            // Retry-After both rely on the queue being sorted oldest-first.
+            var now = _clock.GetUtcNow();
             _lastActivity = now;
             Expire(now);
             if (_acquired.Count < _permitLimit)
