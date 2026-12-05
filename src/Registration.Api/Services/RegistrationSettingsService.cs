@@ -4,6 +4,7 @@ using System.Net.Http.Json;
 using Registration.Api.Contracts;
 using Registration.Domain.Entities;
 using Registration.Domain.Services;
+using ClubEvents.Contracts.Events;
 
 namespace Registration.Api.Services;
 
@@ -40,7 +41,7 @@ public sealed class RegistrationSettingsService(
                 return (null, new(403, "Event Planning access denied.", "event_access_denied"));
             if (!response.IsSuccessStatusCode)
                 return (null, new(503, "Event Planning is unavailable.", "dependency_unavailable"));
-            var eventInfo = await response.Content.ReadFromJsonAsync<EventStatus>(cancellationToken: ct);
+            var eventInfo = await response.Content.ReadFromJsonAsync<EventStatusContract>(cancellationToken: ct);
             if (eventInfo?.Id != request.EventId || string.IsNullOrWhiteSpace(eventInfo.Status))
                 return (null, new(503, "Event Planning is unavailable.", "dependency_unavailable"));
             if (!string.Equals(eventInfo.Status, "published", StringComparison.OrdinalIgnoreCase))
@@ -61,6 +62,5 @@ public sealed class RegistrationSettingsService(
     }
     private static RegistrationSettingsResponse Map(RegistrationSettings x) =>
         new(x.EventId, x.Capacity, x.OpensAt, x.ClosesAt, x.RemainingCapacity);
-    private sealed record EventStatus(Guid Id, string Status);
 }
 
