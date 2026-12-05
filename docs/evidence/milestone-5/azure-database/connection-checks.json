@@ -1,0 +1,51 @@
+[
+  {
+    "service": "clubs",
+    "verifiedTls": true,
+    "restrictedRole": true,
+    "otherServiceDatabasesDenied": true,
+    "ownedTableAccess": true
+  },
+  {
+    "service": "events",
+    "verifiedTls": true,
+    "restrictedRole": true,
+    "otherServiceDatabasesDenied": true,
+    "ownedTableAccess": true
+  },
+  {
+    "service": "registration",
+    "verifiedTls": true,
+    "restrictedRole": true,
+    "otherServiceDatabasesDenied": true,
+    "ownedTableAccess": true
+  },
+  {
+    "service": "attendance",
+    "verifiedTls": true,
+    "restrictedRole": true,
+    "otherServiceDatabasesDenied": true,
+    "ownedTableAccess": true
+  },
+  {
+    "service": "venues",
+    "verifiedTls": true,
+    "restrictedRole": true,
+    "otherServiceDatabasesDenied": true,
+    "ownedTableAccess": true
+  },
+  {
+    "service": "feedback",
+    "verifiedTls": true,
+    "restrictedRole": true,
+    "otherServiceDatabasesDenied": true,
+    "ownedTableAccess": true
+  },
+  {
+    "service": "profile",
+    "verifiedTls": true,
+    "restrictedRole": true,
+    "otherServiceDatabasesDenied": true,
+    "ownedTableAccess": true
+  }
+]

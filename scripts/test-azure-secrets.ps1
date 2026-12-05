@@ -1,4 +1,5 @@
 #requires -Version 7.0
+param([string]$Shell='pwsh')
 $ErrorActionPreference = 'Stop'
 if (-not $IsWindows) { throw 'This isolated APPDATA test harness currently requires Windows.' }
 $taskTemp = Join-Path ([IO.Path]::GetTempPath()) ('webiii-settings-' + [Guid]::NewGuid().ToString('N'))
@@ -23,7 +24,7 @@ function Assert-Readiness([hashtable]$Settings, [bool]$Expected, [string]$Name, 
     $Settings | ConvertTo-Json | Set-Content -LiteralPath $taskFixture
     $taskArguments = @('-NoProfile','-File',(Join-Path $PSScriptRoot 'configure-azure-secrets.ps1'),'-CheckOnly')
     if ($StorageKeyOnly) { $taskArguments += '-StorageKeyOnly' }
-    $taskText = & pwsh @taskArguments
+    $taskText = & $Shell @taskArguments
     $taskExit = $LASTEXITCODE
     $taskResult = ($taskText -join "`n") | ConvertFrom-Json
     if ($taskResult.ready -ne $Expected -or ($Expected -and $taskExit -ne 0) -or (-not $Expected -and $taskExit -eq 0)) {
@@ -54,7 +55,7 @@ try {
     Assert-Readiness $taskCase $false 'missing private storage key'
     Assert-Readiness @{} $false 'missing storage key in scoped check' -StorageKeyOnly
     Assert-Readiness @{'Parameters:supabase-service-role-key'='fictional-secret-must-not-print'} $true 'storage-only readiness is explicitly scoped' -StorageKeyOnly
-    [pscustomobject]@{passed=$taskPassed;failed=0;liveDatabaseChecks=0;realSecretsRead=0} | ConvertTo-Json
+    [pscustomobject]@{shell=$Shell;passed=$taskPassed;failed=0;liveDatabaseChecks=0;realSecretsRead=0} | ConvertTo-Json
 } finally {
     $env:APPDATA=$taskOriginalAppData
     # Known individual fixtures only; remove empty directories without recursion.

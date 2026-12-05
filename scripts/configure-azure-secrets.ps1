@@ -1,17 +1,20 @@
-#requires -Version 7.0
+#requires -Version 5.1
 [CmdletBinding()]
 param([switch]$CheckOnly, [switch]$StorageKeyOnly)
 $ErrorActionPreference = 'Stop'
 $taskRoot = Split-Path $PSScriptRoot -Parent
 $taskProject = Join-Path $taskRoot 'src/AppHost/AppHost.csproj'
-$taskSecretFile = if ($IsWindows) {
+$taskSecretFile = if ([Environment]::OSVersion.Platform -eq [PlatformID]::Win32NT) {
     Join-Path $env:APPDATA 'Microsoft/UserSecrets/club-events-milestone-5-apphost/secrets.json'
 } else {
     Join-Path ([Environment]::GetFolderPath('UserProfile')) '.microsoft/usersecrets/club-events-milestone-5-apphost/secrets.json'
 }
 $taskSettings = @{}
 if (Test-Path -LiteralPath $taskSecretFile) {
-    $taskSettings = Get-Content -Raw -LiteralPath $taskSecretFile | ConvertFrom-Json -AsHashtable
+    $taskStored = Get-Content -Raw -LiteralPath $taskSecretFile | ConvertFrom-Json
+    foreach ($taskProperty in $taskStored.PSObject.Properties) {
+        $taskSettings[$taskProperty.Name] = $taskProperty.Value
+    }
 }
 $taskRequired = @('Parameters:auth-authority','Parameters:auth-audience','Parameters:supabase-url',
     'Parameters:supabase-publishable-key','Parameters:oauth-client-id','Parameters:supabase-service-role-key',

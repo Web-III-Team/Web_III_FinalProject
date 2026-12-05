@@ -20,7 +20,7 @@ The existing resource groups were unrelated; no existing Container Apps deployme
 
 ## Configure privately
 
-From the repository root, use PowerShell 7:
+From the repository root, use PowerShell 7 for deployment tools. The private configuration helper also supports Windows PowerShell 5.1:
 
 ```powershell
 dotnet tool restore
@@ -38,6 +38,8 @@ pwsh -NoProfile -File scripts/configure-azure-secrets.ps1 -CheckOnly -StorageKey
 ```
 
 Use the actual server-side storage key from the team's Supabase project settings. Input is hidden. A `storage-key-only` readiness result covers that key alone; run the ordinary full check before deployment. Never substitute a publishable browser key or send the private key in chat.
+
+The current Profile storage adapter sends the key as both `apikey` and a Bearer token. Use the existing legacy `service_role` JWT from **Settings → API Keys → View legacy API keys** for this adapter. Migration to modern secret keys requires an adapter change before legacy-key retirement; a modern `sb_secret_` value is not a JWT substitute. Keep either type server-side only.
 
 Required public parameters: `auth-authority`, `auth-audience`, `supabase-url`, `supabase-publishable-key`, `oauth-client-id`, `client-origin`. Required private parameter: `supabase-service-role-key`, supplied only to Profile. Use the team's actual provider configuration and private `profile-pictures` bucket; verify the bucket name against Profile settings before provisioning.
 
@@ -145,3 +147,17 @@ Azure Portal reported the workstation address through its own current-client-IP 
 The hosting model now bounds each API/frontend to **one replica**. Six idle APIs and the frontend can scale to zero; Profile retains one warm replica to avoid discarding its per-instance upload limit merely due to an ordinary idle period. Restarts can still reset that non-distributed limit. HTTP cold starts must be warmed/rehearsed before the demo. Registry defaults remain Basic; only choose a different tier after verifying its actual benefit eligibility. Teardown remains required after grading.
 
 Validation for this configuration checkpoint: **63 generated deployment-artifact checks passed, 0 failed, 0 live Azure application checks**. These include replica caps, intended idle scaling and HTTPS ingress. The AppHost builds cleanly through that check. Previous local backend **864/0/0**, frontend **40/0/0**, and container smoke results are retained as prior verified runs; they were not rerun or relabelled as cloud checks. No application containers, registry or Container Apps environment have yet been deployed. PR #118 still needs teammate review.
+
+## Verified database and private-storage checkpoint — December 5
+
+This section supersedes the earlier uninitialized-database and missing-storage-key status while preserving the review history. Dylan explicitly approved temporary workstation-only database access. All seven service databases were initialized with separate restricted runtime roles; Clubs, Events, Registration and Attendance use their EF migrations, and Venues, Feedback and Profile use the table-only scripts in `database/azure`. No development seed was applied. Existing hosted Supabase schema/policy work is preserved.
+
+The explicit operator command is `pwsh -NoProfile -File scripts/initialize-azure-databases.ps1 -Initialize`. It requires the approved exact-source firewall rule, Docker, built migration projects and private AppHost settings. It uses a local PostgreSQL client with trusted CA certificates, requires VerifyFull, saves generated runtime credentials outside source control, and refuses unrecognized existing credentials rather than rotating them. It does not create firewall rules or seed data automatically. Remove temporary operator access after use.
+
+**Passed:** initial provisioning and a complete repeat run each verified all seven runtime connections with validated TLS, restricted role attributes, denial of CONNECT to the other six service databases, and the required permissions on owned business tables. Runtime roles have no schema/database CREATE permission. EF migration history is excluded from runtime DML grants. These are live Azure database connection/ACL checks, not end-to-end HTTP or CRUD workflow tests. The temporary workstation firewall rule was removed, and a separate successful query confirmed **zero firewall allow rules**. Container Apps runtime connectivity still requires narrowly scoped networking and verification.
+
+**Passed:** the private configuration helper's 11 isolated cases under Windows PowerShell 5.1 and the same 11 under PowerShell 7, with zero failures in each run; solution build with zero warnings/errors. The CA bundle missing from the initial local SQL client and a leaked container certificate-path environment setting were corrected before the successful database runs; certificate validation was not disabled.
+
+Dylan entered the legacy storage key using the hidden local prompt. A subsequent read-only authenticated Supabase request **passed**, confirming the `profile-pictures` bucket exists and remains private. No key value was logged or committed. Upload/download and signed-in persistence checks are **unexecuted** for this Azure checkpoint. The configuration readiness check now reports only `Parameters:client-origin` missing.
+
+**Remaining:** PR #118 has no submitted teammate review at this check. Obtain the required different-member review and merge before deploying this implementation. The final frontend origin does not exist yet; obtain the actual Container Apps address, set the exact HTTPS origin, configure the provider callback/consent addresses and verify before accepting the browser demo. No fictional hostname, wildcard origin or localhost production fallback was configured. Application deployment, runtime database networking, live app HTTPS, signed-in journeys and final deployment evidence remain unexecuted. Earlier local test totals are retained as historical results and were not rerun for this configuration-only continuation.
