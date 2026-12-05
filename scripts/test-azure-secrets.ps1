@@ -1,0 +1,59 @@
+#requires -Version 7.0
+$ErrorActionPreference = 'Stop'
+if (-not $IsWindows) { throw 'This isolated APPDATA test harness currently requires Windows.' }
+$taskTemp = Join-Path ([IO.Path]::GetTempPath()) ('webiii-settings-' + [Guid]::NewGuid().ToString('N'))
+$taskDirectories = @($taskTemp, (Join-Path $taskTemp 'Microsoft'), (Join-Path $taskTemp 'Microsoft/UserSecrets'),
+    (Join-Path $taskTemp 'Microsoft/UserSecrets/club-events-milestone-5-apphost'))
+$taskFixture = Join-Path $taskDirectories[-1] 'secrets.json'
+$taskOriginalAppData = $env:APPDATA
+$taskValid = @{
+    'Parameters:auth-authority'='https://identity.example.test/auth/v1'
+    'Parameters:auth-audience'='authenticated'
+    'Parameters:supabase-url'='https://identity.example.test'
+    'Parameters:supabase-publishable-key'='sb_publishable_fictional'
+    'Parameters:oauth-client-id'='fictional-client'
+    'Parameters:supabase-service-role-key'='fictional-secret-must-not-print'
+    'Parameters:client-origin'='https://client.example.test'
+}
+foreach ($taskService in @('clubs','events','registration','attendance','venues','feedback','profile')) {
+    $taskValid["ConnectionStrings:$taskService-connection"]="Host=db.example.test;Database=$taskService;Username=fictional;Password=fictional-secret-must-not-print;SSL Mode=VerifyFull"
+}
+$taskPassed=0
+function Assert-Readiness([hashtable]$Settings, [bool]$Expected, [string]$Name) {
+    $Settings | ConvertTo-Json | Set-Content -LiteralPath $taskFixture
+    $taskText = & pwsh -NoProfile -File (Join-Path $PSScriptRoot 'configure-azure-secrets.ps1') -CheckOnly
+    $taskExit = $LASTEXITCODE
+    $taskResult = ($taskText -join "`n") | ConvertFrom-Json
+    if ($taskResult.ready -ne $Expected -or ($Expected -and $taskExit -ne 0) -or (-not $Expected -and $taskExit -eq 0)) {
+        throw "Readiness test failed: $Name; setting names: $($taskResult.missingOrInvalidSettingNames -join ', ')"
+    }
+    if (($taskText -join "`n") -match 'fictional-secret-must-not-print') { throw 'Readiness output exposed a value.' }
+    $script:taskPassed++
+}
+try {
+    foreach ($taskDirectory in $taskDirectories) { New-Item -ItemType Directory -Path $taskDirectory -Force | Out-Null }
+    $env:APPDATA=$taskTemp
+    Assert-Readiness @{} $false 'missing settings'
+    Assert-Readiness $taskValid $true 'valid configuration syntax'
+    foreach ($taskTls in @('Require','Disable','Prefer')) {
+        $taskCase=$taskValid.Clone()
+        $taskCase['ConnectionStrings:profile-connection']="Host=db.example.test;Database=profile;SSL Mode=$taskTls"
+        Assert-Readiness $taskCase $false "reject TLS $taskTls"
+    }
+    $taskCase=$taskValid.Clone(); $taskCase['ConnectionStrings:profile-connection']='not a connection string'
+    Assert-Readiness $taskCase $false 'malformed connection'
+    $taskCase=$taskValid.Clone(); $taskCase['ConnectionStrings:profile-connection']='Host=db.example.test;SSL Mode=VerifyFull;Trust Server Certificate=true'
+    Assert-Readiness $taskCase $false 'certificate bypass'
+    $taskCase=$taskValid.Clone(); $taskCase['Parameters:client-origin']='http://localhost:5175'
+    Assert-Readiness $taskCase $false 'insecure production origin'
+    $taskCase=$taskValid.Clone(); $taskCase.Remove('Parameters:supabase-service-role-key')
+    Assert-Readiness $taskCase $false 'missing private storage key'
+    [pscustomobject]@{passed=$taskPassed;failed=0;liveDatabaseChecks=0;realSecretsRead=0} | ConvertTo-Json
+} finally {
+    $env:APPDATA=$taskOriginalAppData
+    # Known individual fixtures only; remove empty directories without recursion.
+    if (Test-Path -LiteralPath $taskFixture) { Remove-Item -LiteralPath $taskFixture }
+    for ($taskIndex=$taskDirectories.Count-1; $taskIndex -ge 0; $taskIndex--) {
+        if (Test-Path -LiteralPath $taskDirectories[$taskIndex]) { [IO.Directory]::Delete($taskDirectories[$taskIndex]) }
+    }
+}

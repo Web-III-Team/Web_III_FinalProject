@@ -1,10 +1,11 @@
 import { useState, type FormEvent } from 'react';
 import ServiceStatus from '../../components/ServiceStatus';
 import { useAuth } from '../../auth/AuthProvider';
+import { serviceUrl } from '../../config';
 
 type Settings = { eventId: string; capacity: number; opensAt: string; closesAt: string; remainingCapacity: number };
 type Registration = { id: string; eventId: string; status: string };
-const api = import.meta.env.VITE_REGISTRATION_API_URL || 'http://localhost:5104';
+const api = serviceUrl('VITE_REGISTRATION_API_URL', 5104);
 
 export default function RegistrationPage() {
   const { session } = useAuth();

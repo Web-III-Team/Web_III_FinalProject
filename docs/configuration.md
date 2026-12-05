@@ -180,6 +180,8 @@ Keep the local OAuth redirect registered as `http://localhost:5175/oauth/callbac
 
 ### Azure (`aspire deploy`)
 
+See [the Azure deployment checkpoint runbook](milestone-5-azure-deploy.md) for the actual public/internal topology, `*-connection` AppHost secret names, secure setup helper and remaining live checks. The `client-origin` parameter supplies the exact production CORS origin. The frontend reads a strict public runtime configuration; Vite build-time variables alone cannot configure its deployed API addresses.
+
 `aspire deploy` asks for every parameter that has no value and passes secret parameters to Azure as Container App
 secrets, so they never appear in the image or the repository. In a pipeline, supply them as protected pipeline
 variables named `Parameters__<name>` (for example `Parameters__supabase-service-role-key`). Never print them in
