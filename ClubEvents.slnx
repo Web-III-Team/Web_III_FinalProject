@@ -37,6 +37,7 @@
     <Project Path="tests/Feedback.Api.Tests/Feedback.Api.Tests.csproj" />
     <Project Path="tests/Feedback.ContractTests/Feedback.ContractTests.csproj" />
     <Project Path="tests/Feedback.UnitTests/Feedback.UnitTests.csproj" />
+    <Project Path="tests/Configuration.Tests/Configuration.Tests.csproj" />
     <Project Path="tests/Registration.IntegrationTests/Registration.IntegrationTests.csproj" />
     <Project Path="tests/Registration.UnitTests/Registration.UnitTests.csproj" />
     <Project Path="tests/Venues.UnitTests/Venues.UnitTests.csproj" />
