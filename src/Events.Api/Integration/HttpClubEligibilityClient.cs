@@ -47,7 +47,8 @@ public sealed class HttpClubEligibilityClient(HttpClient httpClient, IConfigurat
             !string.IsNullOrEmpty(candidate.Fragment)) return false;
         var permittedHttp = (environment.IsDevelopment() || environment.IsEnvironment("Testing")) &&
             candidate.Scheme == Uri.UriSchemeHttp && candidate.IsLoopback;
-        if (candidate.Scheme != Uri.UriSchemeHttps && !permittedHttp) return false;
+        if (candidate.Scheme != Uri.UriSchemeHttps && !permittedHttp &&
+            !environment.IsLocalAspireEndpoint(candidate, "clubs")) return false;
         baseUrl = new Uri(candidate.AbsoluteUri.TrimEnd('/') + "/");
         return true;
     }

@@ -1,17 +1,17 @@
 # Milestone 5 Architecture
 
-This draft describes the target for [M5-06](https://github.com/Web-III-Team/Web_III_FinalProject/issues/108).
-The solution already contains the seven API projects shown below. The
-[AppHost](https://github.com/Web-III-Team/Web_III_FinalProject/issues/105)
-and [Azure deployment](https://github.com/Web-III-Team/Web_III_FinalProject/issues/106)
-will establish the final resource names, ingress, and database hosting.
+This document covers the local AppHost and the target Azure architecture for
+[M5-06](https://github.com/Web-III-Team/Web_III_FinalProject/issues/108).
+[M5-04](https://github.com/Web-III-Team/Web_III_FinalProject/issues/106)
+tracks Azure ingress and database hosting.
 
 ## Local Aspire composition
 
-`src/AppHost` will start the React frontend in `src/ClubEvents.Client`, the
+`src/AppHost` starts the React frontend in `src/ClubEvents.Client`, the
 seven APIs, and one PostgreSQL database per service. Each API receives its own
-connection string through an Aspire resource reference. Local database data
-will persist across restarts. Service-to-service HTTP clients resolve their
+connection string through an Aspire resource reference. The local setup
+process applies the owned schemas before the APIs start, and a PostgreSQL
+volume preserves each database across restarts. HTTP clients resolve their
 dependencies by Aspire resource name instead of fixed local ports.
 
 `ServiceDefaults` provides shared health checks, telemetry, and service
@@ -19,6 +19,8 @@ discovery configuration. `Contracts` holds DTOs that cross service boundaries.
 Each service keeps a separate API, Data, and Domain project. An API uses its own
 Domain and Data projects, and Data depends on its own Domain. Each service owns
 its schema, migrations, and data access.
+
+[Local validation and dashboard evidence](evidence/milestone-5/apphost-local.md)
 
 ## Target Azure deployment
 
@@ -75,8 +77,6 @@ storage.
 
 ## Before finalizing
 
-- Confirm the final AppHost project path, health checks, and standalone API command
-  against the merged AppHost.
 - Update the diagram with the verified Azure database hosting and public ingress.
 - Check that `docs/evidence/public-urls.md` contains the live HTTPS endpoints and
   confirm the teardown instructions against the deployed resources.

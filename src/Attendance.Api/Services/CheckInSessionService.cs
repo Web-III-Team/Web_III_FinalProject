@@ -19,7 +19,8 @@ public sealed class CheckInSessionService(ICheckInSessionRepository repository, 
             !string.IsNullOrEmpty(uri.UserInfo) || !string.IsNullOrEmpty(uri.Query) ||
             !string.IsNullOrEmpty(uri.Fragment) ||
             (uri.Scheme != Uri.UriSchemeHttps && !(uri.Scheme == Uri.UriSchemeHttp && uri.IsLoopback
-                 && (environment.IsDevelopment() || environment.IsEnvironment("Testing")))))
+                 && (environment.IsDevelopment() || environment.IsEnvironment("Testing")))
+                 && !environment.IsLocalAspireEndpoint(uri, "events")))
             return (null, new(503, "Event Planning is not configured.", "dependency_unavailable"));
         try
         {

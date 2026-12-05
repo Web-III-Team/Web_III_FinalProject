@@ -98,7 +98,8 @@ public sealed class HttpAttendanceVerifier(
             !string.IsNullOrEmpty(candidate.Fragment)) return false;
         var localHttp = (environment.IsDevelopment() || environment.IsEnvironment("Testing"))
             && candidate.Scheme == Uri.UriSchemeHttp && candidate.IsLoopback;
-        if (candidate.Scheme != Uri.UriSchemeHttps && !localHttp) return false;
+        if (candidate.Scheme != Uri.UriSchemeHttps && !localHttp &&
+            !environment.IsLocalAspireEndpoint(candidate, "attendance")) return false;
         baseUrl = new Uri(candidate.AbsoluteUri.TrimEnd('/') + "/");
         return true;
     }

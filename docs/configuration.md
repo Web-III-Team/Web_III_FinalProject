@@ -114,7 +114,7 @@ The two key names (`VITE_SUPABASE_PUBLISHABLE_KEY` and `VITE_SUPABASE_ANON_KEY`)
 
 ---
 
-## 4. Proposed AppHost parameters
+## 4. AppHost parameters
 
 For Felipe's AppHost (M5-03) and Dylan's deployment (M5-04). Names are lowercase-kebab like the other resources.
 
@@ -174,8 +174,9 @@ dotnet user-secrets set "Parameters:supabase-service-role-key" "<service-role ke
 dotnet user-secrets set "Parameters:auth-authority" "https://<ref>.supabase.co/auth/v1" --project src/AppHost
 ```
 
-Repeat for `auth-audience`, `supabase-url`, `supabase-publishable-key` and `oauth-client-id`. If a parameter has no
-value, `aspire run` asks for it in the dashboard.
+Repeat for `auth-audience`, `supabase-url`, `supabase-publishable-key` and `oauth-client-id`.
+Local composition can start without these parameters. Set them before verifying sign-in or private picture uploads.
+Keep the local OAuth redirect registered as `http://localhost:5175/oauth/callback`.
 
 ### Azure (`aspire deploy`)
 
