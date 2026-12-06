@@ -42,5 +42,10 @@ try {
     Assert-Artifact ($taskDockerfile -match 'ENTRYPOINT \["node","dist/server.mjs"\]' -and $taskDockerfile -match 'USER node') 'production client entrypoint and unprivileged user'
     $taskProfile = Get-Content -Raw (Join-Path $taskOutput 'profile/profile.bicep')
     Assert-Artifact ($taskProfile -match 'maxReplicas: 1') 'profile single-instance upload limit'
+    $taskEnvironment = Get-Content -Raw (Join-Path $taskOutput 'aca-env/aca-env.bicep')
+    Assert-Artifact ($taskEnvironment -match "existing = \{\s+name: 'acaenv-m5-standard'") 'existing Standard environment is referenced'
+    Assert-Artifact ($taskEnvironment -notmatch 'dotNetComponents') 'unsupported managed dashboard is omitted'
+    $taskStandard = Get-Content -Raw (Join-Path $taskRoot 'infra/azure/standard-environment.bicep')
+    Assert-Artifact ($taskStandard -match "environmentMode: 'WorkloadProfiles'" -and $taskStandard -match "workloadProfileType: 'Consumption'") 'explicit Standard consumption environment'
     [pscustomobject]@{passed=$taskChecks.Count;failed=0;liveAzureChecks=0;checks=$taskChecks} | ConvertTo-Json -Depth 4
 } finally { Pop-Location }

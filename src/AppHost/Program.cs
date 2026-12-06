@@ -14,8 +14,11 @@ if (!local)
     builder.AddAzureEnvironment()
         .WithResourceGroup(builder.AddParameter("azure-resource-group", "rg-webiii-m5"))
         .WithLocation(builder.AddParameter("azure-location", "canadacentral"));
-    // The managed dashboard is unsupported on the student Express environment.
-    builder.AddAzureContainerAppEnvironment("aca-env").WithDashboard(false);
+    // Explicitly provision Standard consumption via infra/azure first: Express
+    // cannot host this application's internal discovery and .NET configuration.
+    builder.AddAzureContainerAppEnvironment("aca-env")
+        .WithDashboard(false)
+        .PublishAsExisting("acaenv-m5-standard", resourceGroup: null);
 }
 
 var authority = Parameter("auth-authority");
