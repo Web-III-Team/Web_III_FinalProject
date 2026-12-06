@@ -1,0 +1,35 @@
+[
+  {
+    "service": "registration",
+    "check": "missing bearer token rejected",
+    "status": 401,
+    "passed": true
+  },
+  {
+    "service": "registration",
+    "check": "untrusted origin not allowed",
+    "passed": true
+  },
+  {
+    "service": "attendance",
+    "check": "missing bearer token rejected",
+    "status": 401,
+    "passed": true
+  },
+  {
+    "service": "attendance",
+    "check": "untrusted origin not allowed",
+    "passed": true
+  },
+  {
+    "service": "profile",
+    "check": "missing bearer token rejected",
+    "status": 401,
+    "passed": true
+  },
+  {
+    "service": "profile",
+    "check": "untrusted origin not allowed",
+    "passed": true
+  }
+]

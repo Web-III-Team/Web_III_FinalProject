@@ -1,0 +1,67 @@
+[
+  {
+    "name": "pg-webiii-m5-dylan",
+    "type": "Microsoft.DBforPostgreSQL/flexibleServers",
+    "location": "canadacentral"
+  },
+  {
+    "name": "acaenvacruzvmrf7efctne",
+    "type": "Microsoft.ContainerRegistry/registries",
+    "location": "canadacentral"
+  },
+  {
+    "name": "aca_env_mi-uzvmrf7efctne",
+    "type": "Microsoft.ManagedIdentity/userAssignedIdentities",
+    "location": "canadacentral"
+  },
+  {
+    "name": "acaenvlaw-uzvmrf7efctne",
+    "type": "Microsoft.OperationalInsights/workspaces",
+    "location": "canadacentral"
+  },
+  {
+    "name": "feedback",
+    "type": "Microsoft.App/containerApps",
+    "location": "canadacentral"
+  },
+  {
+    "name": "profile",
+    "type": "Microsoft.App/containerApps",
+    "location": "canadacentral"
+  },
+  {
+    "name": "attendance",
+    "type": "Microsoft.App/containerApps",
+    "location": "canadacentral"
+  },
+  {
+    "name": "venues",
+    "type": "Microsoft.App/containerApps",
+    "location": "canadacentral"
+  },
+  {
+    "name": "client",
+    "type": "Microsoft.App/containerApps",
+    "location": "canadacentral"
+  },
+  {
+    "name": "registration",
+    "type": "Microsoft.App/containerApps",
+    "location": "canadacentral"
+  },
+  {
+    "name": "clubs",
+    "type": "Microsoft.App/containerApps",
+    "location": "canadacentral"
+  },
+  {
+    "name": "events",
+    "type": "Microsoft.App/containerApps",
+    "location": "canadacentral"
+  },
+  {
+    "name": "acaenv-m5-standard",
+    "type": "Microsoft.App/managedEnvironments",
+    "location": "canadacentral"
+  }
+]

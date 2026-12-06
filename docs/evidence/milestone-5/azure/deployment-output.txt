@@ -1,0 +1,11 @@
+Actual command: dotnet aspire deploy --apphost src/AppHost/AppHost.csproj --environment Production --clear-cache --non-interactive --nologo
+Source revision: bb85eb1d0bae8500e8449e3d827d3dabdaff2050
+Result: exit 0 (December 6, 2026)
+Target: rg-webiii-m5 / canadacentral / acaenv-m5-standard
+Images: 8 repositories; final image tag aspire-deploy-20261206203926
+Applications: 7 APIs and frontend successfully provisioned
+Public ingress: client, registration, attendance, profile
+Internal ingress: clubs, events, venues, feedback
+Public health run: 7 passed / 0 failed / 0 skipped; internal checks recorded separately
+Database workflows: unexecuted; firewall approval pending
+Raw logs remain private and ignored; this is a sanitized result record, not a verbatim transcript.
