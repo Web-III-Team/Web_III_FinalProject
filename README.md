@@ -21,8 +21,15 @@ dotnet tool run aspire -- run
 ```
 
 Open the dashboard URL printed in the terminal. The `database-setup` resource
-applies the local schemas before the APIs start. The React client is at
-`http://localhost:5175`. The database volumes preserve data across restarts.
+applies the local schemas before the APIs start. The database volumes preserve
+data across restarts. The four React clients are at:
+
+| Client | Owner | Local URL |
+|---|---|---|
+| Registration & attendance (`client`) | Dylan | `http://localhost:5175` |
+| Venue booking (`venues-client`) | Jaden | `http://localhost:5176` |
+| Event feedback (`feedback-client`) | Jaden | `http://localhost:5178` |
+| Clubs & events (`clubs-client`) | Felipe | `http://localhost:5179` |
 
 For sign-in and private Profile uploads, set the AppHost parameters in
 [Configuration and secrets](docs/configuration.md#whole-system-aspire-run).
@@ -232,7 +239,7 @@ Milestone 5 adds three projects under `src/`:
 
 | Project | Purpose |
 |---|---|
-| `AppHost/` | Composes the APIs, PostgreSQL resources, and frontend for local development and Azure deployment. |
+| `AppHost/` | Composes the seven APIs, their PostgreSQL resources, and the four React clients for local development and Azure deployment. |
 | `ServiceDefaults/` | Shares health endpoints, telemetry, service discovery, and HTTP resilience settings across the APIs. |
 | `Contracts/` | Holds shared DTOs and contracts that cross service boundaries. |
 
@@ -244,7 +251,8 @@ ClubEvents.slnx
 │   ├── Attendance.Api/       # Dylan — Attendance API
 │   ├── Attendance.Data/
 │   ├── Attendance.Domain/
-│   ├── ClubEvents.Client/    # React frontend launched by Aspire
+│   ├── ClubEvents.Client/    # Dylan — React client, Aspire `client` (5175)
+│   ├── ClubsEvents.Client/   # Felipe — React client, Aspire `clubs-client` (5179)
 │   ├── Clubs.Api/            # Felipe — Club Registry API (port 5101)
 │   ├── Clubs.Data/
 │   ├── Clubs.Domain/
@@ -254,8 +262,8 @@ ClubEvents.slnx
 │   ├── Feedback.Domain/      # Jaden — Event Feedback
 │   ├── Feedback.Data/
 │   ├── Feedback.Api/         # Minimal API (port 5106)
-│   ├── Feedback.Client/      # React client (port 5174)
-│   ├── Profile.Api/          # Dylan — Profile API
+│   ├── Feedback.Client/      # Jaden — React client, Aspire `feedback-client` (5178; standalone 5174)
+│   ├── Profile.Api/          # Jaden — Profile API
 │   ├── Profile.Data/
 │   ├── Profile.Domain/
 │   ├── Registration.Api/     # Dylan — Registration API
@@ -264,7 +272,7 @@ ClubEvents.slnx
 │   ├── Venues.Domain/        # Jaden — Venue Booking
 │   ├── Venues.Data/
 │   ├── Venues.Api/           # Minimal API (port 5103)
-│   └── Venues.Client/        # React client (port 5173)
+│   └── Venues.Client/        # Jaden — React client, Aspire `venues-client` (5176; standalone 5173)
 ├── tests/
 │   ├── Attendance.IntegrationTests/
 │   ├── Attendance.UnitTests/

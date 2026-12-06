@@ -55,8 +55,10 @@ in-memory or unverified modes, `.env.example` files may only hold browser-safe n
 | Service | Setting | Secret? | Standalone local | AppHost / Azure |
 |---|---|---|---|---|
 | Clubs | `ConnectionStrings:ClubsDb` | **Yes** | user-secrets | Reference to database `clubs-db` (connection name `ClubsDb`) |
+| Clubs | `Cors:AllowedOrigins:0..n` | No | Empty (the Clubs & Events client uses its Vite proxy locally) | Azure: parameter `clubs-client-origin`; allows GET, POST, PATCH |
 | Events | `ConnectionStrings:EventsDb` | **Yes** | user-secrets | Reference to `events-db` (`EventsDb`) |
 | Events | `Services:Clubs:BaseUrl` | No | `http://localhost:5101` | `https+http://clubs` (service discovery) |
+| Events | `Cors:AllowedOrigins:0..n` | No | Empty (the Clubs & Events client uses its Vite proxy locally) | Azure: parameter `clubs-client-origin`; allows GET, POST, PUT |
 | Registration | `ConnectionStrings:Registration` | **Yes** | user-secrets, or `Registration:UseInMemory=true` | Reference to `registration-db` (`Registration`) |
 | Registration | `EventPlanning:BaseUrl` | No | `http://localhost:5102` | `https+http://events` |
 | Registration | `Client:AllowedOrigins:0..n` | No | `http://localhost:5175` | The deployed client's HTTPS origin |
@@ -67,12 +69,12 @@ in-memory or unverified modes, `.env.example` files may only hold browser-safe n
 | Attendance | `Client:AllowedOrigins:0..n` | No | `http://localhost:5175` | The deployed client's HTTPS origin |
 | Attendance | `Attendance:UseInMemory` | No | `true` (Development only) | `false` |
 | Venues | `ConnectionStrings:VenuesDb` | **Yes** | user-secrets, or `Venues:UseInMemory=true` | Reference to `venues-db` (`VenuesDb`) |
-| Venues | `Cors:AllowedOrigins:0..n` | No | `http://localhost:5173` | Venues client's HTTPS origin, if deployed |
+| Venues | `Cors:AllowedOrigins:0..n` | No | `http://localhost:5173` | `aspire run` adds `http://localhost:5176`; Azure: parameter `venues-client-origin` |
 | Venues | `Venues:UseInMemory` | No | `true` (Development only) | `false` |
 | Feedback | `ConnectionStrings:FeedbackDb` | **Yes** | user-secrets, or `Feedback:UseInMemory=true` | Reference to `feedback-db` (`FeedbackDb`) |
 | Feedback | `Services:Attendance:BaseUrl` | No | `http://localhost:5105` | `https+http://attendance` |
 | Feedback | `Feedback:AllowUnverifiedAttendance` | No | `false` (Development-only opt-in; ignored elsewhere) | `false`, never set |
-| Feedback | `Cors:AllowedOrigins:0..n` | No | `http://localhost:5174` | Feedback client's HTTPS origin, if deployed |
+| Feedback | `Cors:AllowedOrigins:0..n` | No | `http://localhost:5174` | `aspire run` adds `http://localhost:5178`; Azure: parameter `feedback-client-origin` |
 | Feedback | `Feedback:UseInMemory` | No | `true` (Development only) | `false` |
 | Profile | `ConnectionStrings:ProfileDb` | **Yes** | user-secrets, or `Profile:UseInMemory=true` | Reference to `profile-db` (`ProfileDb`) |
 | Profile | `Supabase:Url` | No | user-secrets | Parameter `supabase-url` → `Supabase__Url` |
@@ -105,12 +107,19 @@ client's git-ignored `.env.local` (or are supplied by the AppHost); `.env.exampl
 | | `VITE_OAUTH_CLIENT_ID` | Public OAuth client ID (never a client secret) |
 | | `VITE_REGISTRATION_API_URL`, `VITE_ATTENDANCE_API_URL`, `VITE_PROFILE_API_URL` | Browser-reachable API endpoints (AppHost supplies them) |
 | `ClubsEvents.Client` (Clubs, Events) | `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` | Same project and public key |
-| | `VITE_CLUBS_API_URL`, `VITE_EVENTS_API_URL` | API prefixes (proxied by Vite locally) |
-| | `CLUBS_API_TARGET`, `EVENTS_API_TARGET` | Dev-proxy targets only; not embedded in the bundle |
+| | `VITE_CLUBS_API_URL`, `VITE_EVENTS_API_URL` | Production: absolute HTTPS URLs. Development: optional; defaults to the Vite proxy paths `/api/clubs`, `/api/events` |
+| | `CLUBS_API_TARGET`, `EVENTS_API_TARGET` | Dev-proxy targets only; not embedded in the bundle (`aspire run` points them at the AppHost endpoints) |
 | `Venues.Client` | `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_VENUES_API_URL` | Same project and public key; Venues API URL |
 | `Feedback.Client` | `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_FEEDBACK_API_URL` | Same project and public key; Feedback API URL |
 
-The two key names (`VITE_SUPABASE_PUBLISHABLE_KEY` and `VITE_SUPABASE_ANON_KEY`) hold the same public key.
+The two key names (`VITE_SUPABASE_PUBLISHABLE_KEY` and `VITE_SUPABASE_ANON_KEY`) hold the same public key: the
+AppHost passes its `supabase-publishable-key` parameter under whichever name each client reads.
+
+**Production runtime config.** All four clients are served in Azure by a small Node server (`server.mjs`, copied
+to `dist/server.mjs` by `npm run build`) that answers `/runtime-config.js` with only that client's keys above.
+Each client's `src/config.ts` `setting()` helper reads that file first and never falls back to Vite's build-time
+values in production. Every server refuses to start unless each `*_URL` is an HTTPS origin and the browser key
+starts with `sb_publishable_`, so a misconfigured service-role key can't reach a browser.
 
 ---
 
@@ -122,10 +131,17 @@ For Felipe's AppHost (M5-03) and Dylan's deployment (M5-04). Names are lowercase
 |---|---|---|---|
 | `auth-authority` | No | All seven APIs: `Auth__Authority` | `https://<ref>.supabase.co/auth/v1` |
 | `auth-audience` | No | All seven APIs: `Auth__Audience` | `authenticated` |
-| `supabase-url` | No | Profile: `Supabase__Url`; client: `VITE_SUPABASE_URL` | `https://<ref>.supabase.co` |
-| `supabase-publishable-key` | No (public) | Client: `VITE_SUPABASE_PUBLISHABLE_KEY` | Supabase publishable key |
-| `oauth-client-id` | No (public) | Client: `VITE_OAUTH_CLIENT_ID` | Supabase OAuth Server client ID |
+| `supabase-url` | No | Profile: `Supabase__Url`; all four clients: `VITE_SUPABASE_URL` | `https://<ref>.supabase.co` |
+| `supabase-publishable-key` | No (public) | `client`: `VITE_SUPABASE_PUBLISHABLE_KEY`; `venues-client`, `feedback-client`, `clubs-client`: `VITE_SUPABASE_ANON_KEY` | Supabase publishable key (`sb_publishable_…`) |
+| `oauth-client-id` | No (public) | `client`: `VITE_OAUTH_CLIENT_ID` | Supabase OAuth Server client ID |
 | `supabase-service-role-key` | **Yes** | Profile only: `Supabase__ServiceRoleKey` | Supabase service-role key |
+| `client-origin` | No (Azure only) | Registration, Attendance: `Client__AllowedOrigins__0`; Profile: `Cors__AllowedOrigins__0` | The `client` app's HTTPS origin |
+| `venues-client-origin` | No (Azure only) | Venues: `Cors__AllowedOrigins__0` | The `venues-client` app's HTTPS origin |
+| `feedback-client-origin` | No (Azure only) | Feedback: `Cors__AllowedOrigins__0` | The `feedback-client` app's HTTPS origin |
+| `clubs-client-origin` | No (Azure only) | Clubs and Events: `Cors__AllowedOrigins__0` | The `clubs-client` app's HTTPS origin |
+
+The four origin parameters exist only in publish mode. Each is a bare origin such as
+`https://venues-client.<environment-domain>`, with no path or trailing slash.
 
 ```csharp
 var authority       = builder.AddParameter("auth-authority");
@@ -178,9 +194,12 @@ Repeat for `auth-audience`, `supabase-url`, `supabase-publishable-key` and `oaut
 Local composition can start without these parameters. Set them before verifying sign-in or private picture uploads.
 Keep the local OAuth redirect registered as `http://localhost:5175/oauth/callback`.
 
+Local browser addresses under `aspire run`: `client` http://localhost:5175, `venues-client` http://localhost:5176,
+`feedback-client` http://localhost:5178, `clubs-client` http://localhost:5179.
+
 ### Azure (`aspire deploy`)
 
-See [the Azure deployment checkpoint runbook](milestone-5-azure-deploy.md) for the actual public/internal topology, `*-connection` AppHost secret names, secure setup helper and remaining live checks. The `client-origin` parameter supplies the exact production CORS origin. The frontend reads a strict public runtime configuration; Vite build-time variables alone cannot configure its deployed API addresses.
+See [the Azure deployment checkpoint runbook](milestone-5-azure-deploy.md) for the actual public/internal topology, `*-connection` AppHost secret names, secure setup helper and remaining live checks. The `client-origin`, `venues-client-origin`, `feedback-client-origin` and `clubs-client-origin` parameters supply each API's exact production CORS origin. The frontend reads a strict public runtime configuration; Vite build-time variables alone cannot configure its deployed API addresses.
 
 `aspire deploy` asks for every parameter that has no value and passes secret parameters to Azure as Container App
 secrets, so they never appear in the image or the repository. In a pipeline, supply them as protected pipeline

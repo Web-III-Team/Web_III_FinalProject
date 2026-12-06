@@ -1,5 +1,46 @@
 # Dylan — ready work and remaining handoff
 
+## Redeploy for all clients — December 6, 2026
+
+Branch `jaden/m5-all-clients` adds `venues-client`, `feedback-client` and `clubs-client` to the AppHost and makes
+Venues, Feedback, Clubs and Events externally reachable so those clients can call them. Nothing was deployed. To put
+all four clients live:
+
+1. **Set three new AppHost parameters** (non-secret, publish mode only), next to the existing `client-origin`:
+
+   | Parameter | Value |
+   |---|---|
+   | `venues-client-origin` | `https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io` |
+   | `feedback-client-origin` | `https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io` |
+   | `clubs-client-origin` | `https://clubs-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io` |
+
+   ```bash
+   dotnet user-secrets set "Parameters:venues-client-origin" "https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io" --project src/AppHost
+   ```
+
+   Repeat for the other two (or let `aspire deploy` prompt for them). No new secrets: the new clients reuse
+   `supabase-url` and `supabase-publishable-key`.
+2. **One deploy is enough.** Container App URLs are `https://<resource-name>.<environment default domain>`, and the AppHost
+   reuses the existing `acaenv-m5-standard` environment, whose domain is `orangerock-10e38b5d.canadacentral.azurecontainerapps.io`
+   (the live `client` URL uses it). So the origins above are known before deploying. After `dotnet aspire deploy`,
+   confirm each client's actual URL matches its parameter. Only if one differs, set that parameter to the real origin
+   and deploy again.
+3. **Supabase Auth dashboard** (Authentication → URL Configuration → Redirect URLs). What each client needs:
+
+   | Client | How it signs in | Supabase change |
+   |---|---|---|
+   | `client` (Dylan) | OAuth Server redirect to `/oauth/callback` | None (unchanged) |
+   | `venues-client`, `feedback-client` (Jaden) | Email + password (`signInWithPassword`) | **None needed to sign in.** Add `https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io` and `https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io` only so "Create account" confirmation links return to the right client (otherwise they go to the Site URL). Email sign-in must be enabled. |
+   | `clubs-client` (Felipe) | Google / Microsoft OAuth (`signInWithOAuth`, redirect to the page's own URL) | **Required:** add `https://clubs-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/` to Redirect URLs, and the Google and/or Azure providers must be enabled and configured in Supabase. If they aren't, the page loads but sign-in won't complete. |
+
+4. **Check after deploying** (from a fresh browser): open each client URL; `GET /health` on Venues, Feedback, Clubs and
+   Events returns healthy; each client's browser console shows no CORS errors; then run the signed-in journeys.
+   Accounts still need a `user_role` in `app_metadata` to use role-protected pages.
+
+The generated Azure output was checked offline with `scripts/test-azure-publish.ps1`: **100 checks passed, 0 failed,
+0 live Azure checks** (all seven APIs external with their own CORS origin parameter; all four clients HTTPS, scale to
+zero, Node server as a non-root user, public settings only; no secret or subscription value in the output).
+
 ## Current status — December 5, 2026
 
 This section supersedes the dated December 4 status below; earlier results and review history are retained.

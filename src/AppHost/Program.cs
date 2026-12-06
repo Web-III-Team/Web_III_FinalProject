@@ -6,6 +6,11 @@ using Azure.Provisioning.AppContainers;
 var builder = DistributedApplication.CreateBuilder(args);
 var local = builder.ExecutionContext.IsRunMode;
 const int clientPort = 5175;
+// Local browser ports for the other three clients. Distinct from 5175 and from the standalone
+// dev ports (Venues 5173, Feedback 5174, Profile's second origin 5177).
+const int venuesClientPort = 5176;
+const int feedbackClientPort = 5178;
+const int clubsClientPort = 5179;
 
 if (!local)
 {
@@ -97,7 +102,94 @@ else
         .WithEnvironment("Cors__AllowedOrigins__0", clientOrigin);
 }
 
+// ── The other three browser clients (Venue Booking, Event Feedback, Clubs & Events) ─────────────
+// Each receives only public settings: the Supabase project URL, the publishable key and its API
+// URL(s). The publishable key is passed under the name each client already reads.
+var venuesClient = builder.AddViteApp("venues-client", "../Venues.Client")
+    .WithNpm(installCommand: "ci")
+    .WithReference(venues)
+    .WithEnvironment("VITE_SUPABASE_URL", supabaseUrl)
+    .WithEnvironment("VITE_SUPABASE_ANON_KEY", publishableKey);
+
+var feedbackClient = builder.AddViteApp("feedback-client", "../Feedback.Client")
+    .WithNpm(installCommand: "ci")
+    .WithReference(feedback)
+    .WithEnvironment("VITE_SUPABASE_URL", supabaseUrl)
+    .WithEnvironment("VITE_SUPABASE_ANON_KEY", publishableKey);
+
+var clubsClient = builder.AddViteApp("clubs-client", "../ClubsEvents.Client")
+    .WithNpm(installCommand: "ci")
+    .WithReference(clubs)
+    .WithReference(events)
+    .WithEnvironment("VITE_SUPABASE_URL", supabaseUrl)
+    .WithEnvironment("VITE_SUPABASE_ANON_KEY", publishableKey);
+
+if (local)
+{
+    venuesClient.WithEndpoint("http", endpoint => endpoint.Port = venuesClientPort)
+        .WithHttpHealthCheck("/")
+        .WithEnvironment("VITE_VENUES_API_URL", venues.GetEndpoint("http"))
+        .WaitFor(venues);
+    feedbackClient.WithEndpoint("http", endpoint => endpoint.Port = feedbackClientPort)
+        .WithHttpHealthCheck("/")
+        .WithEnvironment("VITE_FEEDBACK_API_URL", feedback.GetEndpoint("http"))
+        .WaitFor(feedback);
+    // The Clubs & Events client keeps its same-origin Vite proxy locally (/api/clubs, /api/events),
+    // pointed at the AppHost's endpoints, so its local browser calls need no CORS.
+    clubsClient.WithEndpoint("http", endpoint => endpoint.Port = clubsClientPort)
+        .WithHttpHealthCheck("/")
+        .WithEnvironment("CLUBS_API_TARGET", clubs.GetEndpoint("http"))
+        .WithEnvironment("EVENTS_API_TARGET", events.GetEndpoint("http"))
+        .WaitFor(clubs)
+        .WaitFor(events);
+
+    // Venues and Feedback are called cross-origin by their clients. Index 1 keeps each API's
+    // standalone Development origin (index 0 in appsettings.Development.json).
+    venues.WithEnvironment("Cors__AllowedOrigins__1", "http://localhost:" + venuesClientPort);
+    feedback.WithEnvironment("Cors__AllowedOrigins__1", "http://localhost:" + feedbackClientPort);
+}
+else
+{
+    // Same production pattern as the main client: a small Node server serves the build and
+    // /runtime-config.js with only the client's public keys.
+    venuesClient.PublishAsNodeServer("dist/server.mjs", outputPath: "dist")
+        .WithExternalHttpEndpoints()
+        .PublishAsAzureContainerApp(ConfigureClientApp)
+        .WithEnvironment("VITE_VENUES_API_URL", venues.GetEndpoint("http"));
+    feedbackClient.PublishAsNodeServer("dist/server.mjs", outputPath: "dist")
+        .WithExternalHttpEndpoints()
+        .PublishAsAzureContainerApp(ConfigureClientApp)
+        .WithEnvironment("VITE_FEEDBACK_API_URL", feedback.GetEndpoint("http"));
+    clubsClient.PublishAsNodeServer("dist/server.mjs", outputPath: "dist")
+        .WithExternalHttpEndpoints()
+        .PublishAsAzureContainerApp(ConfigureClientApp)
+        .WithEnvironment("VITE_CLUBS_API_URL", clubs.GetEndpoint("http"))
+        .WithEnvironment("VITE_EVENTS_API_URL", events.GetEndpoint("http"));
+
+    // Supplied independently, like client-origin, to avoid a client/API deployment cycle. The first
+    // deployment uses any known HTTPS origin; set each to its client's real origin before demoing.
+    var venuesClientOrigin = builder.AddParameter("venues-client-origin");
+    var feedbackClientOrigin = builder.AddParameter("feedback-client-origin");
+    var clubsClientOrigin = builder.AddParameter("clubs-client-origin");
+    venues.WithExternalHttpEndpoints()
+        .WithEnvironment("Cors__AllowedOrigins__0", venuesClientOrigin);
+    feedback.WithExternalHttpEndpoints()
+        .WithEnvironment("Cors__AllowedOrigins__0", feedbackClientOrigin);
+    clubs.WithExternalHttpEndpoints()
+        .WithEnvironment("Cors__AllowedOrigins__0", clubsClientOrigin);
+    events.WithExternalHttpEndpoints()
+        .WithEnvironment("Cors__AllowedOrigins__0", clubsClientOrigin);
+}
+
 builder.Build().Run();
+
+// Browser clients: HTTPS only, scale to zero when idle, one replica.
+static void ConfigureClientApp(AzureResourceInfrastructure infrastructure, ContainerApp app)
+{
+    app.Configuration.Ingress.AllowInsecure = false;
+    app.Template.Scale.MinReplicas = 0;
+    app.Template.Scale.MaxReplicas = 1;
+}
 
 IResourceBuilder<ParameterResource> Parameter(string name, bool secret = false)
 {
