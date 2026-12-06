@@ -1,5 +1,29 @@
 # Dylan — ready work and remaining handoff
 
+## Current status — December 5, 2026
+
+This section supersedes the dated December 4 status below; earlier results and review history are retained.
+
+- Dylan confirms the team **has the presentation**. Its file, slide coverage, rehearsal and Lea submission were not inspected in this check; do not treat the earlier statement that a deck must still be created as current.
+- PRs #109–#116 are merged into `feature/milestone-5-aspire-azure`, checked at `31b1b77`. ServiceDefaults, picture dimensions, Contracts, configuration, upload limiting and the local AppHost are delivered. #105 is closed for local composition; #106 and #108 retain their remaining deployment/final-documentation work.
+- Latest independent integration checks: **848 backend passed, 0 failed, 16 PostgreSQL skipped; 35 frontend passed, 0 failed; both builds passed**. Frontend audit after the review patch: zero reported vulnerabilities. [Review and limitations](evidence/milestone-5/apphost-review.md).
+
+### Remaining responsibilities under Jaden's plan
+
+| Work | Owner | What remains |
+|---|---|---|
+| M5-04 / #106 Azure deployment and evidence | **Dylan**; proposed reviewer Jaden | Azure hosting/ingress and production frontend wiring, real deployment, database/TLS checks, actual URLs, resource/registry evidence and teardown instructions verified against deployed resources |
+| M5-06 / #108 final README and architecture | **Felipe**; reviewer Dylan | Finalize actual deployed topology, URLs and startup/teardown guidance after #106. Current local startup instructions are in the root README. |
+| M5-05 / #107 configuration support | **Jaden**; reviewer Felipe | Configuration implementation is merged in #115. Coordinate real identity/storage and Azure settings as deployment requires; no new implementation is assigned by this handoff. |
+| Signed-in cross-service demo and private uploads | **Dylan verifies for #106**, with the team supplying its test configuration | Execute against the actual deployed application; record source revision, result and evidence. Local health checks do not prove this journey. |
+| Presentation, rehearsal and submission | **Team; each member presents their own contribution** | Presentation exists per Dylan. Confirm required coverage, actual rehearsal/fallback and submission rather than recreate it. Jaden's plan does not name one presentation owner. |
+
+Before live deployment, the team still needs an agreed resource group/region and private Azure access; no later confirmation has been supplied here. Keep credentials outside chat/source control. Docker is unavailable in this review environment; Felipe's local dashboard/startup/persistence evidence is retained, but those checks were not independently repeated.
+
+Use [README local startup](../README.md#milestone-5-quick-start), [configuration](configuration.md#whole-system-aspire-run), [deployment verification runbook](milestone-5-deployment-verification.md#operator-instructions) and [Dylan's demo script](milestone-5-dylan-demo-script.md). The deployment runbook is preparation, not evidence of a successful cloud deployment. GitHub versus the brief's Azure DevOps requirement still needs course confirmation if not already obtained.
+
+## Historical snapshot — December 4
+
 2026-12-04. Authority: Jaden's docs/milestone-5-plan.md. The discarded milestone-5-team-assignments.md filename was checked absent from Web3 and is not used. This handoff does not reassign Jaden/Felipe's work.
 
 | Dylan task | Completed work | Remaining gate |
