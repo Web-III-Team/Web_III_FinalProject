@@ -1,0 +1,171 @@
+# M5-04 Azure hosting checkpoint
+
+Owner: Dylan. Teammate reviewer: Jaden. December 5, 2026. This is deployment code and a runbook, **not evidence of a deployed application**.
+
+## Selected destination and current access
+
+Dylan asked to check for an existing team choice and choose if none existed. No Milestone 5 destination was found. Defaults are `rg-webiii-m5` and `canadacentral`, overrideable with AppHost parameters `azure-resource-group` and `azure-location`. Azure CLI 2.94.0 was installed portably in the task tools folder; Dylan completed device sign-in to **Azure for Students / John Abbott College**. No subscription identifier or credentials belong in this document.
+
+The existing resource groups were unrelated; no existing Container Apps deployment or PostgreSQL server was found. Provider registration was requested for Microsoft.App, Microsoft.ContainerRegistry, Microsoft.OperationalInsights and Microsoft.ManagedIdentity. Provider registration alone creates no running application. Docker and WSL are unavailable on this machine; installing/enabling a Linux container engine may require Windows setup and restart. The connected Supabase project `Web3Proj` was confirmed active; this does not provide its database password or server storage key.
+
+## Deployment model
+
+- Seven .NET API containers and the existing React frontend share an Azure Container Apps environment and registry.
+- **Public HTTPS:** client, Registration, Attendance and Profile. **Internal:** Clubs, Events, Venues and Feedback. Do not expose internal APIs to satisfy public health tests.
+- Inter-service dependencies use HTTPS with the generated environment FQDNs, including `.internal` names. Production does not accept the Development-only `https+http` exception.
+- API ingress forbids insecure access. Port 8080 has `/alive` and `/health` probes with the localhost Host header permitted by host filtering. Probes check host health; database readiness remains a separate check.
+- Profile stays at one replica because its upload limiter is per instance. Restarting still resets the in-memory rate window; distributed enforcement remains future work.
+- Each API receives only its own external database connection parameter. This checkpoint does not provision cloud databases or apply hosted schemas automatically. Local bootstrap remains local-only.
+- The frontend is built with npm and served by an unprivileged Node container, not the Vite development/preview server. `/runtime-config.js` exposes exactly six public identity/API settings, never the service-role key or database connections. Runtime settings are authoritative. Production never falls back to localhost.
+
+## Configure privately
+
+From the repository root, use PowerShell 7 for deployment tools. The private configuration helper also supports Windows PowerShell 5.1:
+
+```powershell
+dotnet tool restore
+pwsh -NoProfile -File scripts/configure-azure-secrets.ps1
+pwsh -NoProfile -File scripts/configure-azure-secrets.ps1 -CheckOnly
+```
+
+The configuration helper prompts with hidden input, validates HTTPS settings and requires `SSL Mode=VerifyFull` on all seven connection strings, and writes via stdin to AppHost user-secrets outside source control. Check-only reports **setting names**, never values. This validates configuration syntax, not a TLS handshake. Do not paste credentials into chat or commit a filled JSON file.
+
+To configure only the private Profile storage key while database setup is unfinished:
+
+```powershell
+pwsh -NoProfile -File scripts/configure-azure-secrets.ps1 -StorageKeyOnly
+pwsh -NoProfile -File scripts/configure-azure-secrets.ps1 -CheckOnly -StorageKeyOnly
+```
+
+Use the actual server-side storage key from the team's Supabase project settings. Input is hidden. A `storage-key-only` readiness result covers that key alone; run the ordinary full check before deployment. Never substitute a publishable browser key or send the private key in chat.
+
+The current Profile storage adapter sends the key as both `apikey` and a Bearer token. Use the existing legacy `service_role` JWT from **Settings → API Keys → View legacy API keys** for this adapter. Migration to modern secret keys requires an adapter change before legacy-key retirement; a modern `sb_secret_` value is not a JWT substitute. Keep either type server-side only.
+
+Required public parameters: `auth-authority`, `auth-audience`, `supabase-url`, `supabase-publishable-key`, `oauth-client-id`, `client-origin`. Required private parameter: `supabase-service-role-key`, supplied only to Profile. Use the team's actual provider configuration and private `profile-pictures` bucket; verify the bucket name against Profile settings before provisioning.
+
+| AppHost secret setting | Owning API setting |
+|---|---|
+| `ConnectionStrings:clubs-connection` | `ConnectionStrings:ClubsDb` |
+| `ConnectionStrings:events-connection` | `ConnectionStrings:EventsDb` |
+| `ConnectionStrings:registration-connection` | `ConnectionStrings:Registration` |
+| `ConnectionStrings:attendance-connection` | `ConnectionStrings:Attendance` |
+| `ConnectionStrings:venues-connection` | `ConnectionStrings:VenuesDb` |
+| `ConnectionStrings:feedback-connection` | `ConnectionStrings:FeedbackDb` |
+| `ConnectionStrings:profile-connection` | `ConnectionStrings:ProfileDb` |
+
+Use durable, service-owned databases and restricted runtime roles. Apply each service's EF migrations or reviewed hosted schema with a separate provisioning identity. The local `AppHost.DatabaseSetup` tool deliberately refuses cloud destinations; do not bypass its check or reuse its development SQL as a production permissions setup. Hosted schema/policy checks, actual TLS, and connectivity from Container Apps must be verified before claiming persistence.
+
+`client-origin` is independent of frontend resource references to avoid a deployment dependency cycle. If the final client URL is not known on the first deployment, use a known team-controlled HTTPS origin, then replace it with the exact deployed client origin and deploy again before any browser test. Do not use `*`, accept arbitrary origins, or report that first deployment as demo-ready. Register the exact `/oauth/callback` redirect and `/oauth/consent` page with the actual identity provider. API URLs are generated automatically at runtime; they are not image build arguments.
+
+## Validate and deploy
+
+```powershell
+dotnet build ClubEvents.slnx
+dotnet test ClubEvents.slnx --no-build
+pwsh -NoProfile -File scripts/test-azure-publish.ps1
+pwsh -NoProfile -File scripts/test-azure-secrets.ps1
+pwsh -NoProfile -File scripts/test-azure-health-verifier.ps1
+```
+
+Run `npm ci`, `npm test` and `npm run build` in `src/ClubEvents.Client`. Artifact generation requires no cloud credentials or Docker; it is not an image build or deployment. The publish check regenerates Bicep/Dockerfile under ignored `.artifacts/` and checks ingress, secret references, discovery, probes, frontend URLs and entrypoint.
+
+Once a Linux container engine is available, database/schema/storage setup is ready, and the reviewed code is merged, put Azure CLI on the current terminal's PATH and deploy from the repository root:
+
+```powershell
+az account show --query name -o tsv
+dotnet aspire deploy --apphost src/AppHost/AppHost.csproj --list-steps
+dotnet aspire deploy --apphost src/AppHost/AppHost.csproj
+```
+
+Confirm the selected group/region at the prompt. Capture sanitized deployment output, real image inventory, resource screenshots and URLs only after a real deployment. Keep subscription IDs, tokens and connection strings out of evidence. Use the example deployment manifest as a starting point, keep the four internal APIs internal, and run [the HTTPS verifier](milestone-5-deployment-verification.md#operator-instructions) against actual URLs. Verify internal health separately in Azure.
+
+Execute [Dylan's signed-in demo](milestone-5-dylan-demo-script.md), including cross-service registration/attendance, private Profile upload/read across sessions, unchanged-picture rejection, ownership denial and upload rate limiting. Record the deployed commit, actual results and limitations. The team already has its presentation per Dylan; add actual deployment results to it after verification, then rehearse and record the fallback.
+
+## Teardown
+
+After grading, inspect `rg-webiii-m5` and verify it contains only this milestone's resources. Delete that exact resource group through Azure Portal, or use `az group delete --name rg-webiii-m5` and review the CLI confirmation. Deletion is irreversible: preserve required evidence first. Check for charges/resources left outside the group, and separately review any external PostgreSQL/storage resources. No teardown has been executed by this checkpoint.
+
+## Validation record
+
+- Backend: build **0 warnings/errors**, **848 passed / 0 failed / 16 PostgreSQL skipped**.
+- Frontend: **40 passed / 0 failed / 0 skipped** (7 Node + 33 Vitest); production build passed with existing bundle-size warning, including final confirmation after the OAuth consent route update. npm audit: zero reported vulnerabilities.
+- Generated Azure artifacts: **47 checks passed**, **0 failed**, **0 live Azure checks**. Initial production resource-name collision was found by publish validation and fixed using distinct `*-connection` names. Probe API compile errors and nullable warning were corrected before final validation.
+- Secure setup validation: **9 isolated fictional-setting cases passed**, including missing configuration, malformed database connection, insufficient TLS, certificate bypass, insecure origin and output redaction; no live database checks. A PowerShell dictionary-adapter error was caught by the valid-input case and fixed before final validation. Existing HTTPS verifier: **24 offline cases passed**.
+- Built frontend smoke test: **5 HTTP checks passed** for the built entry, bundled JavaScript, callback, consent and public runtime config, using fictional settings with no provider calls. The initial restricted loopback invocation was denied by the environment; the permitted rerun passed.
+- Azure CLI recheck: all four requested providers are **Registered**. No resource group or billable deployment resource was created.
+- Configuration readiness: **not ready**. Five public sign-in settings were securely reused from the existing ignored client configuration. The storage service-role key, final client origin and seven database connections remain unconfigured. Database TLS, private storage, image builds, actual deployment, live HTTPS and browser journeys remain **unexecuted**. No `deployment-output.txt`, live `public-urls.md` or Azure screenshot is fabricated.
+
+Official references checked: [Aspire Container Apps](https://aspire.dev/deployment/azure/container-apps/), [JavaScript production hosting](https://aspire.dev/deployment/javascript-apps/), [SPA runtime configuration](https://aspire.dev/integrations/frameworks/javascript/#pass-runtime-configuration-to-spa-frontends), [portable Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli-windows?pivots=zip).
+
+## Diff review disposition
+
+Fixed: production connection-resource name collisions; frontend runtime configuration and missing production server; production callback/consent routing; host-compatible explicit probes; development secret files excluded from the frontend image build context. No authentication bypass or sample-data fallback was added. Existing standalone development settings still work.
+
+Deferred: image build and real deployment (Linux engine missing); managed database provisioning/permissions/migrations and TLS handshakes; private storage key/bucket verification; exact deployed origin and provider redirect setup; signed-in browser journey; actual cloud screenshots/URLs and teardown confirmation. Teammate review of this implementation is pending. None of these deferrals is recorded as a passing check or a completed milestone.
+
+## Prerequisite continuation — December 5
+
+- Docker Desktop **4.101.0** installed successfully from the verified official WinGet package; Docker client **29.10.1** responds. Docker's Linux engine cannot start yet because WSL is missing. Initial Microsoft WSL **3.0.5** installation failed with `0x80073d28` (administrator privileges required); an elevated installer was then requested. Installation/startup/restart completion must be checked before describing the engine as available.
+- Supabase read-only check confirmed `profile-pictures` has `public=false`. No file upload/download, provider sign-in or storage-key verification was performed.
+- Storage-key-only setup was added and validated: **11 isolated configuration tests passed, 0 failed** (the previous 9 plus missing/present scoped storage checks). No live database test was executed. Application code did not change in this continuation; earlier backend/frontend totals above were not rerun or increased.
+- PR #118 and documentation PR #117 were still open, and #118 had no submitted teammate review when checked. No approval or merge is invented.
+
+### Concrete database provisioning proposal — approval required
+
+Create `rg-webiii-m5` in `canadacentral` and one PostgreSQL 17 Flexible Server named `pg-webiii-m5-dylan`, using **Burstable Standard_B1ms, 32 GiB storage, 7-day backup retention**. Initialize seven service-owned databases and separate restricted runtime roles. Generate strong provisioning/runtime passwords locally, save them only in user-secrets, and require `SSL Mode=VerifyFull`. Restrict initial firewall access to this workstation's public IPv4 address, obtained from `https://api.ipify.org?format=json`; do not allow all Internet addresses. Container Apps egress access needs its own exact firewall rules after environment provisioning. Runtime roles must not receive the deployment administrator connection.
+
+Automatic approval review rejected the attempted provisioning command because the broad deployment request did not clearly authorize the exact billable-resource and external-IP-lookup side effects. **The command was not executed:** no resource group/server was created, no admin password was generated by that command, and no IP lookup was performed. Explicit user approval is required before retrying that action; do not bypass the rejection with another provisioning route. The approved hosted-application model additionally creates a registry, Container Apps environment, supporting identity/logging resources and eight app containers; these also incur Azure charges while provisioned/used. Pricing and available credit must be checked in the actual subscription before deploying. No cost estimate, successful deployment or free-tier guarantee is claimed here.
+
+## Runtime prerequisite result — supersedes missing-engine status above
+
+The elevated WSL installation completed with exit code 0. Verified **WSL 3.0.5** and its Linux kernel, restarted Docker Desktop, and `docker info` now reports **linux**. No Windows restart was performed. The first client build lacked Docker's newly installed credential helper on the terminal PATH; retrying with the official Docker bin directory on PATH succeeded.
+
+All **eight local Linux container images built successfully**: seven APIs via the .NET container publisher and the frontend via the generated production Dockerfile. The frontend container passed **five HTTP smoke checks**, including the actual built bundle and OAuth routes, with fictional public configuration; its non-root `node` user was verified. It made no identity/storage provider calls and the test container was removed.
+
+The previously skipped database tests were then run against a fresh disposable PostgreSQL 17 container with a short-lived test CA, a server certificate for localhost/loopback, `SSL Mode=VerifyFull`, separate test databases and a restricted Feedback reader. **Full backend result: 864 passed, 0 failed, 0 skipped.** The test container, test credentials and certificate files were removed afterward. This verifies local database behavior and local test TLS, not Azure networking, Azure TLS or Supabase persistence. Earlier 848/16 results are historical and remain accurate for their earlier runs.
+
+Reproduce this local check after building the solution and starting Docker:
+
+```powershell
+pwsh -NoProfile -File scripts/test-postgres-isolated.ps1
+```
+
+The script creates only its own labeled local test container; it never uses hosted credentials or cloud resources. Its temporary files/logs remain under ignored `.artifacts/`, and its container cleanup checks the task label and exact container ID. [Concise local evidence](evidence/milestone-5/local-containers/README.md) records image IDs and results without raw credentials or large test logs.
+
+**Still required:** explicit approval for the billable provisioning/IP lookup above, the private storage key, database provisioning and permissions, teammate review, actual Azure deployment and its protected browser/HTTPS evidence. Read-only Azure checks confirmed `rg-webiii-m5` does not exist and no PostgreSQL server was created. The working Linux engine does not complete those remaining tasks.
+
+## Student-protected provisioning continuation — December 5
+
+This section supersedes the earlier statements that no resource group/server exists. Dylan subsequently approved proceeding using student benefits/credit, with no pay-as-you-go upgrade or spending-limit removal. The authoritative Azure subscription API confirmed the student offer and `spendingLimit=On`; available credit was verified privately in Azure Education. Financial balances, expiry details and account identifiers are deliberately omitted from the repository. The older Sponsorships page did not show an active sponsorship; Education showed the current credit. The generic free-services page alone does not establish first-year eligibility for this account, so no zero-usage-charge guarantee is made.
+
+Created `rg-webiii-m5` and PostgreSQL Flexible Server `pg-webiii-m5-dylan` in Canada Central: PostgreSQL 17 (reported minor 17.12), Burstable B1ms, 32 GiB, 7-day backup retention. Azure reports **Ready**. The administrator password was generated locally and saved only to AppHost user-secrets as `ConnectionStrings:Milestone5Admin`; the server name is `Deployment:PostgresServerName`. This administrator connection is never wired into an API or frontend. No external IP-lookup service was used, and no subscription upgrade/protection change occurred. Resource usage can consume student credit; this is not a claim that every meter is free.
+
+The server was created with public networking disabled. Its public endpoint was subsequently enabled with **zero firewall allow rules** in preparation for exact-source rules; this still blocks all clients. An early firewall-list CLI argument was corrected from `--name` to `--server-name`, and an independent successful query confirmed zero rules. A VerifyFull connection attempt while blocked timed out; it is **not** a successful cloud TLS or database test.
+
+Azure Portal reported the workstation address through its own current-client-IP control, without an external lookup. A command to add one exact-address provisioning rule was then rejected by automatic approval review because specific authorization for persistent network access was missing. **That command did not run and no allow rule was created.** Explicit approval is now required for a temporary workstation-only rule on port 5432, removed after schema/permission verification. Do not use an allow-all Internet or allow-all Azure rule, or another route to bypass the rejection. Seven service databases, runtime roles and schemas remain uninitialized, and the private storage key remains unconfigured.
+
+The hosting model now bounds each API/frontend to **one replica**. Six idle APIs and the frontend can scale to zero; Profile retains one warm replica to avoid discarding its per-instance upload limit merely due to an ordinary idle period. Restarts can still reset that non-distributed limit. HTTP cold starts must be warmed/rehearsed before the demo. Registry defaults remain Basic; only choose a different tier after verifying its actual benefit eligibility. Teardown remains required after grading.
+
+Validation for this configuration checkpoint: **63 generated deployment-artifact checks passed, 0 failed, 0 live Azure application checks**. These include replica caps, intended idle scaling and HTTPS ingress. The AppHost builds cleanly through that check. Previous local backend **864/0/0**, frontend **40/0/0**, and container smoke results are retained as prior verified runs; they were not rerun or relabelled as cloud checks. No application containers, registry or Container Apps environment have yet been deployed. PR #118 still needs teammate review.
+
+## Verified database and private-storage checkpoint — December 5
+
+This section supersedes the earlier uninitialized-database and missing-storage-key status while preserving the review history. Dylan explicitly approved temporary workstation-only database access. All seven service databases were initialized with separate restricted runtime roles; Clubs, Events, Registration and Attendance use their EF migrations, and Venues, Feedback and Profile use the table-only scripts in `database/azure`. No development seed was applied. Existing hosted Supabase schema/policy work is preserved.
+
+The explicit operator command is `pwsh -NoProfile -File scripts/initialize-azure-databases.ps1 -Initialize`. It requires the approved exact-source firewall rule, Docker, built migration projects and private AppHost settings. It uses a local PostgreSQL client with trusted CA certificates, requires VerifyFull, saves generated runtime credentials outside source control, and refuses unrecognized existing credentials rather than rotating them. It does not create firewall rules or seed data automatically. Remove temporary operator access after use.
+
+**Passed:** initial provisioning and a complete repeat run each verified all seven runtime connections with validated TLS, restricted role attributes, denial of CONNECT to the other six service databases, and the required permissions on owned business tables. Runtime roles have no schema/database CREATE permission. EF migration history is excluded from runtime DML grants. These are live Azure database connection/ACL checks, not end-to-end HTTP or CRUD workflow tests. The temporary workstation firewall rule was removed, and a separate successful query confirmed **zero firewall allow rules**. Container Apps runtime connectivity still requires narrowly scoped networking and verification.
+
+**Passed:** the private configuration helper's 11 isolated cases under Windows PowerShell 5.1 and the same 11 under PowerShell 7, with zero failures in each run; solution build with zero warnings/errors. The CA bundle missing from the initial local SQL client and a leaked container certificate-path environment setting were corrected before the successful database runs; certificate validation was not disabled.
+
+Dylan entered the legacy storage key using the hidden local prompt. A subsequent read-only authenticated Supabase request **passed**, confirming the `profile-pictures` bucket exists and remains private. No key value was logged or committed. Upload/download and signed-in persistence checks are **unexecuted** for this Azure checkpoint. The configuration readiness check now reports only `Parameters:client-origin` missing.
+
+**Remaining:** PR #118 has no submitted teammate review at this check. Obtain the required different-member review and merge before deploying this implementation. The final frontend origin does not exist yet; obtain the actual Container Apps address, set the exact HTTPS origin, configure the provider callback/consent addresses and verify before accepting the browser demo. No fictional hostname, wildcard origin or localhost production fallback was configured. Application deployment, runtime database networking, live app HTTPS, signed-in journeys and final deployment evidence remain unexecuted. Earlier local test totals are retained as historical results and were not rerun for this configuration-only continuation.
+
+## External review and fixes — December 6
+
+Dylan reported that a teammate reviewed PR #118 but cannot currently access GitHub. The supplied screenshot records an AI-assisted review with **hold approval**, not an approval: (1) trailing-slash client origins could pass setup and break CORS; (2) a failed runtime-config script load could leave the object undefined and allow baked production settings. The screenshot does not establish reviewer identity, approval, or review of later commits. No formal GitHub approval or independent human signoff is fabricated.
+
+Both findings were reproduced in the source and fixed: setup strips trailing slashes before saving client origins, including previously saved values, while read-only readiness rejects unnormalized stored origins. Production config returns empty settings when the runtime object is absent; build-time fallback is Development-only. Regression checks cover trailing-slash readiness and absent runtime configuration with stale baked settings.
+
+Validation: configuration checks **12 passed / 0 failed** in each of Windows PowerShell 5.1 and PowerShell 7; frontend **41 passed / 0 failed / 0 skipped** (7 Node + 34 Vitest); production frontend build passed with the existing bundle-size warning. These checks do not exercise live Azure application endpoints. Dylan explicitly instructed proceeding with merging after the fixes; that operational authorization is recorded separately from the screenshot's withheld approval. Any merge without a recorded different-member approval remains a review-gate exception, not a retroactive pre-merge approval.

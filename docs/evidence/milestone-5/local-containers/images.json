@@ -1,0 +1,54 @@
+{
+  "scope": "local Docker images, not Azure registry evidence",
+  "applicationSourceRevision": "e41cd42",
+  "images": [
+    {
+      "name": "client",
+      "tag": "webiii-m5-client:checkpoint",
+      "imageId": "sha256:374489662dd0141a7c4125b912c2959fd8b9916a05c330a8fae3d94603d2cdfe",
+      "user": "node"
+    },
+    {
+      "name": "clubs",
+      "tag": "webiii-m5-clubs:checkpoint",
+      "imageId": "sha256:537ee174eef0e6ab3bb1412b14daa33f156cc6034c0fed4001a759880bb5cf95",
+      "user": "1654"
+    },
+    {
+      "name": "events",
+      "tag": "webiii-m5-events:checkpoint",
+      "imageId": "sha256:71ad7322193e30fdc8611cb07d53690d14f309cb015feed45ed065749cf77a72",
+      "user": "1654"
+    },
+    {
+      "name": "registration",
+      "tag": "webiii-m5-registration:checkpoint",
+      "imageId": "sha256:492cf2b11a6ce1133dd7408a5f24f95eb6c3ef340b61ba066f29f664ee277dd7",
+      "user": "1654"
+    },
+    {
+      "name": "attendance",
+      "tag": "webiii-m5-attendance:checkpoint",
+      "imageId": "sha256:e82eb25868ed651fcd79689db4035c3bb57b8561f3e6f3825c6303dc7efdcb99",
+      "user": "1654"
+    },
+    {
+      "name": "venues",
+      "tag": "webiii-m5-venues:checkpoint",
+      "imageId": "sha256:4c74bee555b1977c9237c19738f1f725a9619a1479caff21e618ef4e5d83d511",
+      "user": "1654"
+    },
+    {
+      "name": "feedback",
+      "tag": "webiii-m5-feedback:checkpoint",
+      "imageId": "sha256:a997b7787b7b3ea498992bce415686cc1abaa5604f875f5eef69f55ad103ba32",
+      "user": "1654"
+    },
+    {
+      "name": "profile",
+      "tag": "webiii-m5-profile:checkpoint",
+      "imageId": "sha256:25ae87ded13fdb0a55b46c31135819db5d3ee56497304ebf3007b1963b25742d",
+      "user": "1654"
+    }
+  ]
+}

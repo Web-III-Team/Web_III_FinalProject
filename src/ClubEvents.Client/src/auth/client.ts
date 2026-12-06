@@ -1,13 +1,14 @@
 import { createClient } from '@supabase/supabase-js';
 import { UserManager, WebStorageStateStore } from 'oidc-client-ts';
+import { setting } from '../config';
 
-const url = import.meta.env.VITE_SUPABASE_URL?.trim();
-const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY?.trim();
+const url = setting('VITE_SUPABASE_URL').trim();
+const key = setting('VITE_SUPABASE_PUBLISHABLE_KEY').trim();
 function validConfig(): boolean {
   if (!url || !key?.startsWith('sb_publishable_')) return false;
   try { return new URL(url).protocol === 'https:'; } catch { return false; }
 }
-export const oauthClientId = import.meta.env.VITE_OAUTH_CLIENT_ID?.trim();
+export const oauthClientId = setting('VITE_OAUTH_CLIENT_ID').trim();
 export const callbackUrl = window.location.origin + '/oauth/callback';
 export const authConfigured = validConfig() && !!oauthClientId;
 // Authorization UI session only: never forward this token to our APIs.

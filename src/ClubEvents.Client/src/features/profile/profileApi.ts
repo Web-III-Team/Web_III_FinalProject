@@ -1,3 +1,4 @@
+import { serviceUrl } from '../../config';
 export type Profile = {
   userId: string; hasPicture: boolean; pictureUrl: string | null;
   pictureContentType: string | null; updatedAt: string;
@@ -9,7 +10,7 @@ export function validUserId(id: string): boolean {
 }
 function endpoint(userId: string, picture = false): URL {
   if (!validUserId(userId)) throw new Error('Sign in again to verify your account.');
-  const base = new URL(import.meta.env.VITE_PROFILE_API_URL || 'http://localhost:5107');
+  const base = new URL(serviceUrl('VITE_PROFILE_API_URL', 5107));
   const local = import.meta.env.DEV && base.protocol === 'http:' && base.hostname === 'localhost';
   if ((base.protocol !== 'https:' && !local) || base.username || base.password || base.search || base.hash)
     throw new Error('The profile service needs a secure, configured address.');

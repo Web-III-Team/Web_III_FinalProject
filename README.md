@@ -4,6 +4,8 @@ Seven services for managing club events at John Abbott College.
 
 ## Milestone 5 Quick Start
 
+Azure deployment work and remaining prerequisites: [deployment runbook](docs/milestone-5-azure-deploy.md). Local startup does not verify a deployed cloud application.
+
 The Aspire AppHost starts the React client, seven APIs, and their local
 PostgreSQL databases. Use the standalone example to work on one service.
 

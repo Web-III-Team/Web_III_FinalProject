@@ -1,10 +1,11 @@
 import { useState, type FormEvent } from 'react';
 import ServiceStatus from '../../components/ServiceStatus';
 import { useAuth } from '../../auth/AuthProvider';
+import { serviceUrl } from '../../config';
 
 type Session = { eventId: string; status: string };
 type CheckIn = { id: string; registrationId: string; checkedInAt: string };
-const api = import.meta.env.VITE_ATTENDANCE_API_URL || 'http://localhost:5105';
+const api = serviceUrl('VITE_ATTENDANCE_API_URL', 5105);
 
 export default function AttendancePage() {
   const { session } = useAuth();
