@@ -1,0 +1,37 @@
+[
+  {
+    "service": "registration",
+    "privateConfigurationMatches": true,
+    "sqlHandshake": "passed from the service own deployed container"
+  },
+  {
+    "service": "feedback",
+    "privateConfigurationMatches": true,
+    "sqlHandshake": "not executed in this continuation"
+  },
+  {
+    "service": "events",
+    "privateConfigurationMatches": true,
+    "sqlHandshake": "not executed in this continuation"
+  },
+  {
+    "service": "clubs",
+    "privateConfigurationMatches": true,
+    "sqlHandshake": "not executed in this continuation"
+  },
+  {
+    "service": "venues",
+    "privateConfigurationMatches": true,
+    "sqlHandshake": "not executed in this continuation"
+  },
+  {
+    "service": "attendance",
+    "privateConfigurationMatches": true,
+    "sqlHandshake": "passed from the service own deployed container"
+  },
+  {
+    "service": "profile",
+    "privateConfigurationMatches": true,
+    "sqlHandshake": "passed from the service own deployed container"
+  }
+]

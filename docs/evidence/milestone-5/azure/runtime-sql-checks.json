@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "runtimeDatabaseConnection": true,
+      "service": "registration",
+      "ownRestrictedLogin": true,
+      "validatedTls": true
+    },
+    {
+      "runtimeDatabaseConnection": true,
+      "service": "attendance",
+      "ownRestrictedLogin": true,
+      "validatedTls": true
+    },
+    {
+      "runtimeDatabaseConnection": true,
+      "service": "profile",
+      "ownRestrictedLogin": true,
+      "validatedTls": true
+    }
+  ],
+  "failed": 0,
+  "passed": 3,
+  "unexecutedServices": [
+    "clubs",
+    "events",
+    "venues",
+    "feedback"
+  ],
+  "limits": "Read-only SELECT current_database/current_user/pg_stat_ssl from each own deployed container; not authenticated HTTP CRUD or browser journeys."
+}
