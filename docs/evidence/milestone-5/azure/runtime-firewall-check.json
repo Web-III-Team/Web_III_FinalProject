@@ -1,0 +1,7 @@
+{
+  "expectedExactAddressCount": 161,
+  "actualExactRuleCount": 161,
+  "exactSetMatches": true,
+  "broadAllowRules": 0,
+  "workstationRulePresent": false
+}

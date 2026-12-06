@@ -10,3 +10,7 @@ Source: bb85eb1d0bae8500e8449e3d827d3dabdaff2050. Target: rg-webiii-m5, Canada C
 - access-checks.json: missing-token 401 and untrusted-origin denial checks passed for Registration, Attendance and Profile.
 
 Failed provisioning attempts are described in [the deployment runbook](../../../milestone-5-azure-deploy.md). Raw local deployment logs are ignored because they can contain account identifiers; this folder contains only sanitized results. No signed-in journey, cloud database CRUD, upload/download, screenshots or teammate approval is fabricated. Runtime database firewall access is awaiting Dylan's explicit decision on the 161 reported shared outbound addresses. Keep the deployment issue open.
+
+## Runtime connectivity continuation
+
+See runtime-firewall-check.json for the exact-address set comparison when rollout completes, deployed-db-configuration-checks.json for seven safe configuration comparisons, and runtime-sql-checks.json for the three real container-to-database TLS/log-in checks. This supersedes the earlier pending-firewall-decision status above. Signed-in HTTP workflows, picture persistence and four other runtime SQL checks remain unexecuted; no human approval or browser journey is invented.
