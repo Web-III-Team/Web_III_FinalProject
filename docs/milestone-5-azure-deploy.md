@@ -1,6 +1,6 @@
 # M5-04 Azure hosting checkpoint
 
-Owner: Dylan. Teammate reviewer: Jaden. December 5, 2026. This is deployment code and a runbook, **not evidence of a deployed application**.
+Owner: Dylan. Intended teammate reviewer: Jaden. Started December 5, updated December 6, 2026. This runbook preserves chronological results: the final section records a successful Standard Azure deployment with linked real evidence. Runtime database access and signed-in journeys remain unverified; the milestone is not complete.
 
 ## Selected destination and current access
 
