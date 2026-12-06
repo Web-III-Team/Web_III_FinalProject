@@ -51,6 +51,8 @@ try {
     Assert-Readiness $taskCase $false 'certificate bypass'
     $taskCase=$taskValid.Clone(); $taskCase['Parameters:client-origin']='http://localhost:5175'
     Assert-Readiness $taskCase $false 'insecure production origin'
+    $taskCase=$taskValid.Clone(); $taskCase['Parameters:client-origin']='https://client.example.test/'
+    Assert-Readiness $taskCase $false 'stored trailing slash requires normalization before deployment'
     $taskCase=$taskValid.Clone(); $taskCase.Remove('Parameters:supabase-service-role-key')
     Assert-Readiness $taskCase $false 'missing private storage key'
     Assert-Readiness @{} $false 'missing storage key in scoped check' -StorageKeyOnly

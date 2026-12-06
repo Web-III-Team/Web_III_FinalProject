@@ -9,7 +9,7 @@ export function setting(name: PublicSetting): string {
   // A production runtime configuration is authoritative, including empty values.
   // Never fall back to another environment's baked-in credentials or service URL.
   if (window.clubEventsConfig) return window.clubEventsConfig[name] ?? '';
-  return import.meta.env[name] ?? '';
+  return import.meta.env.DEV ? import.meta.env[name] ?? '' : '';
 }
 
 export function serviceUrl(name: PublicSetting, developmentPort: number): string {

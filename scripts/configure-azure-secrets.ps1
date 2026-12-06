@@ -46,12 +46,16 @@ function Test-Setting([string]$Name, [string]$Value) {
         $taskUri = $null
         if (-not [Uri]::TryCreate($Value, [UriKind]::Absolute, [ref]$taskUri)) { return $false }
         return $taskUri.Scheme -eq 'https' -and -not $taskUri.UserInfo -and -not $taskUri.Query -and -not $taskUri.Fragment `
-            -and ($Name -ne 'Parameters:client-origin' -or $taskUri.AbsolutePath -eq '/')
+            -and ($Name -ne 'Parameters:client-origin' -or ($taskUri.AbsolutePath -eq '/' -and $Value -eq $taskUri.GetLeftPart([UriPartial]::Authority)))
     }
     if ($Name -eq 'Parameters:supabase-publishable-key') { return $Value.StartsWith('sb_publishable_') }
     return $true
 }
 
+# Setup repairs previously stored origins too; check-only never mutates settings.
+if (-not $CheckOnly -and $taskSettings['Parameters:client-origin']) {
+    $taskSettings['Parameters:client-origin'] = $taskSettings['Parameters:client-origin'].TrimEnd('/')
+}
 $taskMissing = @($taskRequired | Where-Object { -not (Test-Setting $_ $taskSettings[$_]) })
 if ($CheckOnly) {
     # Names only. No connection strings, tokens, IDs, passwords or values logged.
@@ -64,6 +68,7 @@ foreach ($taskName in $taskMissing) {
     Write-Host "Configure $taskName (database connections require SSL Mode=VerifyFull)."
     $taskSecureValue = Read-Host 'Value (hidden)' -AsSecureString
     $taskValue = [System.Net.NetworkCredential]::new('', $taskSecureValue).Password
+    if ($taskName -eq 'Parameters:client-origin') { $taskValue = $taskValue.TrimEnd('/') }
     if (-not (Test-Setting $taskName $taskValue)) { throw "Invalid value for $taskName. No new settings saved." }
     $taskSettings[$taskName] = $taskValue
     $taskValue = $null
