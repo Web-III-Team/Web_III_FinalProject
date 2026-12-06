@@ -1,0 +1,15 @@
+{
+  "registry": "acaenvacruzvmrf7efctne",
+  "repositories": [
+    "attendance",
+    "client",
+    "clubs",
+    "events",
+    "feedback",
+    "profile",
+    "registration",
+    "venues"
+  ],
+  "repositoryCount": 8,
+  "deployedImageTag": "aspire-deploy-20261206203926"
+}

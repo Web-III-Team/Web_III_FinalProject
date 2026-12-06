@@ -1,0 +1,26 @@
+[
+  {
+    "service": "clubs",
+    "status": 200,
+    "healthy": true,
+    "verification": "HTTPS GET /health from deployed client container; validated platform TLS"
+  },
+  {
+    "service": "events",
+    "status": 200,
+    "healthy": true,
+    "verification": "HTTPS GET /health from deployed client container; validated platform TLS"
+  },
+  {
+    "service": "venues",
+    "status": 200,
+    "healthy": true,
+    "verification": "HTTPS GET /health from deployed client container; validated platform TLS"
+  },
+  {
+    "service": "feedback",
+    "status": 200,
+    "healthy": true,
+    "verification": "HTTPS GET /health from deployed client container; validated platform TLS"
+  }
+]
