@@ -14,3 +14,5 @@ Failed provisioning attempts are described in [the deployment runbook](../../../
 ## Runtime connectivity continuation
 
 See runtime-firewall-check.json for the exact-address set comparison when rollout completes, deployed-db-configuration-checks.json for seven safe configuration comparisons, and runtime-sql-checks.json for the three real container-to-database TLS/log-in checks. This supersedes the earlier pending-firewall-decision status above. Signed-in HTTP workflows, picture persistence and four other runtime SQL checks remain unexecuted; no human approval or browser journey is invented.
+
+Signed-in continuation: signed-in-profile-checks.json records actual hosted sign-in, private picture upload/read and persistence after reload. The requested single-account staff role is configured, but a fresh login and the full cross-service journey remain pending.
