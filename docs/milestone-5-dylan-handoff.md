@@ -1,6 +1,28 @@
 # Dylan — ready work and remaining handoff
 
-## Current status — December 5, 2026
+## Current handoff — December 6, 2026
+
+Dylan has handed the remaining deployed acceptance testing to his teammates. This section supersedes the earlier snapshots below without changing their historical results or inventing a completed review gate. All completed implementation and deployment evidence through PR #123 is pushed and merged into `feature/milestone-5-aspire-azure` (verified at `d9fa30a`). No additional feature implementation is currently planned; any defect found during the remaining tests needs a focused fix PR.
+
+**Live app:** [Club Events](https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/). The frontend and seven APIs are deployed to Standard consumption Container Apps. Four APIs remain internal. All 161 exact runtime firewall rules were verified, with no allow-all Azure/Internet rule and no workstation rule. Restricted database roles and VerifyFull TLS remain required. [Real deployment evidence](evidence/milestone-5/azure/README.md) and the [chronological runbook](milestone-5-azure-deploy.md) record the successful checks, failed attempts, fixes and limitations.
+
+Verified so far: public/internal host health, exact-origin CORS and untrusted-origin denial, missing-token rejection, seven deployed database configurations, actual SQL/TLS connections from Registration/Attendance/Profile, hosted sign-in, private picture upload/read and persistence after page reload. A fictional test image remains on the demo account. The single account Dylan identified was assigned staff at his explicit request; a fresh login is required before staff permissions can be verified. Dylan reported a possible sign-in limit; this was not independently diagnosed. Avoid repeated retries and retain provider limits.
+
+### Teammate acceptance testing
+
+| Check | Current status / what to record |
+|---|---|
+| Fresh staff sign-in and permissions | Pending. Sign in with the team's privately configured account, then verify Registration and Attendance permissions. Do not share credentials or reuse the pre-role-change token. |
+| Cross-service journey | Pending. Follow [the demo script](milestone-5-dylan-demo-script.md): create/prepare a published event, registration and attendance, including an edge case. Record actual IDs, source revision and results without tokens. |
+| Picture/security scenarios | Upload/read and page-reload persistence passed. Replacement, second-browser persistence, another-user denial, invalid-image/size handling and upload rate limiting remain pending on Azure. |
+| Other runtime SQL checks | Per-container SQL checks in Clubs/Events/Venues/Feedback remain unexecuted. Existing health probes do not verify database readiness. |
+| Evidence and final delivery | Capture actual screenshots, journey results and a fallback recording; confirm presentation coverage, rehearsal and required submission materials. Felipe's final README/architecture task remains under Jaden's plan. Confirm any required Azure DevOps submission with the instructor; GitHub use is not an instructor waiver. |
+
+Teammates should record each test as passed, failed or unexecuted and open a focused PR for any necessary correction. Keep #106 open until its acceptance evidence is satisfied; do not close it solely because deployment is running. The assignment is not fully verified or submitted at this handoff. Preserve the documented external-review findings and review-gate exception; no later approval becomes a pre-merge approval.
+
+Historical local validation: backend **864 passed / 0 failed / 0 skipped**; frontend **41 passed / 0 failed / 0 skipped**; configuration **12 passed** in each supported PowerShell version; generated deployment **66 passed / 0 failed**. These are previously recorded runs, not tests rerun for this documentation update or substitutes for the remaining cloud journeys. Student spending protection remains in place, but running resources can consume credit. Preserve evidence and follow the runbook's exact resource-group teardown after grading; no teardown was performed by this handoff.
+
+## Historical status — December 5, 2026
 
 This section supersedes the dated December 4 status below; earlier results and review history are retained.
 
