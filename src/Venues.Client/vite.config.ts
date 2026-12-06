@@ -1,9 +1,10 @@
-import { defineConfig } from 'vite';
+import { loadEnv } from 'vite';
+import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   plugins: [react()],
-  server: {
-    port: 5173,
-  },
-});
+  // 5173 standalone; the Aspire AppHost assigns its own port through PORT.
+  server: { port: Number(loadEnv(mode, process.cwd(), '').PORT || 5173), strictPort: true },
+  test: { environment: 'jsdom', include: ['tests/**/*.test.ts'] },
+}));

@@ -1,6 +1,8 @@
 import { getAccessToken } from './supabaseClient';
+import { serviceUrl } from '../config';
 
-const BASE_URL = import.meta.env.VITE_VENUES_API_URL as string;
+// Read at call time: production uses /runtime-config.js; standalone development defaults to Venues.Api's http port.
+const baseUrl = () => serviceUrl('VITE_VENUES_API_URL', 'http://localhost:5003');
 
 export interface Room {
   id: string;
@@ -37,13 +39,13 @@ async function authHeaders(): Promise<HeadersInit> {
 }
 
 export async function listRooms(): Promise<Room[]> {
-  const res = await fetch(`${BASE_URL}/rooms`, { headers: await authHeaders() });
+  const res = await fetch(`${baseUrl()}/rooms`, { headers: await authHeaders() });
   if (!res.ok) throw new Error(`Failed to load rooms: ${res.status}`);
   return res.json();
 }
 
 export async function createBooking(req: CreateBookingRequest): Promise<Booking> {
-  const res = await fetch(`${BASE_URL}/venue-bookings`, {
+  const res = await fetch(`${baseUrl()}/venue-bookings`, {
     method: 'POST',
     headers: await authHeaders(),
     body: JSON.stringify(req),
@@ -56,14 +58,14 @@ export async function createBooking(req: CreateBookingRequest): Promise<Booking>
 }
 
 export async function getBooking(id: string): Promise<Booking> {
-  const res = await fetch(`${BASE_URL}/venue-bookings/${id}`, { headers: await authHeaders() });
+  const res = await fetch(`${baseUrl()}/venue-bookings/${id}`, { headers: await authHeaders() });
   if (res.status === 404) throw new Error('Booking not found');
   if (!res.ok) throw new Error(`Failed to load booking: ${res.status}`);
   return res.json();
 }
 
 export async function cancelBooking(id: string): Promise<void> {
-  const res = await fetch(`${BASE_URL}/venue-bookings/${id}/cancel`, {
+  const res = await fetch(`${baseUrl()}/venue-bookings/${id}/cancel`, {
     method: 'POST',
     headers: await authHeaders(),
   });
