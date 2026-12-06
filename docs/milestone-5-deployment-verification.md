@@ -1,5 +1,15 @@
 # M5-04 deployment verification checkpoint
 
+## Current status — December 5, 2026
+
+Preparation PR #111 and dependency PRs #114/#115/#116 are now merged. The local AppHost exists at milestone tip `31b1b77`; earlier statements below about missing projects or open preparation PRs are historical. See [current ownership and remaining work](milestone-5-dylan-handoff.md#current-status--december-5-2026).
+
+**Dylan owns #106, and actual Azure deployment is still incomplete.** The AppHost currently provides local composition, not an Azure Container Apps deployment model. Add/review cloud hosting, production frontend API configuration, ingress/host/origin settings and cloud database initialization/TLS before running an actual deployment. Then collect real evidence and verify the protected journey. A deployment command or a healthy local dashboard cannot substitute for these checks.
+
+Dylan reports the team already has its presentation; this does not establish cloud verification or rehearsal. Latest local review: backend 848 passed / 0 failed / 16 PostgreSQL skipped; frontend 35 passed; builds passed. No Azure checks executed. Prior dated results and checkpoint history below are preserved.
+
+## Historical checkpoint — December 4
+
 2026-12-04. Owner Dylan; proposed reviewer Jaden. Issue #106. Base e52659e. Separate branch codex/m5-deployment-verification; no AppHost/service code changes and no cloud resource creation.
 
 Plan: add a repository-local tool manifest pinning Aspire.Cli 17.0.0; restore and verify its version/help. Add scripts/verify-azure-health.ps1 taking an operator-supplied deployment manifest with exact source SHA, client URL, and all seven APIs classified as external/internal. Validate the entire manifest before network access: only standard HTTPS Container Apps hostnames, no userinfo/query/fragment/local URL, no missing/duplicate resources, and no URL for internal services. Request external /health and /alive without credentials, disable redirects, validate minimal service/status JSON and return nonzero on failed probes. Explicitly mark internal checks unexecuted, not healthy. Record actual results only at an operator-requested output path, separate from examples.
