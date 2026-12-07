@@ -19,7 +19,10 @@ all four clients live:
    ```
 
    Repeat for the other two (or let `aspire deploy` prompt for them). No new secrets: the new clients reuse
-   `supabase-url` and `supabase-publishable-key`.
+   `supabase-url` and `supabase-publishable-key`. Each value must be an exact HTTPS origin with no trailing slash
+   or path. `pwsh -NoProfile -File scripts/configure-azure-secrets.ps1 -CheckOnly` now requires all three and reports
+   `ready: false` until they are set and valid; running the script without `-CheckOnly` prompts for any missing
+   one and strips a trailing slash.
 2. **One deploy is enough.** Container App URLs are `https://<resource-name>.<environment default domain>`, and the AppHost
    reuses the existing `acaenv-m5-standard` environment, whose domain is `orangerock-10e38b5d.canadacentral.azurecontainerapps.io`
    (the live `client` URL uses it). So the origins above are known before deploying. After `dotnet aspire deploy`,

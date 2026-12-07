@@ -39,7 +39,8 @@ test('production frontend serves runtime config, assets and app routes without e
     server = frontendServer(root, environment);
     await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
     const base = `http://127.0.0.1:${server.address().port}`;
-    for (const path of ["/","/rooms","/book","/bookings/0f8fad5b-d9cb-469f-a165-70867728950e"]) {
+    for (const path of ["/","/rooms","/book","/bookings/0f8fad5b-d9cb-469f-a165-70867728950e",
+      "/rooms/","/book/","/bookings/0f8fad5b-d9cb-469f-a165-70867728950e/"]) {
       const response = await fetch(base + path);
       assert.equal(response.status, 200, path);
       assert.equal(await response.text(), '<html>fictional test build</html>');
@@ -56,7 +57,7 @@ test('production frontend serves runtime config, assets and app routes without e
     assert.equal((await fetch(base + '/', { method: 'HEAD' })).status, 200);
     for (const method of ['POST', 'PUT', 'DELETE']) assert.equal((await fetch(base + '/', { method })).status, 405, method);
     for (const path of ['/server.mjs', '/.env', '/package.json', '/assets/%2e%2e%2fserver.mjs',
-      '/assets/%2e%2e%5cserver.mjs', '/assets/missing.js', ...["/bookings/not-an-id","/unknown"]]) {
+      '/assets/%2e%2e%5cserver.mjs', '/assets/missing.js', ...["/bookings/not-an-id","/unknown","/unknown/","/rooms//"]]) {
       assert.equal((await fetch(base + path)).status, 404, path);
     }
     assert.equal((await fetch(base + '/%ZZ')).status, 400);

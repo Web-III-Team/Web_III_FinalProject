@@ -6,9 +6,12 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 // The only values this client ever exposes to the browser. All are public.
 const keys = ['VITE_SUPABASE_URL', 'VITE_SUPABASE_ANON_KEY', 'VITE_VENUES_API_URL'];
 
-// Client-side routes that render the single-page app (BrowserRouter).
-const entryRoute = pathname =>
-  ['/', '/rooms', '/book'].includes(pathname) || /^\/bookings\/[0-9a-fA-F-]{36}$/.test(pathname);
+// Client-side routes that render the single-page app (BrowserRouter). One trailing
+// slash is accepted (/rooms/ works like /rooms); React Router matches both forms.
+const entryRoute = pathname => {
+  const route = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+  return ['/', '/rooms', '/book'].includes(route) || /^\/bookings\/[0-9a-fA-F-]{36}$/.test(route);
+};
 
 export function publicConfig(environment) {
   const config = Object.fromEntries(keys.map(key => [key, environment[key]?.trim() ?? '']));

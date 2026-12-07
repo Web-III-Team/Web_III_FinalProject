@@ -6,8 +6,12 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 // The only values this client ever exposes to the browser. All are public.
 const keys = ['VITE_SUPABASE_URL', 'VITE_SUPABASE_ANON_KEY', 'VITE_FEEDBACK_API_URL'];
 
-// Client-side routes that render the single-page app (BrowserRouter).
-const entryRoute = pathname => ['/', '/submit', '/summary'].includes(pathname);
+// Client-side routes that render the single-page app (BrowserRouter). One trailing
+// slash is accepted (/submit/ works like /submit); React Router matches both forms.
+const entryRoute = pathname => {
+  const route = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+  return ['/', '/submit', '/summary'].includes(route);
+};
 
 export function publicConfig(environment) {
   const config = Object.fromEntries(keys.map(key => [key, environment[key]?.trim() ?? '']));
