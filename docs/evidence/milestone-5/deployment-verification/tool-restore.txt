@@ -1,0 +1,6 @@
+Tool 'dotnet-ef' (version '10.0.11') was restored. Available commands: dotnet-ef
+Tool 'aspire.cli' (version '17.0.0') was restored. Available commands: aspire
+
+A newer version of tool 'dotnet-ef' is available (version '11.0.0'). Consider updating your manifest file.
+
+Restore was successful.

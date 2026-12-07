@@ -1,6 +1,7 @@
 using System.Net;
 using System.Net.Http.Headers;
 using System.Text.Json;
+using ClubEvents.Contracts.Attendance;
 
 namespace Feedback.Api.Integration;
 
@@ -70,8 +71,8 @@ public sealed class HttpAttendanceVerifier(
                     return AttendanceCheck.Unavailable;
             }
 
-            AttendancePayload? body;
-            try { body = await response.Content.ReadFromJsonAsync<AttendancePayload>(Json, ct); }
+            AttendanceRecordContract? body;
+            try { body = await response.Content.ReadFromJsonAsync<AttendanceRecordContract>(Json, ct); }
             catch (JsonException) { return AttendanceCheck.Unavailable; }
 
             if (body is not { Id: { } id, EventId: { } bodyEvent, StudentId: { } bodyStudent } || id != attendanceId)
@@ -97,13 +98,11 @@ public sealed class HttpAttendanceVerifier(
             !string.IsNullOrEmpty(candidate.Fragment)) return false;
         var localHttp = (environment.IsDevelopment() || environment.IsEnvironment("Testing"))
             && candidate.Scheme == Uri.UriSchemeHttp && candidate.IsLoopback;
-        if (candidate.Scheme != Uri.UriSchemeHttps && !localHttp) return false;
+        if (candidate.Scheme != Uri.UriSchemeHttps && !localHttp &&
+            !environment.IsLocalAspireEndpoint(candidate, "attendance")) return false;
         baseUrl = new Uri(candidate.AbsoluteUri.TrimEnd('/') + "/");
         return true;
     }
-
-    // Mirrors Attendance.Api.Contracts.AttendanceResponse; nullable so missing fields are detected.
-    private sealed record AttendancePayload(Guid? Id, Guid? EventId, Guid? RegistrationId, Guid? StudentId, DateTimeOffset? CheckedInAt);
 }
 
 /// <summary>

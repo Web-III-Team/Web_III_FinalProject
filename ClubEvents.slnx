@@ -1,8 +1,11 @@
 <Solution>
   <Folder Name="/src/">
+    <Project Path="src/AppHost/AppHost.csproj" />
+    <Project Path="src/ServiceDefaults/ServiceDefaults.csproj" />
     <Project Path="src/Attendance.Api/Attendance.Api.csproj" />
     <Project Path="src/Attendance.Data/Attendance.Data.csproj" />
     <Project Path="src/Attendance.Domain/Attendance.Domain.csproj" />
+    <Project Path="src/Contracts/Contracts.csproj" />
     <Project Path="src/Clubs.Api/Clubs.Api.csproj" />
     <Project Path="src/Clubs.Data/Clubs.Data.csproj" />
     <Project Path="src/Clubs.Domain/Clubs.Domain.csproj" />
@@ -24,20 +27,26 @@
     <Project Path="src/Profile.Api/Profile.Api.csproj" />
   </Folder>
   <Folder Name="/tests/">
+    <Project Path="tests/ServiceDefaults.Tests/ServiceDefaults.Tests.csproj" />
     <Project Path="tests/Attendance.IntegrationTests/Attendance.IntegrationTests.csproj" />
     <Project Path="tests/Attendance.UnitTests/Attendance.UnitTests.csproj" />
     <Project Path="tests/Clubs.IntegrationTests/Clubs.IntegrationTests.csproj" />
+    <Project Path="tests/Contracts.Tests/Contracts.Tests.csproj" />
     <Project Path="tests/Clubs.UnitTests/Clubs.UnitTests.csproj" />
     <Project Path="tests/Events.IntegrationTests/Events.IntegrationTests.csproj" />
     <Project Path="tests/Events.UnitTests/Events.UnitTests.csproj" />
     <Project Path="tests/Feedback.Api.Tests/Feedback.Api.Tests.csproj" />
     <Project Path="tests/Feedback.ContractTests/Feedback.ContractTests.csproj" />
     <Project Path="tests/Feedback.UnitTests/Feedback.UnitTests.csproj" />
+    <Project Path="tests/Configuration.Tests/Configuration.Tests.csproj" />
     <Project Path="tests/Registration.IntegrationTests/Registration.IntegrationTests.csproj" />
     <Project Path="tests/Registration.UnitTests/Registration.UnitTests.csproj" />
     <Project Path="tests/Venues.UnitTests/Venues.UnitTests.csproj" />
     <Project Path="tests/Profile.UnitTests/Profile.UnitTests.csproj" />
     <Project Path="tests/Profile.E2ETests/Profile.E2ETests.csproj" />
     <Project Path="tests/Profile.IntegrationTests/Profile.IntegrationTests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/AppHost.DatabaseSetup/AppHost.DatabaseSetup.csproj" />
   </Folder>
 </Solution>

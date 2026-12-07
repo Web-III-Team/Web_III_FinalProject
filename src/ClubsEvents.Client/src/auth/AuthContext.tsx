@@ -1,12 +1,14 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { createClient, type Session, type SupabaseClient } from '@supabase/supabase-js';
 import { isUuid, type Actor, type Role } from '../api/types';
+import { setting } from '../config';
 
 export interface AuthState {
   status: 'loading' | 'unconfigured' | 'signed-out' | 'signed-in' | 'error';
   user: Actor | null;
   error: string | null;
   signIn(provider: 'google' | 'azure'): Promise<void>;
+  signInWithPassword(email: string, password: string): Promise<void>;
   signOut(): Promise<void>;
   getAccessToken(): Promise<string | null>;
 }
@@ -15,8 +17,8 @@ let client: SupabaseClient | null | undefined;
 
 export function getAuthClient(): SupabaseClient | null {
   if (client !== undefined) return client;
-  const url = import.meta.env.VITE_SUPABASE_URL?.trim();
-  const key = import.meta.env.VITE_SUPABASE_ANON_KEY?.trim();
+  const url = setting('VITE_SUPABASE_URL');
+  const key = setting('VITE_SUPABASE_ANON_KEY');
   if (!url || !key) return client = null;
   try {
     const parsed = new URL(url);
@@ -78,6 +80,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       if (loginError) throw loginError;
     } catch { setError('Sign-in could not be started. Please try again.'); }
   }, [authClient]);
+  const signInWithPassword = useCallback(async (email: string, password: string) => {
+    if (!authClient) return;
+    setError(null);
+    try {
+      const { error: loginError } = await authClient.auth.signInWithPassword({ email: email.trim(), password });
+      if (loginError) throw loginError;
+      // The auth state listener verifies the new session and resolves the user's role.
+    } catch {
+      setError('Could not sign in. Check your email and password and try again.');
+    }
+  }, [authClient]);
   const signOut = useCallback(async () => {
     if (!authClient) return;
     try {
@@ -95,7 +108,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return data.session.access_token;
   }, [authClient]);
 
-  return <AuthContext.Provider value={{ status, user, error, signIn, signOut, getAccessToken }}>{children}</AuthContext.Provider>;
+  return <AuthContext.Provider value={{ status, user, error, signIn, signInWithPassword, signOut, getAccessToken }}>{children}</AuthContext.Provider>;
 }
 
 export function useAuth(): AuthState {

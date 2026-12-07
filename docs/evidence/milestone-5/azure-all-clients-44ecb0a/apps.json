@@ -1,0 +1,156 @@
+[
+  {
+    "name": "client",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "client--0000002",
+    "readyRevision": "client--0000002",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/client:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  },
+  {
+    "name": "clubs-client",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "clubs-client--nrn4n10",
+    "readyRevision": "clubs-client--nrn4n10",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://clubs-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/clubs-client:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  },
+  {
+    "name": "venues-client",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "venues-client--fhzs179",
+    "readyRevision": "venues-client--fhzs179",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/venues-client:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  },
+  {
+    "name": "feedback-client",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "feedback-client--6z2negv",
+    "readyRevision": "feedback-client--6z2negv",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/feedback-client:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  },
+  {
+    "name": "clubs",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "clubs--0000002",
+    "readyRevision": "clubs--0000002",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://clubs.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/clubs:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  },
+  {
+    "name": "events",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "events--0000002",
+    "readyRevision": "events--0000002",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://events.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/events:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  },
+  {
+    "name": "registration",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "registration--0000002",
+    "readyRevision": "registration--0000002",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://registration.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/registration:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  },
+  {
+    "name": "attendance",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "attendance--0000002",
+    "readyRevision": "attendance--0000002",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://attendance.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/attendance:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  },
+  {
+    "name": "venues",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "venues--0000002",
+    "readyRevision": "venues--0000002",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://venues.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/venues:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  },
+  {
+    "name": "feedback",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "feedback--0000002",
+    "readyRevision": "feedback--0000002",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://feedback.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/feedback:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  },
+  {
+    "name": "profile",
+    "state": "Succeeded",
+    "runningStatus": "Running",
+    "latestRevision": "profile--0000002",
+    "readyRevision": "profile--0000002",
+    "external": true,
+    "allowInsecure": false,
+    "url": "https://profile.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "images": [
+      "acaenvacruzvmrf7efctne.azurecr.io/profile:aspire-deploy-20261207032249"
+    ],
+    "environmentIsStandard": true
+  }
+]

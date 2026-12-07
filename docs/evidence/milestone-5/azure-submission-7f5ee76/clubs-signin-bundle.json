@@ -1,0 +1,5 @@
+{
+  "emailPasswordFormInLiveBundle": true,
+  "reason": "Team reported rehearsal complete; no user credentials or auth-rate-limit changes in this redeployment",
+  "liveSignInRetried": false
+}

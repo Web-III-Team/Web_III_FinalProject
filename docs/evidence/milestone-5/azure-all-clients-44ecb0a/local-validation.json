@@ -1,0 +1,36 @@
+{
+  "audit": {
+    "reportedVulnerabilities": 0,
+    "clientsChecked": 4
+  },
+  "frontend": {
+    "failed": 0,
+    "main": 41,
+    "feedback": 7,
+    "clubs": 43,
+    "existingMainBundleWarning": true,
+    "venues": 7,
+    "skipped": 0,
+    "passed": 98,
+    "buildsPassed": 4
+  },
+  "limits": "Local validation; signed-in cloud business journeys remain unexecuted.",
+  "generatedDeployment": {
+    "passed": 100,
+    "failed": 0
+  },
+  "backend": {
+    "database": "isolated local PostgreSQL with VerifyFull",
+    "skipped": 0,
+    "failed": 0,
+    "passed": 886,
+    "buildErrors": 0,
+    "buildWarnings": 0
+  },
+  "sourceRevision": "44ecb0a18f762301ebc0285fc074e868a0fddb14",
+  "configuration": {
+    "failed": 0,
+    "powershell7Passed": 24,
+    "windowsPowershell51Passed": 24
+  }
+}

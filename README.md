@@ -1,6 +1,82 @@
 # John Abbott Club Events — Web III Final Project
 
-Six microservices for managing club events at John Abbott College.
+Seven services for managing club events at John Abbott College.
+
+**Milestone 5 submission:** [submission index](docs/milestone-5-submission.md) ·
+[architecture and service boundaries](docs/architecture.md) ·
+[test and CI results](docs/milestone-5-verification.md) ·
+[demo script](docs/milestone-5-demo-script.md). CI runs on every pull request
+([workflow](.github/workflows/ci.yml)).
+
+## Milestone 5 Quick Start
+
+Azure deployment work and remaining prerequisites: [deployment runbook](docs/milestone-5-azure-deploy.md). Local startup does not verify a deployed cloud application.
+
+The Aspire AppHost starts four React clients, seven APIs, and their local
+PostgreSQL databases. Use the standalone example to work on one service.
+
+### Run the full application with Aspire
+
+Use the .NET 10 SDK selected by `global.json`, Node.js 22.12+ with npm, and a
+running Linux container engine. From the repository root:
+
+```sh
+dotnet tool restore
+dotnet dev-certs https --trust
+dotnet tool run aspire -- run
+```
+
+Open the dashboard URL printed in the terminal. The `database-setup` resource
+applies the local schemas before the APIs start. The database volumes preserve
+data across restarts. The four React clients are at:
+
+| Client | Owner | Local URL |
+|---|---|---|
+| Registration & attendance (`client`) | Dylan | `http://localhost:5175` |
+| Venue booking (`venues-client`) | Jaden | `http://localhost:5176` |
+| Event feedback (`feedback-client`) | Jaden | `http://localhost:5178` |
+| Clubs & events (`clubs-client`) | Felipe | `http://localhost:5179` |
+
+For sign-in and private Profile uploads, set the AppHost parameters in
+[Configuration and secrets](docs/configuration.md#whole-system-aspire-run).
+Without those parameters you can still start the stack and check the
+dashboard and service health.
+
+### Run a standalone API
+
+From the repository root, start the Clubs API with its local HTTP profile.
+
+```sh
+dotnet run --project src/Clubs.Api --launch-profile http
+```
+
+Open [the Clubs health endpoint](http://localhost:5101/health) to check that
+the API is running. Database-backed operations require additional
+configuration. See [the Clubs and Events setup guide](docs/clubs-events-setup.md).
+
+### Azure deployment
+
+All four frontends and seven APIs were deployed to Azure Container Apps on
+December 7, 2026, from source `7f5ee76`. Images are in Azure Container Registry.
+
+| Frontend | Deployed URL |
+|---|---|
+| Registration, Attendance & Profile | [Open](https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/) |
+| Clubs & Events | [Open](https://clubs-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/) |
+| Venues | [Open](https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/) |
+| Feedback | [Open](https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/) |
+
+See [actual deployment evidence](docs/evidence/milestone-5/azure-submission-7f5ee76/README.md)
+for the source revision, image/resource inventory and passed public checks.
+All seven APIs now have public HTTPS ingress for their clients; protected
+operations retain token/role/ownership checks, and Feedback summary is public
+by contract. Team-run signed-in acceptance checks remain outstanding in
+[M5-04](https://github.com/Web-III-Team/Web_III_FinalProject/issues/106).
+Deployment does not mean the milestone has been fully tested or submitted.
+
+After the demo and grading, use `aspire destroy` from the AppHost directory
+or delete the dedicated Azure resource group, subject to the instructor's
+retention requirements.
 
 Milestone 3 branch integration and validation are recorded in
 [the integration report](docs/milestone-3-integration.md). The original issue #1
@@ -34,7 +110,7 @@ Felipe's [Club Registry and Event Planning foundation](docs/clubs-events-setup.m
 
 ---
 
-## Quick Start — Development (In-Memory, No Database Needed)
+## Milestone 3 Quick Start — Standalone Development
 
 Both of Jaden's services ship with an in-memory repository mode that requires no database connection.
 
@@ -159,6 +235,9 @@ See `database/venues/README.md` and `database/feedback/README.md` for full setup
 
 ## Architecture
 
+See [the Milestone 5 architecture draft](docs/architecture.md) for service and
+database ownership, Aspire composition, and the planned Azure deployment.
+
 See [`docs/architecture-reflection.md`](docs/architecture-reflection.md) for a detailed write-up covering:
 
 - Layered architecture decisions (Domain → Data → Api → Client)
@@ -170,12 +249,24 @@ See [`docs/architecture-reflection.md`](docs/architecture-reflection.md) for a d
 
 ## Solution Structure
 
+Milestone 5 adds three projects under `src/`:
+
+| Project | Purpose |
+|---|---|
+| `AppHost/` | Composes the seven APIs, their PostgreSQL resources, and the four React clients for local development and Azure deployment. |
+| `ServiceDefaults/` | Shares health endpoints, telemetry, service discovery, and HTTP resilience settings across the APIs. |
+| `Contracts/` | Holds shared DTOs and contracts that cross service boundaries. |
+
+The existing solution includes:
+
 ```
 ClubEvents.slnx
 ├── src/
 │   ├── Attendance.Api/       # Dylan — Attendance API
 │   ├── Attendance.Data/
 │   ├── Attendance.Domain/
+│   ├── ClubEvents.Client/    # Dylan — React client, Aspire `client` (5175)
+│   ├── ClubsEvents.Client/   # Felipe — React client, Aspire `clubs-client` (5179)
 │   ├── Clubs.Api/            # Felipe — Club Registry API (port 5101)
 │   ├── Clubs.Data/
 │   ├── Clubs.Domain/
@@ -185,14 +276,17 @@ ClubEvents.slnx
 │   ├── Feedback.Domain/      # Jaden — Event Feedback
 │   ├── Feedback.Data/
 │   ├── Feedback.Api/         # Minimal API (port 5106)
-│   ├── Feedback.Client/      # React client (port 5174)
+│   ├── Feedback.Client/      # Jaden — React client, Aspire `feedback-client` (5178; standalone 5174)
+│   ├── Profile.Api/          # Jaden — Profile API (Dylan: profile client page, cross-device tests, #97 dimension cap)
+│   ├── Profile.Data/
+│   ├── Profile.Domain/
 │   ├── Registration.Api/     # Dylan — Registration API
 │   ├── Registration.Data/
 │   ├── Registration.Domain/
 │   ├── Venues.Domain/        # Jaden — Venue Booking
 │   ├── Venues.Data/
 │   ├── Venues.Api/           # Minimal API (port 5103)
-│   └── Venues.Client/        # React client (port 5173)
+│   └── Venues.Client/        # Jaden — React client, Aspire `venues-client` (5176; standalone 5173)
 ├── tests/
 │   ├── Attendance.IntegrationTests/
 │   ├── Attendance.UnitTests/

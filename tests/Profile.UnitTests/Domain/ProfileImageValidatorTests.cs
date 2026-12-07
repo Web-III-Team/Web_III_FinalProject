@@ -165,4 +165,30 @@ public sealed class ProfileImageValidatorTests
         var big = new byte[ProfileImageRules.MaxBytes + 1];
         Assert.Throws<ImageTooLargeException>(() => ProfileImageValidator.Validate("image/gif", big));
     }
+
+    [Theory]
+    [InlineData("image/png")]
+    [InlineData("image/jpeg")]
+    public void Validate_ExactlyMaximumDimensions_AcceptsBothFormats(string contentType)
+    {
+        var limit = ProfileImageRules.MaxDimension;
+        var bytes = contentType == "image/png" ? TestImages.Png(limit, limit) : TestImages.Jpeg(limit, limit);
+        var image = ProfileImageValidator.Validate(contentType, bytes);
+        Assert.Equal(limit, image.Width);
+        Assert.Equal(limit, image.Height);
+    }
+
+    [Theory]
+    [InlineData("image/png", true)]
+    [InlineData("image/png", false)]
+    [InlineData("image/jpeg", true)]
+    [InlineData("image/jpeg", false)]
+    public void Validate_OneDimensionOverMaximum_RejectsBothFormats(string contentType, bool overWidth)
+    {
+        var width = overWidth ? ProfileImageRules.MaxDimension + 1 : 1;
+        var height = overWidth ? 1 : ProfileImageRules.MaxDimension + 1;
+        var bytes = contentType == "image/png" ? TestImages.Png(width, height) : TestImages.Jpeg(width, height);
+        Assert.True(bytes.Length < ProfileImageRules.MaxBytes);
+        Assert.Throws<InvalidImageException>(() => ProfileImageValidator.Validate(contentType, bytes));
+    }
 }

@@ -1,0 +1,36 @@
+{
+  "runUrl": "https://github.com/Web-III-Team/Web_III_FinalProject/actions/runs/47757610147",
+  "sourceRevision": "7f5ee7689d3f23ac1586ee1f34cad278d5ad7159",
+  "jobs": [
+    {
+      "name": ".NET build and test",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Web-III-Team/Web_III_FinalProject/actions/runs/47757610147/job/146424439952"
+    },
+    {
+      "name": "Client Feedback.Client",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Web-III-Team/Web_III_FinalProject/actions/runs/47757610147/job/146424440192"
+    },
+    {
+      "name": "Client ClubsEvents.Client",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Web-III-Team/Web_III_FinalProject/actions/runs/47757610147/job/146424440297"
+    },
+    {
+      "name": "Client ClubEvents.Client",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Web-III-Team/Web_III_FinalProject/actions/runs/47757610147/job/146424440340"
+    },
+    {
+      "name": "Client Venues.Client",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Web-III-Team/Web_III_FinalProject/actions/runs/47757610147/job/146424440380"
+    }
+  ]
+}

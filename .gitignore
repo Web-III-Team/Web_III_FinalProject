@@ -3,6 +3,7 @@
 **/obj/
 **/TestResults/
 coverage/
+.artifacts/
 **/node_modules/
 **/dist/
 
@@ -20,6 +21,7 @@ coverage/
 .env.*
 !.env.example
 **/appsettings.Local.json
+**/appsettings.*.Local.json
 *.pfx
 *.p12
 *.key

@@ -1,0 +1,129 @@
+{
+  "scope": "offline mocked script tests, not deployment evidence",
+  "passed": 24,
+  "failed": 0,
+  "skipped": 0,
+  "liveChecksExecuted": 0,
+  "cases": [
+    {
+      "case": "all external probes pass and are counted",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "reject failure with failed evidence",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "reject redirect with failed evidence",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "reject transport with failed evidence",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "reject bad-json with failed evidence",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "reject wrong-service with failed evidence",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "reject unhealthy with failed evidence",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "internal services are unexecuted, never counted healthy",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "unsafe or unsupported URL rejected before network",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "unsafe or unsupported URL rejected before network",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "unsafe or unsupported URL rejected before network",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "unsafe or unsupported URL rejected before network",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "unsafe or unsupported URL rejected before network",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "unsafe or unsupported URL rejected before network",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "unsafe or unsupported URL rejected before network",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "unsafe or unsupported URL rejected before network",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "existing evidence is not overwritten",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "example file cannot become real deployment evidence",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "missing service is rejected",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "duplicate service is rejected",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "unknown service is rejected",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "missing deployment SHA is rejected",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "internal resource with public URL is rejected",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    },
+    {
+      "case": "unknown ingress is rejected",
+      "result": "passed",
+      "network": "mocked, no live calls"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "registration",
+    "status": 200,
+    "exactOriginAllowed": true,
+    "originHeader": "https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io"
+  },
+  {
+    "name": "attendance",
+    "status": 200,
+    "exactOriginAllowed": true,
+    "originHeader": "https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io"
+  },
+  {
+    "name": "profile",
+    "status": 200,
+    "exactOriginAllowed": true,
+    "originHeader": "https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io"
+  }
+]

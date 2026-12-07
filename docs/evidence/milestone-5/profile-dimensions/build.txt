@@ -1,0 +1,78 @@
+  Determining projects to restore...
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Events.Domain\Events.Domain.csproj (in 154 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Feedback.Domain\Feedback.Domain.csproj (in 185 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Registration.Domain\Registration.Domain.csproj (in 155 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Attendance.Domain\Attendance.Domain.csproj (in 2 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Attendance.Api\Attendance.Api.csproj (in 548 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Registration.UnitTests\Registration.UnitTests.csproj (in 550 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Attendance.UnitTests\Attendance.UnitTests.csproj (in 548 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Profile.UnitTests\Profile.UnitTests.csproj (in 276 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Registration.Api\Registration.Api.csproj (in 546 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Feedback.Demo\Feedback.Demo.csproj (in 458 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Clubs.UnitTests\Clubs.UnitTests.csproj (in 6 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Clubs.Domain\Clubs.Domain.csproj (in 3 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Clubs.IntegrationTests\Clubs.IntegrationTests.csproj (in 45 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Profile.E2ETests\Profile.E2ETests.csproj (in 29 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Events.UnitTests\Events.UnitTests.csproj (in 6 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Feedback.Api.Tests\Feedback.Api.Tests.csproj (in 649 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Registration.IntegrationTests\Registration.IntegrationTests.csproj (in 650 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Attendance.Data\Attendance.Data.csproj (in 696 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Events.Data\Events.Data.csproj (in 499 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Registration.Data\Registration.Data.csproj (in 694 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Venues.Domain\Venues.Domain.csproj (in 2 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Clubs.Api\Clubs.Api.csproj (in 495 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Venues.Api\Venues.Api.csproj (in 43 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Feedback.Api\Feedback.Api.csproj (in 111 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Venues.Data\Venues.Data.csproj (in 5 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Events.IntegrationTests\Events.IntegrationTests.csproj (in 24 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Clubs.Data\Clubs.Data.csproj (in 115 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Events.Api\Events.Api.csproj (in 699 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Feedback.Data\Feedback.Data.csproj (in 576 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Attendance.IntegrationTests\Attendance.IntegrationTests.csproj (in 650 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Feedback.ContractTests\Feedback.ContractTests.csproj (in 27 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Feedback.UnitTests\Feedback.UnitTests.csproj (in 782 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Venues.UnitTests\Venues.UnitTests.csproj (in 166 ms).
+  4 of 37 projects are up-to-date for restore.
+  Events.Domain -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Events.Domain\bin\Debug\net10.0\Events.Domain.dll
+  Profile.Domain -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Profile.Domain\bin\Debug\net10.0\Profile.Domain.dll
+  Feedback.Domain -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Feedback.Domain\bin\Debug\net10.0\Feedback.Domain.dll
+  Registration.Domain -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Registration.Domain\bin\Debug\net10.0\Registration.Domain.dll
+  Feedback.Demo -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Feedback.Demo\bin\Debug\net10.0\Feedback.Demo.dll
+  Venues.Domain -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Venues.Domain\bin\Debug\net10.0\Venues.Domain.dll
+  Events.Data -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Events.Data\bin\Debug\net10.0\Events.Data.dll
+  Events.UnitTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Events.UnitTests\bin\Debug\net10.0\Events.UnitTests.dll
+  Profile.Data -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Profile.Data\bin\Debug\net10.0\Profile.Data.dll
+  Feedback.Api.Tests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll
+  Venues.Data -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Venues.Data\bin\Debug\net10.0\Venues.Data.dll
+  Feedback.Data -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Feedback.Data\bin\Debug\net10.0\Feedback.Data.dll
+  Clubs.Domain -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Clubs.Domain\bin\Debug\net10.0\Clubs.Domain.dll
+  Attendance.Domain -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Attendance.Domain\bin\Debug\net10.0\Attendance.Domain.dll
+  Profile.Api -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Profile.Api\bin\Debug\net10.0\Profile.Api.dll
+  Attendance.UnitTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll
+  Registration.UnitTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Registration.UnitTests\bin\Debug\net10.0\Registration.UnitTests.dll
+  Attendance.Data -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Attendance.Data\bin\Debug\net10.0\Attendance.Data.dll
+  Clubs.Data -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Clubs.Data\bin\Debug\net10.0\Clubs.Data.dll
+  Profile.UnitTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Profile.UnitTests\bin\Debug\net10.0\Profile.UnitTests.dll
+  Profile.IntegrationTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Profile.IntegrationTests\bin\Debug\net10.0\Profile.IntegrationTests.dll
+  Events.Api -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Events.Api\bin\Debug\net10.0\Events.Api.dll
+  Venues.Api -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Venues.Api\bin\Debug\net10.0\Venues.Api.dll
+  Feedback.Api -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Feedback.Api\bin\Debug\net10.0\Feedback.Api.dll
+  Registration.Data -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Registration.Data\bin\Debug\net10.0\Registration.Data.dll
+  Profile.E2ETests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll
+  Clubs.Api -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Clubs.Api\bin\Debug\net10.0\Clubs.Api.dll
+  Clubs.UnitTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll
+  Registration.Api -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Registration.Api\bin\Debug\net10.0\Registration.Api.dll
+  Feedback.UnitTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll
+  Clubs.IntegrationTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Clubs.IntegrationTests\bin\Debug\net10.0\Clubs.IntegrationTests.dll
+  Attendance.Api -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Attendance.Api\bin\Debug\net10.0\Attendance.Api.dll
+  Venues.UnitTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Venues.UnitTests\bin\Debug\net10.0\Venues.UnitTests.dll
+  Feedback.ContractTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll
+  Attendance.IntegrationTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll
+  Registration.IntegrationTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll
+  Events.IntegrationTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Events.IntegrationTests\bin\Debug\net10.0\Events.IntegrationTests.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:20.09

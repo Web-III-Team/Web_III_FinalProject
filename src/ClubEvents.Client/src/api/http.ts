@@ -1,10 +1,11 @@
+import { serviceUrl } from '../config';
 export type ServiceName = 'Registration' | 'Attendance';
 export type HealthResponse = { service: ServiceName; status: 'ok' };
 export type AccessResponse = { subject: string; permissions: string[] };
 
 const urls: Record<ServiceName, string> = {
-  Registration: import.meta.env.VITE_REGISTRATION_API_URL || 'http://localhost:5104',
-  Attendance: import.meta.env.VITE_ATTENDANCE_API_URL || 'http://localhost:5105',
+  Registration: serviceUrl('VITE_REGISTRATION_API_URL', 5104),
+  Attendance: serviceUrl('VITE_ATTENDANCE_API_URL', 5105),
 };
 
 export async function getHealth(service: ServiceName, signal: AbortSignal): Promise<HealthResponse> {

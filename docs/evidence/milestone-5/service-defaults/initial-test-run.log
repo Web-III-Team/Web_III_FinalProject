@@ -1,0 +1,146 @@
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Attendance.IntegrationTests\bin\Debug\net10.0\Attendance.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Clubs.UnitTests\bin\Debug\net10.0\Clubs.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Events.UnitTests\bin\Debug\net10.0\Events.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Events.IntegrationTests\bin\Debug\net10.0\Events.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.Api.Tests\bin\Debug\net10.0\Feedback.Api.Tests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.ContractTests\bin\Debug\net10.0\Feedback.ContractTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Clubs.IntegrationTests\bin\Debug\net10.0\Clubs.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.UnitTests\bin\Debug\net10.0\Profile.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Registration.UnitTests\bin\Debug\net10.0\Registration.UnitTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Registration.IntegrationTests\bin\Debug\net10.0\Registration.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.E2ETests\bin\Debug\net10.0\Profile.E2ETests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Profile.IntegrationTests\bin\Debug\net10.0\Profile.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\ServiceDefaults.Tests\bin\Debug\net10.0\ServiceDefaults.Tests.dll (.NETCoreApp,Version=v10.0)
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Venues.UnitTests\bin\Debug\net10.0\Venues.UnitTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.A total of 1 test files matched the specified pattern.
+
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+A total of 1 test files matched the specified pattern.
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090822.trx
+
+Passed!  - Failed:     0, Passed:    50, Skipped:     0, Total:    50, Duration: 610 ms - Profile.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090826.trx
+
+Passed!  - Failed:     0, Passed:    19, Skipped:     0, Total:    19, Duration: 587 ms - Clubs.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090827.trx
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 1 s - Attendance.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090828.trx
+
+Passed!  - Failed:     0, Passed:    20, Skipped:     0, Total:    20, Duration: 1 s - Events.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090829.trx
+
+Passed!  - Failed:     0, Passed:     2, Skipped:     0, Total:     2, Duration: 1 s - Registration.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090832.trx
+
+Passed!  - Failed:     0, Passed:     6, Skipped:     0, Total:     6, Duration: 5 s - Profile.E2ETests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090833.trx
+
+Passed!  - Failed:     0, Passed:    71, Skipped:     0, Total:    71, Duration: 11 s - Registration.IntegrationTests.dll (net10.0)
+[xUnit.net 00:00:14.17]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys [SKIP]
+[xUnit.net 00:00:14.17]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection [SKIP]
+[xUnit.net 00:00:14.17]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields [SKIP]
+[xUnit.net 00:00:14.17]     Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields [SKIP]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.SchemaSetup_IsRepeatableAndProvidesEventIndexWithoutForeignKeys [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Reader_HasReadOnlyPrivilegesAndValidatedTlsConnection [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Repository_ReadsOnlyRequestedEventAndMapsPersistedFields [1 ms]
+  Skipped Feedback.Api.Tests.PostgresFeedbackRepositoryTests.Schema_EnforcesRatingCommentUniquenessAndRequiredFields [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090834.trx
+
+Passed!  - Failed:     0, Passed:    36, Skipped:     4, Total:    40, Duration: 5 s - Feedback.Api.Tests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090835.trx
+
+Passed!  - Failed:     0, Passed:     5, Skipped:     0, Total:     5, Duration: 7 s - ServiceDefaults.Tests.dll (net10.0)
+[xUnit.net 00:00:15.96]     Events.IntegrationTests.FoundationTests.Health_Post_ReturnsMethodNotAllowed [FAIL]
+  Failed Events.IntegrationTests.FoundationTests.Health_Post_ReturnsMethodNotAllowed [31 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: MethodNotAllowed
+Actual:   OK
+  Stack Trace:
+     at Events.IntegrationTests.FoundationTests.Health_Post_ReturnsMethodNotAllowed() in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Events.IntegrationTests\FoundationTests.cs:line 35
+--- End of stack trace from previous location ---
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090836.trx
+
+Passed!  - Failed:     0, Passed:    74, Skipped:     0, Total:    74, Duration: 5 s - Venues.UnitTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090837.trx
+
+Passed!  - Failed:     0, Passed:    75, Skipped:     0, Total:    75, Duration: 9 s - Attendance.IntegrationTests.dll (net10.0)
+[xUnit.net 00:00:14.47]     Clubs.IntegrationTests.FoundationTests.Health_Post_ReturnsMethodNotAllowed [FAIL]
+[xUnit.net 00:00:17.36]     Events.IntegrationTests.SecurityTests.OpenApi_Development_DocumentsProtectedAccessAndPublicHealth [FAIL]
+[xUnit.net 00:00:14.76]     Clubs.IntegrationTests.SecurityTests.OpenApi_Development_DocumentsProtectedAccessAndPublicHealth [FAIL]
+  Failed Events.IntegrationTests.SecurityTests.OpenApi_Development_DocumentsProtectedAccessAndPublicHealth [380 ms]
+  Error Message:
+   System.Collections.Generic.KeyNotFoundException : The given key was not present in the dictionary.
+  Stack Trace:
+     at System.Text.Json.JsonElement.GetProperty(String propertyName)
+   at Events.IntegrationTests.SecurityTests.OpenApi_Development_DocumentsProtectedAccessAndPublicHealth() in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Events.IntegrationTests\SecurityTests.cs:line 205
+--- End of stack trace from previous location ---
+[xUnit.net 00:00:14.84]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_ConcurrentCanonicalDuplicates_OnlyOneInsertSucceeds [SKIP]
+[xUnit.net 00:00:14.84]     Clubs.IntegrationTests.PostgresClubRepositoryTests.StatusAndEligibility_FreshContext_PreserveInactiveMembershipAndIdempotence [SKIP]
+  Failed Clubs.IntegrationTests.FoundationTests.Health_Post_ReturnsMethodNotAllowed [12 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: MethodNotAllowed
+Actual:   OK
+  Stack Trace:
+     at Clubs.IntegrationTests.FoundationTests.Health_Post_ReturnsMethodNotAllowed() in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Clubs.IntegrationTests\FoundationTests.cs:line 35
+--- End of stack trace from previous location ---
+  Failed Clubs.IntegrationTests.SecurityTests.OpenApi_Development_DocumentsProtectedAccessAndPublicHealth [298 ms]
+  Error Message:
+   System.Collections.Generic.KeyNotFoundException : The given key was not present in the dictionary.
+  Stack Trace:
+     at System.Text.Json.JsonElement.GetProperty(String propertyName)
+   at Clubs.IntegrationTests.SecurityTests.OpenApi_Development_DocumentsProtectedAccessAndPublicHealth() in C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Clubs.IntegrationTests\SecurityTests.cs:line 199
+--- End of stack trace from previous location ---
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_ConcurrentCanonicalDuplicates_OnlyOneInsertSucceeds [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.StatusAndEligibility_FreshContext_PreserveInactiveMembershipAndIdempotence [1 ms]
+[xUnit.net 00:00:14.85]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_DuplicatePrimaryKey_IsNotMisreportedAsDuplicateName [SKIP]
+[xUnit.net 00:00:14.85]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_MissingLocalClub_ReturnsClubNotFound [SKIP]
+[xUnit.net 00:00:14.85]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Migration_ReapplyAndFreshContext_ReloadsPersistedClub [SKIP]
+[xUnit.net 00:00:14.85]     Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_ConcurrentAssignments_OnlyOneSucceeds [SKIP]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090838.trx
+
+Passed!  - Failed:     0, Passed:    45, Skipped:     0, Total:    45, Duration: 6 s - Feedback.UnitTests.dll (net10.0)
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Repository_DuplicatePrimaryKey_IsNotMisreportedAsDuplicateName [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_MissingLocalClub_ReturnsClubNotFound [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Migration_ReapplyAndFreshContext_ReloadsPersistedClub [1 ms]
+  Skipped Clubs.IntegrationTests.PostgresClubRepositoryTests.Organizer_ConcurrentAssignments_OnlyOneSucceeds [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090839.trx
+
+Failed!  - Failed:     2, Passed:   108, Skipped:     6, Total:   116, Duration: 8 s - Clubs.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090840.trx
+
+Passed!  - Failed:     0, Passed:    38, Skipped:     0, Total:    38, Duration: 8 s - Feedback.ContractTests.dll (net10.0)
+[xUnit.net 00:00:18.39]     Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_ConcurrentExpectedVersion_OnlyOneWriteSucceeds [SKIP]
+[xUnit.net 00:00:18.40]     Events.IntegrationTests.PostgresEventRepositoryTests.Migrations_ReapplyAndFreshContext_ReloadsUtcDraft [SKIP]
+[xUnit.net 00:00:18.40]     Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_WrongOwnerOrPublishedState_DoesNotOverwrite [SKIP]
+[xUnit.net 00:00:18.40]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_PublicationAndCancellationRace_OnlyOneTransitionWins [SKIP]
+[xUnit.net 00:00:18.40]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_EditAndPublishRace_OnlyOneWriteWins [SKIP]
+[xUnit.net 00:00:18.40]     Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_GuardsRejectWrongOwnerAndStaleState_ValidCancellationPersists [SKIP]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_ConcurrentExpectedVersion_OnlyOneWriteSucceeds [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Migrations_ReapplyAndFreshContext_ReloadsUtcDraft [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.DraftUpdate_WrongOwnerOrPublishedState_DoesNotOverwrite [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_PublicationAndCancellationRace_OnlyOneTransitionWins [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_EditAndPublishRace_OnlyOneWriteWins [1 ms]
+  Skipped Events.IntegrationTests.PostgresEventRepositoryTests.Lifecycle_GuardsRejectWrongOwnerAndStaleState_ValidCancellationPersists [1 ms]
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090841.trx
+
+Failed!  - Failed:     2, Passed:   161, Skipped:     6, Total:   169, Duration: 7 s - Events.IntegrationTests.dll (net10.0)
+Results File: C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\docs\evidence\milestone-5\service-defaults\m5-defaults_net10.0_20261204090849.trx
+
+Passed!  - Failed:     0, Passed:    58, Skipped:     0, Total:    58, Duration: 6 s - Profile.IntegrationTests.dll (net10.0)

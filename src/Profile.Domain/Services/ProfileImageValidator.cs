@@ -29,6 +29,8 @@ public static class ProfileImageValidator
             ImageFormat.Jpeg => ReadJpeg(content),
             _ => throw new UnsupportedImageFormatException(),
         };
+        if (width > ProfileImageRules.MaxDimension || height > ProfileImageRules.MaxDimension)
+            throw new InvalidImageException($"image dimensions exceed {ProfileImageRules.MaxDimension} x {ProfileImageRules.MaxDimension} pixels");
         return new ValidatedImage(declared, width, height, content.Length);
     }
 

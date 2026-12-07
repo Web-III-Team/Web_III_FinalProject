@@ -1,0 +1,88 @@
+{
+  "capturedAtUtc": "2026-12-06T20:35:57.2454680Z",
+  "sourceRevision": "bb85eb1d0bae8500e8449e3d827d3dabdaff2050",
+  "passed": 7,
+  "failed": 0,
+  "skipped": 0,
+  "unexecuted": 4,
+  "limits": "Public HTTP host-probe smoke only. Not authentication, database readiness, private ingress isolation, image persistence, registry inventory or full deployed journey verification.",
+  "checks": [
+    {
+      "resource": "client",
+      "url": "https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "clubs",
+      "url": null,
+      "outcome": "unexecuted",
+      "status": null,
+      "error": "internal_ingress_requires_separate_operator_verification"
+    },
+    {
+      "resource": "events",
+      "url": null,
+      "outcome": "unexecuted",
+      "status": null,
+      "error": "internal_ingress_requires_separate_operator_verification"
+    },
+    {
+      "resource": "registration",
+      "url": "https://registration.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/health",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "registration",
+      "url": "https://registration.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/alive",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "attendance",
+      "url": "https://attendance.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/health",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "attendance",
+      "url": "https://attendance.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/alive",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "venues",
+      "url": null,
+      "outcome": "unexecuted",
+      "status": null,
+      "error": "internal_ingress_requires_separate_operator_verification"
+    },
+    {
+      "resource": "feedback",
+      "url": null,
+      "outcome": "unexecuted",
+      "status": null,
+      "error": "internal_ingress_requires_separate_operator_verification"
+    },
+    {
+      "resource": "profile",
+      "url": "https://profile.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/health",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "profile",
+      "url": "https://profile.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/alive",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    }
+  ]
+}

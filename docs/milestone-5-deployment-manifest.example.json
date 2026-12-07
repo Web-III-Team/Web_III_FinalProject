@@ -1,0 +1,14 @@
+{
+  "exampleOnly": true,
+  "sourceRevision": "REPLACE_WITH_ACTUAL_DEPLOYED_40_CHARACTER_SHA",
+  "clientUrl": "https://replace-client.azurecontainerapps.io",
+  "services": [
+    { "name": "clubs", "ingress": "internal" },
+    { "name": "events", "ingress": "internal" },
+    { "name": "registration", "ingress": "external", "baseUrl": "https://replace-registration.azurecontainerapps.io" },
+    { "name": "attendance", "ingress": "external", "baseUrl": "https://replace-attendance.azurecontainerapps.io" },
+    { "name": "venues", "ingress": "internal" },
+    { "name": "feedback", "ingress": "internal" },
+    { "name": "profile", "ingress": "external", "baseUrl": "https://replace-profile.azurecontainerapps.io" }
+  ]
+}

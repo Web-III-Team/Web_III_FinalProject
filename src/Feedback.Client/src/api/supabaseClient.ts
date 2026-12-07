@@ -1,7 +1,9 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
+import { setting } from '../config';
 
-const supabaseUrl = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.trim();
-const supabaseKey = (import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined)?.trim();
+const supabaseUrl = setting('VITE_SUPABASE_URL');
+const supabaseKey = setting('VITE_SUPABASE_ANON_KEY');
+const usableKey = supabaseKey && !supabaseKey.startsWith('sb_secret_');
 
 /**
  * The browser's Supabase client, or null when the public settings are missing. A missing setting shows a
@@ -9,7 +11,7 @@ const supabaseKey = (import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefine
  * here, never a service-role key.
  */
 export const supabase: SupabaseClient | null =
-  supabaseUrl && supabaseKey ? createClient(supabaseUrl, supabaseKey) : null;
+  supabaseUrl && usableKey ? createClient(supabaseUrl, supabaseKey) : null;
 
 /** Returns the current session's bearer token, or null if not signed in. */
 export async function getAccessToken(): Promise<string | null> {

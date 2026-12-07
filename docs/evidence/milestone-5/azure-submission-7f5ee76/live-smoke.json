@@ -1,0 +1,348 @@
+{
+  "skipped": 0,
+  "passed": 85,
+  "limits": "No signed-in business workflows, ownership, persistence or rate-limit journeys were executed in this smoke run.",
+  "checks": [
+    {
+      "check": "client ready revision",
+      "passed": true
+    },
+    {
+      "check": "client intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "clubs-client ready revision",
+      "passed": true
+    },
+    {
+      "check": "clubs-client intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "venues-client ready revision",
+      "passed": true
+    },
+    {
+      "check": "venues-client intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "feedback-client ready revision",
+      "passed": true
+    },
+    {
+      "check": "feedback-client intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "clubs ready revision",
+      "passed": true
+    },
+    {
+      "check": "clubs intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "events ready revision",
+      "passed": true
+    },
+    {
+      "check": "events intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "registration ready revision",
+      "passed": true
+    },
+    {
+      "check": "registration intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "attendance ready revision",
+      "passed": true
+    },
+    {
+      "check": "attendance intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "venues ready revision",
+      "passed": true
+    },
+    {
+      "check": "venues intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "feedback ready revision",
+      "passed": true
+    },
+    {
+      "check": "feedback intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "profile ready revision",
+      "passed": true
+    },
+    {
+      "check": "profile intended public HTTPS Standard ingress",
+      "passed": true
+    },
+    {
+      "check": "feedback-client root",
+      "passed": true
+    },
+    {
+      "check": "feedback-client built bundle reference",
+      "passed": true
+    },
+    {
+      "check": "feedback-client built bundle reachable",
+      "passed": true
+    },
+    {
+      "check": "feedback-client runtime config format",
+      "passed": true
+    },
+    {
+      "check": "feedback-client exact public config keys",
+      "passed": true
+    },
+    {
+      "check": "feedback-client publishable browser key",
+      "passed": true
+    },
+    {
+      "check": "feedback-client no server secret injection",
+      "passed": true
+    },
+    {
+      "check": "feedback-client private file unavailable",
+      "passed": true
+    },
+    {
+      "check": "client root",
+      "passed": true
+    },
+    {
+      "check": "client built bundle reference",
+      "passed": true
+    },
+    {
+      "check": "client built bundle reachable",
+      "passed": true
+    },
+    {
+      "check": "client runtime config format",
+      "passed": true
+    },
+    {
+      "check": "client exact public config keys",
+      "passed": true
+    },
+    {
+      "check": "client publishable browser key",
+      "passed": true
+    },
+    {
+      "check": "client no server secret injection",
+      "passed": true
+    },
+    {
+      "check": "client private file unavailable",
+      "passed": true
+    },
+    {
+      "check": "clubs-client root",
+      "passed": true
+    },
+    {
+      "check": "clubs-client built bundle reference",
+      "passed": true
+    },
+    {
+      "check": "clubs-client built bundle reachable",
+      "passed": true
+    },
+    {
+      "check": "clubs-client runtime config format",
+      "passed": true
+    },
+    {
+      "check": "clubs-client exact public config keys",
+      "passed": true
+    },
+    {
+      "check": "clubs-client publishable browser key",
+      "passed": true
+    },
+    {
+      "check": "clubs-client no server secret injection",
+      "passed": true
+    },
+    {
+      "check": "clubs-client private file unavailable",
+      "passed": true
+    },
+    {
+      "check": "venues-client root",
+      "passed": true
+    },
+    {
+      "check": "venues-client built bundle reference",
+      "passed": true
+    },
+    {
+      "check": "venues-client built bundle reachable",
+      "passed": true
+    },
+    {
+      "check": "venues-client runtime config format",
+      "passed": true
+    },
+    {
+      "check": "venues-client exact public config keys",
+      "passed": true
+    },
+    {
+      "check": "venues-client publishable browser key",
+      "passed": true
+    },
+    {
+      "check": "venues-client no server secret injection",
+      "passed": true
+    },
+    {
+      "check": "venues-client private file unavailable",
+      "passed": true
+    },
+    {
+      "check": "venues-client/rooms direct route",
+      "passed": true
+    },
+    {
+      "check": "venues-client/rooms/ direct route",
+      "passed": true
+    },
+    {
+      "check": "venues-client/book direct route",
+      "passed": true
+    },
+    {
+      "check": "venues-client/bookings/11111111-1111-4111-8111-111111111111/ direct route",
+      "passed": true
+    },
+    {
+      "check": "feedback-client/submit direct route",
+      "passed": true
+    },
+    {
+      "check": "feedback-client/submit/ direct route",
+      "passed": true
+    },
+    {
+      "check": "feedback-client/summary/ direct route",
+      "passed": true
+    },
+    {
+      "check": "clubs exact client CORS",
+      "passed": true
+    },
+    {
+      "check": "clubs untrusted origin denied",
+      "passed": true
+    },
+    {
+      "check": "clubs missing bearer token rejected",
+      "passed": true
+    },
+    {
+      "check": "venues exact client CORS",
+      "passed": true
+    },
+    {
+      "check": "venues untrusted origin denied",
+      "passed": true
+    },
+    {
+      "check": "venues missing bearer token rejected",
+      "passed": true
+    },
+    {
+      "check": "feedback exact client CORS",
+      "passed": true
+    },
+    {
+      "check": "feedback untrusted origin denied",
+      "passed": true
+    },
+    {
+      "check": "feedback missing bearer token rejected",
+      "passed": true
+    },
+    {
+      "check": "attendance exact client CORS",
+      "passed": true
+    },
+    {
+      "check": "attendance untrusted origin denied",
+      "passed": true
+    },
+    {
+      "check": "attendance missing bearer token rejected",
+      "passed": true
+    },
+    {
+      "check": "profile exact client CORS",
+      "passed": true
+    },
+    {
+      "check": "profile untrusted origin denied",
+      "passed": true
+    },
+    {
+      "check": "profile missing bearer token rejected",
+      "passed": true
+    },
+    {
+      "check": "registration exact client CORS",
+      "passed": true
+    },
+    {
+      "check": "registration untrusted origin denied",
+      "passed": true
+    },
+    {
+      "check": "registration missing bearer token rejected",
+      "passed": true
+    },
+    {
+      "check": "events exact client CORS",
+      "passed": true
+    },
+    {
+      "check": "events untrusted origin denied",
+      "passed": true
+    },
+    {
+      "check": "events missing bearer token rejected",
+      "passed": true
+    },
+    {
+      "check": "public Feedback empty summary contract and five rating counts",
+      "passed": true
+    },
+    {
+      "check": "public Feedback rejects not-a-uuid",
+      "passed": true
+    },
+    {
+      "check": "public Feedback rejects 00000000-0000-0000-0000-000000000000",
+      "passed": true
+    }
+  ],
+  "failed": 0
+}

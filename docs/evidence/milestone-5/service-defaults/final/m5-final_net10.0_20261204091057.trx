@@ -1,0 +1,916 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="744233cd-9a5c-454f-8d8a-7141acee2a71" name="dylan@MSI 2026-12-04 09:10:50" runUser="MSI\dylan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-04T09:10:50.0633352-05:00" queuing="2026-12-04T09:10:50.0633362-05:00" start="2026-12-04T09:10:44.8422741-05:00" finish="2026-12-04T09:10:56.3545099-05:00" />
+  <TestSettings name="default" id="cbd34e3c-2499-40a5-8694-f5639acde556">
+    <Deployment runDeploymentRoot="dylan_MSI_2026-12-04_09_10_50" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="0a98933f-6745-4654-bbb6-1ef98bef9d21" testId="217dbd8f-c41e-2dac-f56a-3012e8fe1d53" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_ExpiredToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/603df120-cfbf-4eea-8cc6-0bf7bfe58cb8&quot;)" computerName="MSI" duration="00:00:02.1437331" startTime="2026-12-04T09:10:52.0967601-05:00" endTime="2026-12-04T09:10:52.0967605-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0a98933f-6745-4654-bbb6-1ef98bef9d21" />
+    <UnitTestResult executionId="6a720cbd-09aa-46b8-b142-7449156139db" testId="eab05921-ca76-f1e5-5acc-d134340a8fe7" testName="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_ValidArgs_Creates" computerName="MSI" duration="00:00:00.0058691" startTime="2026-12-04T09:10:50.0368755-05:00" endTime="2026-12-04T09:10:50.0368756-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6a720cbd-09aa-46b8-b142-7449156139db" />
+    <UnitTestResult executionId="e09dfce1-a6e3-4fae-81a6-fc1e0cb81d33" testId="51eae416-2d99-10fb-b895-1e85f66ab920" testName="Feedback.UnitTests.Api.FeedbackAuthTests.SubmitFeedback_GarbageToken_Returns401" computerName="MSI" duration="00:00:00.5354061" startTime="2026-12-04T09:10:52.7578873-05:00" endTime="2026-12-04T09:10:52.7578881-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e09dfce1-a6e3-4fae-81a6-fc1e0cb81d33" />
+    <UnitTestResult executionId="b10e7e39-104e-4732-bea1-05cb704015b8" testId="ab47b738-4b7e-2eb6-d1a4-c32a15d8d817" testName="Feedback.UnitTests.Api.FeedbackAuthTests.SubmitFeedback_ValidToken_NoRoleClaim_Returns403" computerName="MSI" duration="00:00:01.7963610" startTime="2026-12-04T09:10:52.0247351-05:00" endTime="2026-12-04T09:10:52.0247356-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b10e7e39-104e-4732-bea1-05cb704015b8" />
+    <UnitTestResult executionId="57ecc68c-b3cb-4fca-8f00-cb0681601d83" testId="35b80572-6ef5-494f-5180-3e97b25278fd" testName="Feedback.UnitTests.Api.FeedbackAuthTests.GetFeedback_ValidToken_AuthenticatedRole_Returns404NotForbidden" computerName="MSI" duration="00:00:00.1839552" startTime="2026-12-04T09:10:54.9276704-05:00" endTime="2026-12-04T09:10:54.9276712-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="57ecc68c-b3cb-4fca-8f00-cb0681601d83" />
+    <UnitTestResult executionId="9ba9aca2-763d-4ab0-92d6-481e83528ff0" testId="ed318c0b-a384-c33f-550e-e735c5556bb5" testName="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_InvalidRating_Throws(rating: -1)" computerName="MSI" duration="00:00:00.0006506" startTime="2026-12-04T09:10:50.0192224-05:00" endTime="2026-12-04T09:10:50.0192225-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9ba9aca2-763d-4ab0-92d6-481e83528ff0" />
+    <UnitTestResult executionId="809e0e0a-be05-4261-8c1e-a70c8ca02cd9" testId="c1a7ddc5-ce48-249f-1553-206410e15378" testName="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests.GetAsync_ExistingId_ReturnsFeedback" computerName="MSI" duration="00:00:00.0091216" startTime="2026-12-04T09:10:50.0367511-05:00" endTime="2026-12-04T09:10:50.0367512-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="809e0e0a-be05-4261-8c1e-a70c8ca02cd9" />
+    <UnitTestResult executionId="18ebd8bb-ce0e-4ce4-bceb-c862e7e6131d" testId="01eda406-5494-7c6f-3494-21881dffcf40" testName="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_WhitespaceComment_NormalisedToNull" computerName="MSI" duration="00:00:00.0044828" startTime="2026-12-04T09:10:50.0156423-05:00" endTime="2026-12-04T09:10:50.0156425-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="18ebd8bb-ce0e-4ce4-bceb-c862e7e6131d" />
+    <UnitTestResult executionId="d9f79b13-ba01-46a9-ad21-069cdcf825be" testId="138764ca-3924-fa24-8844-c5e61390a1bf" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_WrongIssuerToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" computerName="MSI" duration="00:00:00.0335401" startTime="2026-12-04T09:10:55.6025767-05:00" endTime="2026-12-04T09:10:55.6025774-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d9f79b13-ba01-46a9-ad21-069cdcf825be" />
+    <UnitTestResult executionId="4454fbad-980a-4943-9045-be16022a64ef" testId="27595852-fdee-fe52-afc7-2c0786078444" testName="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_CommentOver1000Chars_Throws" computerName="MSI" duration="00:00:00.0020122" startTime="2026-12-04T09:10:50.0189742-05:00" endTime="2026-12-04T09:10:50.0189743-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4454fbad-980a-4943-9045-be16022a64ef" />
+    <UnitTestResult executionId="058b1937-6997-4471-b549-6f335fd8b997" testId="5bf4daec-0a0c-905e-637d-97e22986b066" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_UntrustedSigningKey_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/1eb1e6f0-3dc8-4540-aab1-77d3fb6a8de7&quot;)" computerName="MSI" duration="00:00:00.1351499" startTime="2026-12-04T09:10:56.0064936-05:00" endTime="2026-12-04T09:10:56.0064942-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="058b1937-6997-4471-b549-6f335fd8b997" />
+    <UnitTestResult executionId="11bd37db-1fa7-465e-819c-4bb418b453fd" testId="d4457435-cb7a-394d-65d7-e926651c8746" testName="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_EmptyEventId_Throws" computerName="MSI" duration="00:00:00.0004357" startTime="2026-12-04T09:10:50.0362285-05:00" endTime="2026-12-04T09:10:50.0362286-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="11bd37db-1fa7-465e-819c-4bb418b453fd" />
+    <UnitTestResult executionId="23e8a78e-65c9-418c-9830-447831967ab9" testId="9c0bad6d-45dd-78f8-5d2a-7ea8553d4867" testName="Feedback.UnitTests.Api.FeedbackEndpointTests.GetSummary_UnknownEvent_ReturnsEmptySummary" computerName="MSI" duration="00:00:01.3927909" startTime="2026-12-04T09:10:53.7541661-05:00" endTime="2026-12-04T09:10:53.7541668-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="23e8a78e-65c9-418c-9830-447831967ab9" />
+    <UnitTestResult executionId="290f9faa-c27b-45cc-8a87-a9cb08239b22" testId="b723defc-fa92-b7c0-bfae-941d732659ec" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_NoToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" computerName="MSI" duration="00:00:00.2220418" startTime="2026-12-04T09:10:54.7921977-05:00" endTime="2026-12-04T09:10:54.7921986-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="290f9faa-c27b-45cc-8a87-a9cb08239b22" />
+    <UnitTestResult executionId="dcbc11de-79ab-4f58-a362-67fe8447fca3" testId="248451db-f642-228b-f6d5-16227ae8f953" testName="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_InvalidRating_Throws(rating: 6)" computerName="MSI" duration="00:00:00.0004510" startTime="2026-12-04T09:10:50.0193158-05:00" endTime="2026-12-04T09:10:50.0193159-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dcbc11de-79ab-4f58-a362-67fe8447fca3" />
+    <UnitTestResult executionId="b397ce23-b236-497f-9cff-e3408043f916" testId="18991f08-8540-05cc-610d-3fd30cea2298" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.Summary_NoToken_StaysPublicUnderFallbackPolicy" computerName="MSI" duration="00:00:00.0202066" startTime="2026-12-04T09:10:55.8562226-05:00" endTime="2026-12-04T09:10:55.8562234-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b397ce23-b236-497f-9cff-e3408043f916" />
+    <UnitTestResult executionId="27c096d1-e191-48ef-933c-8ca0ee1f2a17" testId="db6f0358-3b4f-016d-669f-fa538540aaa6" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_ExpiredToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" computerName="MSI" duration="00:00:00.7339675" startTime="2026-12-04T09:10:53.1087136-05:00" endTime="2026-12-04T09:10:53.1087145-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="27c096d1-e191-48ef-933c-8ca0ee1f2a17" />
+    <UnitTestResult executionId="507c7a12-f756-45bd-bb99-b519f0322b59" testId="70d0cdef-50f2-1924-6f5a-9dcdf2ed699d" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_ValidToken_PassesAuthentication(method: &quot;GET&quot;, route: &quot;/feedback/850140e8-5811-499c-a053-ef108bd49738&quot;)" computerName="MSI" duration="00:00:00.3658934" startTime="2026-12-04T09:10:54.3520071-05:00" endTime="2026-12-04T09:10:54.3520081-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="507c7a12-f756-45bd-bb99-b519f0322b59" />
+    <UnitTestResult executionId="891c836b-0d1d-4963-9e78-f7a4c4d910f5" testId="99c003e4-d88b-1b55-6f91-5071487be19d" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.UnknownRoute_NoToken_Returns401FromFallbackPolicy" computerName="MSI" duration="00:00:00.0151148" startTime="2026-12-04T09:10:55.7103169-05:00" endTime="2026-12-04T09:10:55.7103171-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="891c836b-0d1d-4963-9e78-f7a4c4d910f5" />
+    <UnitTestResult executionId="d249996e-315c-44d6-965c-ca3510fea464" testId="55764d98-03c7-ae31-293f-fed180e7dd87" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_WrongAudienceToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/d3f4eb92-464e-4f12-b866-c1df2b414d2f&quot;)" computerName="MSI" duration="00:00:00.2056902" startTime="2026-12-04T09:10:55.2498047-05:00" endTime="2026-12-04T09:10:55.2498052-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d249996e-315c-44d6-965c-ca3510fea464" />
+    <UnitTestResult executionId="fc757341-af61-4fa5-8e38-bfa343b6cf98" testId="2d621c1a-f025-2124-1f79-d020bdfb79f7" testName="Feedback.UnitTests.Api.FeedbackAuthTests.GetFeedback_ValidToken_NoRoleClaim_Returns403" computerName="MSI" duration="00:00:00.4850694" startTime="2026-12-04T09:10:53.3679828-05:00" endTime="2026-12-04T09:10:53.3679837-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fc757341-af61-4fa5-8e38-bfa343b6cf98" />
+    <UnitTestResult executionId="376256bf-65b3-472b-8041-303e155a50b4" testId="f2de4a57-9b42-ffd0-3ae5-7d41b64de10a" testName="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests.TryAddAsync_DuplicateAttendanceId_ReturnsFalse" computerName="MSI" duration="00:00:00.0658254" startTime="2026-12-04T09:10:50.0099037-05:00" endTime="2026-12-04T09:10:50.0099766-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="376256bf-65b3-472b-8041-303e155a50b4" />
+    <UnitTestResult executionId="ff4d7683-127f-4b35-8bd2-69f6ea0d5b51" testId="2078bd49-5d5a-eda3-a078-b44dadf5024e" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_UnsignedToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/322aaff1-a015-47f3-93cc-7cbcedcdabca&quot;)" computerName="MSI" duration="00:00:00.0524738" startTime="2026-12-04T09:10:55.4733533-05:00" endTime="2026-12-04T09:10:55.4733536-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ff4d7683-127f-4b35-8bd2-69f6ea0d5b51" />
+    <UnitTestResult executionId="890af801-4b7b-4c35-92cb-54d51f3be3d9" testId="15f006f5-75c8-d090-d37e-ea944f795c4b" testName="Feedback.UnitTests.Api.FeedbackAuthTests.SubmitFeedback_WrongIssuerToken_Returns401" computerName="MSI" duration="00:00:00.6915263" startTime="2026-12-04T09:10:54.5174361-05:00" endTime="2026-12-04T09:10:54.5174369-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="890af801-4b7b-4c35-92cb-54d51f3be3d9" />
+    <UnitTestResult executionId="2253712c-fe70-47e7-b44b-7534e1047423" testId="3eb4375d-e72b-e62a-2479-f7df273fe5cc" testName="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_NullComment_Allowed" computerName="MSI" duration="00:00:00.0002564" startTime="2026-12-04T09:10:50.0191020-05:00" endTime="2026-12-04T09:10:50.0191021-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2253712c-fe70-47e7-b44b-7534e1047423" />
+    <UnitTestResult executionId="6d84c412-8aac-4c7d-aafd-3ef2a61660df" testId="53a5fbe6-e2a6-75e0-2cfe-e2fa4dfc25d7" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.CorsPreflight_ConfiguredClientOrigin_IsAllowed" computerName="MSI" duration="00:00:00.0122882" startTime="2026-12-04T09:10:55.8691174-05:00" endTime="2026-12-04T09:10:55.8691179-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6d84c412-8aac-4c7d-aafd-3ef2a61660df" />
+    <UnitTestResult executionId="f443292f-d972-4dd5-8205-34b0ccf66985" testId="76111c97-6bbb-7a52-3597-5e393f86162a" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_UntrustedSigningKey_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" computerName="MSI" duration="00:00:00.1108774" startTime="2026-12-04T09:10:56.1207502-05:00" endTime="2026-12-04T09:10:56.1207510-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f443292f-d972-4dd5-8205-34b0ccf66985" />
+    <UnitTestResult executionId="b22dc548-fe7e-45e1-afff-8d035811a6aa" testId="0afc6e68-03b3-f7f7-052a-22589cd7ab29" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_ValidToken_PassesAuthentication(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" computerName="MSI" duration="00:00:00.4537917" startTime="2026-12-04T09:10:53.7252539-05:00" endTime="2026-12-04T09:10:53.7252553-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b22dc548-fe7e-45e1-afff-8d035811a6aa" />
+    <UnitTestResult executionId="0c2f13e3-6188-4966-8325-3f46bea91608" testId="b27c597e-6ce2-afb7-8a10-7ee850f9759e" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.Swagger_NoToken_Returns200InDevelopment" computerName="MSI" duration="00:00:00.1181032" startTime="2026-12-04T09:10:55.8295723-05:00" endTime="2026-12-04T09:10:55.8295730-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0c2f13e3-6188-4966-8325-3f46bea91608" />
+    <UnitTestResult executionId="45b7ea64-12d3-4115-8c73-c0b2f1fd92eb" testId="618d8299-7559-ee27-5e99-a59deb2affc8" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_MalformedToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" computerName="MSI" duration="00:00:00.0126345" startTime="2026-12-04T09:10:55.6343249-05:00" endTime="2026-12-04T09:10:55.6343255-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="45b7ea64-12d3-4115-8c73-c0b2f1fd92eb" />
+    <UnitTestResult executionId="fb3161b2-edd4-445e-a3b6-c75cf020c485" testId="ad9ca0ea-9e90-17d6-edf3-686a3c707c5f" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_NoToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/d3dc3e68-0e91-4683-bd4c-e31a2f26b7cd&quot;)" computerName="MSI" duration="00:00:00.1998522" startTime="2026-12-04T09:10:54.5676625-05:00" endTime="2026-12-04T09:10:54.5676631-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fb3161b2-edd4-445e-a3b6-c75cf020c485" />
+    <UnitTestResult executionId="51eb1f15-877c-46dd-8e2a-6446f2ffd8dc" testId="77aa9942-74ed-2bec-a687-53825b05399d" testName="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests.TryAddAsync_NewSubmission_ReturnsTrue" computerName="MSI" duration="00:00:00.0014849" startTime="2026-12-04T09:10:50.0369247-05:00" endTime="2026-12-04T09:10:50.0369247-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="51eb1f15-877c-46dd-8e2a-6446f2ffd8dc" />
+    <UnitTestResult executionId="63e8af5f-0004-4289-950b-fe2ea1306f51" testId="d2a85fdc-95ec-5546-1a8b-230a32062391" testName="Feedback.UnitTests.Api.FeedbackEndpointTests.SubmitFeedback_NoToken_Returns401" computerName="MSI" duration="00:00:00.2888815" startTime="2026-12-04T09:10:55.2393634-05:00" endTime="2026-12-04T09:10:55.2393642-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="63e8af5f-0004-4289-950b-fe2ea1306f51" />
+    <UnitTestResult executionId="55482bcd-878e-42ff-86e0-d61fc1793cc0" testId="37137d55-bf88-e114-1d00-3240bcc85f4f" testName="Feedback.UnitTests.Api.FeedbackAuthTests.SubmitFeedback_ValidToken_StudentRole_PassesAuth_Returns400OnBadBody" computerName="MSI" duration="00:00:00.0712285" startTime="2026-12-04T09:10:54.7201653-05:00" endTime="2026-12-04T09:10:54.7201661-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="55482bcd-878e-42ff-86e0-d61fc1793cc0" />
+    <UnitTestResult executionId="ca7fce64-206c-4aa9-8c39-15f272b48d33" testId="66083acf-8a0c-8ca4-699c-e46f1f703327" testName="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_InvalidRating_Throws(rating: 0)" computerName="MSI" duration="00:00:00.0000349" startTime="2026-12-04T09:10:50.0193875-05:00" endTime="2026-12-04T09:10:50.0193875-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ca7fce64-206c-4aa9-8c39-15f272b48d33" />
+    <UnitTestResult executionId="75e4f4f4-5a26-4b08-bc81-dca23cc9c3df" testId="0cac9988-a6ed-1ceb-42a4-16548935e4b7" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.CorsPreflight_UnknownOrigin_GetsNoAllowOriginHeader" computerName="MSI" duration="00:00:00.0580730" startTime="2026-12-04T09:10:56.1882897-05:00" endTime="2026-12-04T09:10:56.1882903-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="75e4f4f4-5a26-4b08-bc81-dca23cc9c3df" />
+    <UnitTestResult executionId="76b1cc21-53d0-40b2-aeab-79868a40d7cc" testId="047e9bfb-adbf-97be-f990-af9b312e488f" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_MalformedToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/464b8777-4c2e-4a58-a8f4-4577653c1027&quot;)" computerName="MSI" duration="00:00:00.0491018" startTime="2026-12-04T09:10:55.6932011-05:00" endTime="2026-12-04T09:10:55.6932018-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="76b1cc21-53d0-40b2-aeab-79868a40d7cc" />
+    <UnitTestResult executionId="24b4c98d-622e-4b92-8daa-399f38e58e83" testId="90651e83-2eeb-eba1-f59c-6d484b863e1c" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_UnsignedToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" computerName="MSI" duration="00:00:00.1275712" startTime="2026-12-04T09:10:55.4100941-05:00" endTime="2026-12-04T09:10:55.4100945-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="24b4c98d-622e-4b92-8daa-399f38e58e83" />
+    <UnitTestResult executionId="8ca2b2c1-ac88-46bd-a545-86c28b85a316" testId="ff082a74-cd2c-ed80-8b6c-c71ad27f0ad9" testName="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests.ListForEventAsync_ReturnsOnlyMatchingEvent" computerName="MSI" duration="00:00:00.0060221" startTime="2026-12-04T09:10:50.0371266-05:00" endTime="2026-12-04T09:10:50.0371267-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8ca2b2c1-ac88-46bd-a545-86c28b85a316" />
+    <UnitTestResult executionId="3bc91427-c0ef-4b66-bf03-266206a0dd45" testId="e833928c-537b-d4b7-ff47-fcca4d1e1727" testName="Feedback.UnitTests.Api.FeedbackEndpointTests.GetFeedback_NoToken_Returns401" computerName="MSI" duration="00:00:00.7200908" startTime="2026-12-04T09:10:54.5063719-05:00" endTime="2026-12-04T09:10:54.5063728-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3bc91427-c0ef-4b66-bf03-266206a0dd45" />
+    <UnitTestResult executionId="3c80df9b-003e-4ed8-85c9-694014b0ef52" testId="fabdd520-2eb4-7b94-0500-aa03d37a9e67" testName="Feedback.UnitTests.Api.FeedbackEndpointTests.GetSummary_NoToken_Returns200" computerName="MSI" duration="00:00:02.3071376" startTime="2026-12-04T09:10:52.3163597-05:00" endTime="2026-12-04T09:10:52.3163606-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3c80df9b-003e-4ed8-85c9-694014b0ef52" />
+    <UnitTestResult executionId="3cca7205-eb9f-4f53-b495-83e16411eb89" testId="e26ddcf2-31c9-f30f-675b-897e88e5c592" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_WrongAudienceToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" computerName="MSI" duration="00:00:00.1601968" startTime="2026-12-04T09:10:54.9702387-05:00" endTime="2026-12-04T09:10:54.9702393-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3cca7205-eb9f-4f53-b495-83e16411eb89" />
+    <UnitTestResult executionId="4bcb59f5-ddda-4ff5-b4a6-4cddf563d30f" testId="33108874-b28e-07e6-e6d6-107f3a25e6f2" testName="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_WrongIssuerToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/a2f63c5a-ff50-4e2a-86d7-71fff5f22df0&quot;)" computerName="MSI" duration="00:00:00.0772852" startTime="2026-12-04T09:10:55.5568426-05:00" endTime="2026-12-04T09:10:55.5568435-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4bcb59f5-ddda-4ff5-b4a6-4cddf563d30f" />
+    <UnitTestResult executionId="d80a182a-3b1c-46c9-a5a6-f893936a2f20" testId="0478634e-74cb-6f48-8e87-e0e0227925e2" testName="Feedback.UnitTests.Api.FeedbackAuthTests.GetSummary_ValidToken_Returns200" computerName="MSI" duration="00:00:00.3081310" startTime="2026-12-04T09:10:53.7507456-05:00" endTime="2026-12-04T09:10:53.7507461-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d80a182a-3b1c-46c9-a5a6-f893936a2f20" />
+    <UnitTestResult executionId="605ca814-dc43-4a11-b0fc-71f7a1bf2974" testId="9105a144-b844-fecd-968a-8785fae72b74" testName="Feedback.UnitTests.Api.FeedbackEndpointTests.GetSummary_InvalidEventId_Returns400" computerName="MSI" duration="00:00:00.2865858" startTime="2026-12-04T09:10:54.8739074-05:00" endTime="2026-12-04T09:10:54.8739081-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="605ca814-dc43-4a11-b0fc-71f7a1bf2974" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthTests.GetSummary_ValidToken_Returns200" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="0478634e-74cb-6f48-8e87-e0e0227925e2">
+      <Execution id="d80a182a-3b1c-46c9-a5a6-f893936a2f20" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthTests" name="GetSummary_ValidToken_Returns200" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests.TryAddAsync_DuplicateAttendanceId_ReturnsFalse" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="f2de4a57-9b42-ffd0-3ae5-7d41b64de10a">
+      <Execution id="376256bf-65b3-472b-8041-303e155a50b4" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests" name="TryAddAsync_DuplicateAttendanceId_ReturnsFalse" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_ValidToken_PassesAuthentication(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="0afc6e68-03b3-f7f7-052a-22589cd7ab29">
+      <Execution id="b22dc548-fe7e-45e1-afff-8d035811a6aa" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_ValidToken_PassesAuthentication" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_WhitespaceComment_NormalisedToNull" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="01eda406-5494-7c6f-3494-21881dffcf40">
+      <Execution id="18ebd8bb-ce0e-4ce4-bceb-c862e7e6131d" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Domain.FeedbackSubmissionTests" name="Constructor_WhitespaceComment_NormalisedToNull" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.CorsPreflight_ConfiguredClientOrigin_IsAllowed" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="53a5fbe6-e2a6-75e0-2cfe-e2fa4dfc25d7">
+      <Execution id="6d84c412-8aac-4c7d-aafd-3ef2a61660df" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="CorsPreflight_ConfiguredClientOrigin_IsAllowed" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackEndpointTests.GetSummary_UnknownEvent_ReturnsEmptySummary" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="9c0bad6d-45dd-78f8-5d2a-7ea8553d4867">
+      <Execution id="23e8a78e-65c9-418c-9830-447831967ab9" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackEndpointTests" name="GetSummary_UnknownEvent_ReturnsEmptySummary" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_InvalidRating_Throws(rating: 0)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="66083acf-8a0c-8ca4-699c-e46f1f703327">
+      <Execution id="ca7fce64-206c-4aa9-8c39-15f272b48d33" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Domain.FeedbackSubmissionTests" name="Constructor_InvalidRating_Throws" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthTests.GetFeedback_ValidToken_AuthenticatedRole_Returns404NotForbidden" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="35b80572-6ef5-494f-5180-3e97b25278fd">
+      <Execution id="57ecc68c-b3cb-4fca-8f00-cb0681601d83" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthTests" name="GetFeedback_ValidToken_AuthenticatedRole_Returns404NotForbidden" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_CommentOver1000Chars_Throws" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="27595852-fdee-fe52-afc7-2c0786078444">
+      <Execution id="4454fbad-980a-4943-9045-be16022a64ef" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Domain.FeedbackSubmissionTests" name="Constructor_CommentOver1000Chars_Throws" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthTests.SubmitFeedback_ValidToken_StudentRole_PassesAuth_Returns400OnBadBody" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="37137d55-bf88-e114-1d00-3240bcc85f4f">
+      <Execution id="55482bcd-878e-42ff-86e0-d61fc1793cc0" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthTests" name="SubmitFeedback_ValidToken_StudentRole_PassesAuth_Returns400OnBadBody" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_UntrustedSigningKey_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/1eb1e6f0-3dc8-4540-aab1-77d3fb6a8de7&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="5bf4daec-0a0c-905e-637d-97e22986b066">
+      <Execution id="058b1937-6997-4471-b549-6f335fd8b997" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_UntrustedSigningKey_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_WrongAudienceToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/d3f4eb92-464e-4f12-b866-c1df2b414d2f&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="55764d98-03c7-ae31-293f-fed180e7dd87">
+      <Execution id="d249996e-315c-44d6-965c-ca3510fea464" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_WrongAudienceToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_ExpiredToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="db6f0358-3b4f-016d-669f-fa538540aaa6">
+      <Execution id="27c096d1-e191-48ef-933c-8ca0ee1f2a17" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_ExpiredToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackEndpointTests.GetSummary_NoToken_Returns200" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="fabdd520-2eb4-7b94-0500-aa03d37a9e67">
+      <Execution id="3c80df9b-003e-4ed8-85c9-694014b0ef52" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackEndpointTests" name="GetSummary_NoToken_Returns200" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackEndpointTests.GetSummary_InvalidEventId_Returns400" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="9105a144-b844-fecd-968a-8785fae72b74">
+      <Execution id="605ca814-dc43-4a11-b0fc-71f7a1bf2974" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackEndpointTests" name="GetSummary_InvalidEventId_Returns400" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_NullComment_Allowed" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="3eb4375d-e72b-e62a-2479-f7df273fe5cc">
+      <Execution id="2253712c-fe70-47e7-b44b-7534e1047423" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Domain.FeedbackSubmissionTests" name="Constructor_NullComment_Allowed" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_MalformedToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/464b8777-4c2e-4a58-a8f4-4577653c1027&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="047e9bfb-adbf-97be-f990-af9b312e488f">
+      <Execution id="76b1cc21-53d0-40b2-aeab-79868a40d7cc" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_MalformedToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_ExpiredToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/603df120-cfbf-4eea-8cc6-0bf7bfe58cb8&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="217dbd8f-c41e-2dac-f56a-3012e8fe1d53">
+      <Execution id="0a98933f-6745-4654-bbb6-1ef98bef9d21" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_ExpiredToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_WrongAudienceToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="e26ddcf2-31c9-f30f-675b-897e88e5c592">
+      <Execution id="3cca7205-eb9f-4f53-b495-83e16411eb89" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_WrongAudienceToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_NoToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="b723defc-fa92-b7c0-bfae-941d732659ec">
+      <Execution id="290f9faa-c27b-45cc-8a87-a9cb08239b22" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_NoToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthTests.GetFeedback_ValidToken_NoRoleClaim_Returns403" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="2d621c1a-f025-2124-1f79-d020bdfb79f7">
+      <Execution id="fc757341-af61-4fa5-8e38-bfa343b6cf98" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthTests" name="GetFeedback_ValidToken_NoRoleClaim_Returns403" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_ValidToken_PassesAuthentication(method: &quot;GET&quot;, route: &quot;/feedback/850140e8-5811-499c-a053-ef108bd49738&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="70d0cdef-50f2-1924-6f5a-9dcdf2ed699d">
+      <Execution id="507c7a12-f756-45bd-bb99-b519f0322b59" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_ValidToken_PassesAuthentication" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthTests.SubmitFeedback_GarbageToken_Returns401" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="51eae416-2d99-10fb-b895-1e85f66ab920">
+      <Execution id="e09dfce1-a6e3-4fae-81a6-fc1e0cb81d33" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthTests" name="SubmitFeedback_GarbageToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_UnsignedToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/322aaff1-a015-47f3-93cc-7cbcedcdabca&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="2078bd49-5d5a-eda3-a078-b44dadf5024e">
+      <Execution id="ff4d7683-127f-4b35-8bd2-69f6ea0d5b51" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_UnsignedToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_UntrustedSigningKey_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="76111c97-6bbb-7a52-3597-5e393f86162a">
+      <Execution id="f443292f-d972-4dd5-8205-34b0ccf66985" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_UntrustedSigningKey_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_EmptyEventId_Throws" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="d4457435-cb7a-394d-65d7-e926651c8746">
+      <Execution id="11bd37db-1fa7-465e-819c-4bb418b453fd" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Domain.FeedbackSubmissionTests" name="Constructor_EmptyEventId_Throws" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackEndpointTests.GetFeedback_NoToken_Returns401" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="e833928c-537b-d4b7-ff47-fcca4d1e1727">
+      <Execution id="3bc91427-c0ef-4b66-bf03-266206a0dd45" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackEndpointTests" name="GetFeedback_NoToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_NoToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/d3dc3e68-0e91-4683-bd4c-e31a2f26b7cd&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="ad9ca0ea-9e90-17d6-edf3-686a3c707c5f">
+      <Execution id="fb3161b2-edd4-445e-a3b6-c75cf020c485" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_NoToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.Summary_NoToken_StaysPublicUnderFallbackPolicy" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="18991f08-8540-05cc-610d-3fd30cea2298">
+      <Execution id="b397ce23-b236-497f-9cff-e3408043f916" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="Summary_NoToken_StaysPublicUnderFallbackPolicy" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests.ListForEventAsync_ReturnsOnlyMatchingEvent" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="ff082a74-cd2c-ed80-8b6c-c71ad27f0ad9">
+      <Execution id="8ca2b2c1-ac88-46bd-a545-86c28b85a316" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests" name="ListForEventAsync_ReturnsOnlyMatchingEvent" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_ValidArgs_Creates" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="eab05921-ca76-f1e5-5acc-d134340a8fe7">
+      <Execution id="6a720cbd-09aa-46b8-b142-7449156139db" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Domain.FeedbackSubmissionTests" name="Constructor_ValidArgs_Creates" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_InvalidRating_Throws(rating: -1)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="ed318c0b-a384-c33f-550e-e735c5556bb5">
+      <Execution id="9ba9aca2-763d-4ab0-92d6-481e83528ff0" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Domain.FeedbackSubmissionTests" name="Constructor_InvalidRating_Throws" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Domain.FeedbackSubmissionTests.Constructor_InvalidRating_Throws(rating: 6)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="248451db-f642-228b-f6d5-16227ae8f953">
+      <Execution id="dcbc11de-79ab-4f58-a362-67fe8447fca3" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Domain.FeedbackSubmissionTests" name="Constructor_InvalidRating_Throws" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_WrongIssuerToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="138764ca-3924-fa24-8844-c5e61390a1bf">
+      <Execution id="d9f79b13-ba01-46a9-ad21-069cdcf825be" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_WrongIssuerToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackEndpointTests.SubmitFeedback_NoToken_Returns401" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="d2a85fdc-95ec-5546-1a8b-230a32062391">
+      <Execution id="63e8af5f-0004-4289-950b-fe2ea1306f51" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackEndpointTests" name="SubmitFeedback_NoToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.CorsPreflight_UnknownOrigin_GetsNoAllowOriginHeader" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="0cac9988-a6ed-1ceb-42a4-16548935e4b7">
+      <Execution id="75e4f4f4-5a26-4b08-bc81-dca23cc9c3df" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="CorsPreflight_UnknownOrigin_GetsNoAllowOriginHeader" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.UnknownRoute_NoToken_Returns401FromFallbackPolicy" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="99c003e4-d88b-1b55-6f91-5071487be19d">
+      <Execution id="891c836b-0d1d-4963-9e78-f7a4c4d910f5" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="UnknownRoute_NoToken_Returns401FromFallbackPolicy" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthTests.SubmitFeedback_WrongIssuerToken_Returns401" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="15f006f5-75c8-d090-d37e-ea944f795c4b">
+      <Execution id="890af801-4b7b-4c35-92cb-54d51f3be3d9" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthTests" name="SubmitFeedback_WrongIssuerToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests.TryAddAsync_NewSubmission_ReturnsTrue" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="77aa9942-74ed-2bec-a687-53825b05399d">
+      <Execution id="51eb1f15-877c-46dd-8e2a-6446f2ffd8dc" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests" name="TryAddAsync_NewSubmission_ReturnsTrue" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthTests.SubmitFeedback_ValidToken_NoRoleClaim_Returns403" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="ab47b738-4b7e-2eb6-d1a4-c32a15d8d817">
+      <Execution id="b10e7e39-104e-4732-bea1-05cb704015b8" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthTests" name="SubmitFeedback_ValidToken_NoRoleClaim_Returns403" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests.GetAsync_ExistingId_ReturnsFeedback" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="c1a7ddc5-ce48-249f-1553-206410e15378">
+      <Execution id="809e0e0a-be05-4261-8c1e-a70c8ca02cd9" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Repositories.InMemoryFeedbackRepositoryTests" name="GetAsync_ExistingId_ReturnsFeedback" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_UnsignedToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="90651e83-2eeb-eba1-f59c-6d484b863e1c">
+      <Execution id="24b4c98d-622e-4b92-8daa-399f38e58e83" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_UnsignedToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.Swagger_NoToken_Returns200InDevelopment" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="b27c597e-6ce2-afb7-8a10-7ee850f9759e">
+      <Execution id="0c2f13e3-6188-4966-8325-3f46bea91608" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="Swagger_NoToken_Returns200InDevelopment" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_MalformedToken_Returns401(method: &quot;POST&quot;, route: &quot;/feedback&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="618d8299-7559-ee27-5e99-a59deb2affc8">
+      <Execution id="45b7ea64-12d3-4115-8c73-c0b2f1fd92eb" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_MalformedToken_Returns401" />
+    </UnitTest>
+    <UnitTest name="Feedback.UnitTests.Api.FeedbackAuthenticationTests.ProtectedRoute_WrongIssuerToken_Returns401(method: &quot;GET&quot;, route: &quot;/feedback/a2f63c5a-ff50-4e2a-86d7-71fff5f22df0&quot;)" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\feedback.unittests\bin\debug\net10.0\feedback.unittests.dll" id="33108874-b28e-07e6-e6d6-107f3a25e6f2">
+      <Execution id="4bcb59f5-ddda-4ff5-b4a6-4cddf563d30f" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan\tests\Feedback.UnitTests\bin\Debug\net10.0\Feedback.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Feedback.UnitTests.Api.FeedbackAuthenticationTests" name="ProtectedRoute_WrongIssuerToken_Returns401" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="217dbd8f-c41e-2dac-f56a-3012e8fe1d53" executionId="0a98933f-6745-4654-bbb6-1ef98bef9d21" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eab05921-ca76-f1e5-5acc-d134340a8fe7" executionId="6a720cbd-09aa-46b8-b142-7449156139db" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="51eae416-2d99-10fb-b895-1e85f66ab920" executionId="e09dfce1-a6e3-4fae-81a6-fc1e0cb81d33" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ab47b738-4b7e-2eb6-d1a4-c32a15d8d817" executionId="b10e7e39-104e-4732-bea1-05cb704015b8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="35b80572-6ef5-494f-5180-3e97b25278fd" executionId="57ecc68c-b3cb-4fca-8f00-cb0681601d83" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ed318c0b-a384-c33f-550e-e735c5556bb5" executionId="9ba9aca2-763d-4ab0-92d6-481e83528ff0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c1a7ddc5-ce48-249f-1553-206410e15378" executionId="809e0e0a-be05-4261-8c1e-a70c8ca02cd9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="01eda406-5494-7c6f-3494-21881dffcf40" executionId="18ebd8bb-ce0e-4ce4-bceb-c862e7e6131d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="138764ca-3924-fa24-8844-c5e61390a1bf" executionId="d9f79b13-ba01-46a9-ad21-069cdcf825be" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="27595852-fdee-fe52-afc7-2c0786078444" executionId="4454fbad-980a-4943-9045-be16022a64ef" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5bf4daec-0a0c-905e-637d-97e22986b066" executionId="058b1937-6997-4471-b549-6f335fd8b997" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d4457435-cb7a-394d-65d7-e926651c8746" executionId="11bd37db-1fa7-465e-819c-4bb418b453fd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9c0bad6d-45dd-78f8-5d2a-7ea8553d4867" executionId="23e8a78e-65c9-418c-9830-447831967ab9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b723defc-fa92-b7c0-bfae-941d732659ec" executionId="290f9faa-c27b-45cc-8a87-a9cb08239b22" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="248451db-f642-228b-f6d5-16227ae8f953" executionId="dcbc11de-79ab-4f58-a362-67fe8447fca3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="18991f08-8540-05cc-610d-3fd30cea2298" executionId="b397ce23-b236-497f-9cff-e3408043f916" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="db6f0358-3b4f-016d-669f-fa538540aaa6" executionId="27c096d1-e191-48ef-933c-8ca0ee1f2a17" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="70d0cdef-50f2-1924-6f5a-9dcdf2ed699d" executionId="507c7a12-f756-45bd-bb99-b519f0322b59" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="99c003e4-d88b-1b55-6f91-5071487be19d" executionId="891c836b-0d1d-4963-9e78-f7a4c4d910f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="55764d98-03c7-ae31-293f-fed180e7dd87" executionId="d249996e-315c-44d6-965c-ca3510fea464" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2d621c1a-f025-2124-1f79-d020bdfb79f7" executionId="fc757341-af61-4fa5-8e38-bfa343b6cf98" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f2de4a57-9b42-ffd0-3ae5-7d41b64de10a" executionId="376256bf-65b3-472b-8041-303e155a50b4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2078bd49-5d5a-eda3-a078-b44dadf5024e" executionId="ff4d7683-127f-4b35-8bd2-69f6ea0d5b51" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="15f006f5-75c8-d090-d37e-ea944f795c4b" executionId="890af801-4b7b-4c35-92cb-54d51f3be3d9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3eb4375d-e72b-e62a-2479-f7df273fe5cc" executionId="2253712c-fe70-47e7-b44b-7534e1047423" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="53a5fbe6-e2a6-75e0-2cfe-e2fa4dfc25d7" executionId="6d84c412-8aac-4c7d-aafd-3ef2a61660df" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="76111c97-6bbb-7a52-3597-5e393f86162a" executionId="f443292f-d972-4dd5-8205-34b0ccf66985" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0afc6e68-03b3-f7f7-052a-22589cd7ab29" executionId="b22dc548-fe7e-45e1-afff-8d035811a6aa" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b27c597e-6ce2-afb7-8a10-7ee850f9759e" executionId="0c2f13e3-6188-4966-8325-3f46bea91608" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="618d8299-7559-ee27-5e99-a59deb2affc8" executionId="45b7ea64-12d3-4115-8c73-c0b2f1fd92eb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ad9ca0ea-9e90-17d6-edf3-686a3c707c5f" executionId="fb3161b2-edd4-445e-a3b6-c75cf020c485" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="77aa9942-74ed-2bec-a687-53825b05399d" executionId="51eb1f15-877c-46dd-8e2a-6446f2ffd8dc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d2a85fdc-95ec-5546-1a8b-230a32062391" executionId="63e8af5f-0004-4289-950b-fe2ea1306f51" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="37137d55-bf88-e114-1d00-3240bcc85f4f" executionId="55482bcd-878e-42ff-86e0-d61fc1793cc0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="66083acf-8a0c-8ca4-699c-e46f1f703327" executionId="ca7fce64-206c-4aa9-8c39-15f272b48d33" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0cac9988-a6ed-1ceb-42a4-16548935e4b7" executionId="75e4f4f4-5a26-4b08-bc81-dca23cc9c3df" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="047e9bfb-adbf-97be-f990-af9b312e488f" executionId="76b1cc21-53d0-40b2-aeab-79868a40d7cc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="90651e83-2eeb-eba1-f59c-6d484b863e1c" executionId="24b4c98d-622e-4b92-8daa-399f38e58e83" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ff082a74-cd2c-ed80-8b6c-c71ad27f0ad9" executionId="8ca2b2c1-ac88-46bd-a545-86c28b85a316" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e833928c-537b-d4b7-ff47-fcca4d1e1727" executionId="3bc91427-c0ef-4b66-bf03-266206a0dd45" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fabdd520-2eb4-7b94-0500-aa03d37a9e67" executionId="3c80df9b-003e-4ed8-85c9-694014b0ef52" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e26ddcf2-31c9-f30f-675b-897e88e5c592" executionId="3cca7205-eb9f-4f53-b495-83e16411eb89" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="33108874-b28e-07e6-e6d6-107f3a25e6f2" executionId="4bcb59f5-ddda-4ff5-b4a6-4cddf563d30f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0478634e-74cb-6f48-8e87-e0e0227925e2" executionId="d80a182a-3b1c-46c9-a5a6-f893936a2f20" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9105a144-b844-fecd-968a-8785fae72b74" executionId="605ca814-dc43-4a11-b0fc-71f7a1bf2974" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="45" executed="45" passed="45" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:01.23]   Discovering: Feedback.UnitTests&#xD;
+[xUnit.net 00:00:01.54]   Discovered:  Feedback.UnitTests&#xD;
+[xUnit.net 00:00:01.55]   Starting:    Feedback.UnitTests&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]&#xD;
+      Hosting starting&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]&#xD;
+      Hosting starting&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]&#xD;
+      Hosting starting&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\dylan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\dylan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\dylan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]&#xD;
+      Hosting started&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]&#xD;
+      Hosting started&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]&#xD;
+      Hosting started&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/603df120-cfbf-4eea-8cc6-0bf7bfe58cb8 - - -&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/events/94f81185-a2ed-42e9-b93b-c7e4865963cf/feedback-summary - - -&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: Authentication provider is not configured.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /events/{eventId}/feedback-summary'&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/4/2026 1:10:49 PM', Current time (UTC): '12/4/2026 2:10:51 PM'.&#xD;
+         at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)&#xD;
+         at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/4/2026 1:10:49 PM', Current time (UTC): '12/4/2026 2:10:51 PM'.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[13]&#xD;
+      AuthenticationScheme: Bearer was forbidden.&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 403 - - 396.1562ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/603df120-cfbf-4eea-8cc6-0bf7bfe58cb8 - 401 - - 462.5565ms&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]&#xD;
+      Writing value of type 'FeedbackSummaryResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /events/{eventId}/feedback-summary'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/events/94f81185-a2ed-42e9-b93b-c7e4865963cf/feedback-summary - 200 - application/json;+charset=utf-8 828.2218ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.&#xD;
+       ---&gt; System.Text.Json.JsonReaderException: '0xB6' is an invalid start of a value. LineNumber: 0 | BytePositionInLine: 0.&#xD;
+         at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader&amp; json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)&#xD;
+         at System.Text.Json.Utf8JsonReader.ConsumeValue(Byte marker)&#xD;
+         at System.Text.Json.Utf8JsonReader.ReadFirstToken(Byte first)&#xD;
+         at System.Text.Json.Utf8JsonReader.ReadSingleSegment()&#xD;
+         at System.Text.Json.Utf8JsonReader.Read()&#xD;
+         at Microsoft.IdentityModel.Tokens.Json.JsonSerializerPrimitives.IsReaderAtTokenType(Utf8JsonReader&amp; reader, JsonTokenType tokenType, Boolean advanceReader)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateHeaderClaimSet(ReadOnlySpan`1 byteSpan)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/4/2026 1:10:52 PM', Current time (UTC): '12/4/2026 2:10:52 PM'.&#xD;
+         at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)&#xD;
+         at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '12/4/2026 1:10:52 PM', Current time (UTC): '12/4/2026 2:10:52 PM'.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 401 - - 87.6126ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 401 - - 172.9615ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/d6dcc1c5-f455-4250-82df-db9c2b87ea84 - - -&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[13]&#xD;
+      AuthenticationScheme: Bearer was forbidden.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/d6dcc1c5-f455-4250-82df-db9c2b87ea84 - 403 - - 62.3622ms&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]&#xD;
+      Hosting starting&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\dylan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]&#xD;
+      Hosting started&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/events/dac7bd7b-8987-41a3-aa3e-4a59b9d966d9/feedback-summary - - -&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: POST /feedback'&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: Authentication provider is not configured.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /events/{eventId}/feedback-summary'&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]&#xD;
+      Writing value of type 'FeedbackSummaryResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Http.Result.BadRequestObjectResult[1]&#xD;
+      Setting HTTP status code 400.&#xD;
+info: Microsoft.AspNetCore.Http.Result.BadRequestObjectResult[3]&#xD;
+      Writing value of type 'ApiErrorResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /events/{eventId}/feedback-summary'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/events/dac7bd7b-8987-41a3-aa3e-4a59b9d966d9/feedback-summary - 200 - application/json;+charset=utf-8 87.3330ms&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: POST /feedback'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 400 - application/json;+charset=utf-8 126.0048ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/events/5dc71176-b78a-4621-a299-fd1a36e26da4/feedback-summary - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /events/{eventId}/feedback-summary'&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]&#xD;
+      Writing value of type 'FeedbackSummaryResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /events/{eventId}/feedback-summary'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/events/5dc71176-b78a-4621-a299-fd1a36e26da4/feedback-summary - 200 - application/json;+charset=utf-8 65.5298ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/850140e8-5811-499c-a053-ef108bd49738 - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /feedback/{id:guid}'&#xD;
+info: Microsoft.AspNetCore.Http.Result.NotFoundObjectResult[1]&#xD;
+      Setting HTTP status code 404.&#xD;
+info: Microsoft.AspNetCore.Http.Result.NotFoundObjectResult[3]&#xD;
+      Writing value of type 'ApiErrorResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /feedback/{id:guid}'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/850140e8-5811-499c-a053-ef108bd49738 - 404 - application/json;+charset=utf-8 17.8210ms&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]&#xD;
+      Hosting starting&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\dylan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]&#xD;
+      Hosting started&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/d1752bd8-3182-479b-89bf-2f0b68682292 - - -&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.RsaSecurityKey, KeyId: 'test-key-1', InternalId: 'pUw1-4fkuOcdhnwKGeGaLukWojNBDXiyIWYrjkAk1I4'. , KeyId: test-key-1&#xD;
+      '. Number of keys in TokenValidationParameters: '1'. &#xD;
+Number of keys in Configuration: '0'. &#xD;
+Exceptions caught:&#xD;
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.&#xD;
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.RsaSecurityKey, KeyId: 'test-key-1', InternalId: 'pUw1-4fkuOcdhnwKGeGaLukWojNBDXiyIWYrjkAk1I4'. , KeyId: test-key-1&#xD;
+      '. Number of keys in TokenValidationParameters: '1'. &#xD;
+Number of keys in Configuration: '0'. &#xD;
+Exceptions caught:&#xD;
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.&#xD;
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: Authentication provider is not configured.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 401 - - 101.4395ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/d1752bd8-3182-479b-89bf-2f0b68682292 - 401 - - 105.1692ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/d3dc3e68-0e91-4683-bd4c-e31a2f26b7cd - - -&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/d3dc3e68-0e91-4683-bd4c-e31a2f26b7cd - 401 - - 34.5066ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: POST /feedback'&#xD;
+info: Microsoft.AspNetCore.Http.Result.BadRequestObjectResult[1]&#xD;
+      Setting HTTP status code 400.&#xD;
+info: Microsoft.AspNetCore.Http.Result.BadRequestObjectResult[3]&#xD;
+      Writing value of type 'ApiErrorResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: POST /feedback'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 400 - application/json;+charset=utf-8 18.2951ms&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]&#xD;
+      Hosting starting&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\dylan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 401 - - 12.0731ms&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]&#xD;
+      Hosting started&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/events/not-a-guid/feedback-summary - - -&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: Authentication provider is not configured.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /events/{eventId}/feedback-summary'&#xD;
+info: Microsoft.AspNetCore.Http.Result.BadRequestObjectResult[1]&#xD;
+      Setting HTTP status code 400.&#xD;
+info: Microsoft.AspNetCore.Http.Result.BadRequestObjectResult[3]&#xD;
+      Writing value of type 'ApiErrorResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /events/{eventId}/feedback-summary'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/events/not-a-guid/feedback-summary - 400 - application/json;+charset=utf-8 120.0675ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/23450ae4-48ac-4a52-9a26-0499052553fe - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /feedback/{id:guid}'&#xD;
+info: Microsoft.AspNetCore.Http.Result.NotFoundObjectResult[1]&#xD;
+      Setting HTTP status code 404.&#xD;
+info: Microsoft.AspNetCore.Http.Result.NotFoundObjectResult[3]&#xD;
+      Writing value of type 'ApiErrorResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenInvalidAudienceException: IDX10214: Audience validation failed. Audiences: 'some-other-api'. Did not match: validationParameters.ValidAudience: 'authenticated' or validationParameters.ValidAudiences: 'null'.&#xD;
+         at Microsoft.IdentityModel.Tokens.Validators.ValidateAudience(IEnumerable`1 audiences, SecurityToken securityToken, TokenValidationParameters validationParameters)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10214: Audience validation failed. Audiences: 'some-other-api'. Did not match: validationParameters.ValidAudience: 'authenticated' or validationParameters.ValidAudiences: 'null'.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /feedback/{id:guid}'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/23450ae4-48ac-4a52-9a26-0499052553fe - 404 - application/json;+charset=utf-8 39.4964ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 401 - - 21.9552ms&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[1]&#xD;
+      Hosting starting&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63]&#xD;
+      User profile is available. Using 'C:\Users\dylan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[2]&#xD;
+      Hosting started&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: Authentication provider is not configured.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/d3f4eb92-464e-4f12-b866-c1df2b414d2f - - -&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenInvalidAudienceException: IDX10214: Audience validation failed. Audiences: 'some-other-api'. Did not match: validationParameters.ValidAudience: 'authenticated' or validationParameters.ValidAudiences: 'null'.&#xD;
+         at Microsoft.IdentityModel.Tokens.Validators.ValidateAudience(IEnumerable`1 audiences, SecurityToken securityToken, TokenValidationParameters validationParameters)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10214: Audience validation failed. Audiences: 'some-other-api'. Did not match: validationParameters.ValidAudience: 'authenticated' or validationParameters.ValidAudiences: 'null'.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 401 - - 24.5230ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/d3f4eb92-464e-4f12-b866-c1df2b414d2f - 401 - - 9.6904ms&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenInvalidSignatureException: IDX10504: Unable to validate signature, token does not have a signature: '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10504: Unable to validate signature, token does not have a signature: '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 401 - - 24.9197ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/322aaff1-a015-47f3-93cc-7cbcedcdabca - - -&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenInvalidSignatureException: IDX10504: Unable to validate signature, token does not have a signature: '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10504: Unable to validate signature, token does not have a signature: '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/322aaff1-a015-47f3-93cc-7cbcedcdabca - 401 - - 21.1770ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/a2f63c5a-ff50-4e2a-86d7-71fff5f22df0 - - -&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenInvalidIssuerException: IDX10205: Issuer validation failed. Issuer: 'https://evil.invalid/auth/v1'. Did not match: validationParameters.ValidIssuer: 'test-issuer' or validationParameters.ValidIssuers: 'null' or validationParameters.ConfigurationManager.CurrentConfiguration.Issuer: 'Null'. For more details, see https://aka.ms/IdentityModel/issuer-validation. &#xD;
+         at Microsoft.IdentityModel.Tokens.Validators.ValidateIssuerAsync(String issuer, SecurityToken securityToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10205: Issuer validation failed. Issuer: 'https://evil.invalid/auth/v1'. Did not match: validationParameters.ValidIssuer: 'test-issuer' or validationParameters.ValidIssuers: 'null' or validationParameters.ConfigurationManager.CurrentConfiguration.Issuer: 'Null'. For more details, see https://aka.ms/IdentityModel/issuer-validation. &#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/a2f63c5a-ff50-4e2a-86d7-71fff5f22df0 - 401 - - 5.2345ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenInvalidIssuerException: IDX10205: Issuer validation failed. Issuer: 'https://evil.invalid/auth/v1'. Did not match: validationParameters.ValidIssuer: 'test-issuer' or validationParameters.ValidIssuers: 'null' or validationParameters.ConfigurationManager.CurrentConfiguration.Issuer: 'Null'. For more details, see https://aka.ms/IdentityModel/issuer-validation. &#xD;
+         at Microsoft.IdentityModel.Tokens.Validators.ValidateIssuerAsync(String issuer, SecurityToken securityToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10205: Issuer validation failed. Issuer: 'https://evil.invalid/auth/v1'. Did not match: validationParameters.ValidIssuer: 'test-issuer' or validationParameters.ValidIssuers: 'null' or validationParameters.ConfigurationManager.CurrentConfiguration.Issuer: 'Null'. For more details, see https://aka.ms/IdentityModel/issuer-validation. &#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 401 - - 3.6059ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.&#xD;
+       ---&gt; System.Text.Json.JsonReaderException: '0xB6' is an invalid start of a value. LineNumber: 0 | BytePositionInLine: 0.&#xD;
+         at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader&amp; json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)&#xD;
+         at System.Text.Json.Utf8JsonReader.ConsumeValue(Byte marker)&#xD;
+         at System.Text.Json.Utf8JsonReader.ReadFirstToken(Byte first)&#xD;
+         at System.Text.Json.Utf8JsonReader.ReadSingleSegment()&#xD;
+         at System.Text.Json.Utf8JsonReader.Read()&#xD;
+         at Microsoft.IdentityModel.Tokens.Json.JsonSerializerPrimitives.IsReaderAtTokenType(Utf8JsonReader&amp; reader, JsonTokenType tokenType, Boolean advanceReader)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateHeaderClaimSet(ReadOnlySpan`1 byteSpan)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 401 - - 4.6688ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/464b8777-4c2e-4a58-a8f4-4577653c1027 - - -&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.&#xD;
+       ---&gt; System.Text.Json.JsonReaderException: '0xB6' is an invalid start of a value. LineNumber: 0 | BytePositionInLine: 0.&#xD;
+         at System.Text.Json.ThrowHelper.ThrowJsonReaderException(Utf8JsonReader&amp; json, ExceptionResource resource, Byte nextByte, ReadOnlySpan`1 bytes)&#xD;
+         at System.Text.Json.Utf8JsonReader.ConsumeValue(Byte marker)&#xD;
+         at System.Text.Json.Utf8JsonReader.ReadFirstToken(Byte first)&#xD;
+         at System.Text.Json.Utf8JsonReader.ReadSingleSegment()&#xD;
+         at System.Text.Json.Utf8JsonReader.Read()&#xD;
+         at Microsoft.IdentityModel.Tokens.Json.JsonSerializerPrimitives.IsReaderAtTokenType(Utf8JsonReader&amp; reader, JsonTokenType tokenType, Boolean advanceReader)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateHeaderClaimSet(ReadOnlySpan`1 byteSpan)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(ReadOnlyMemory`1 encodedTokenMemory)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/464b8777-4c2e-4a58-a8f4-4577653c1027 - 401 - - 15.0569ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/not-a-route - - -&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/not-a-route - 401 - - 7.2309ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/swagger/v1/swagger.json - - -&#xD;
+info: Microsoft.AspNetCore.Mvc.Infrastructure.DefaultActionDescriptorCollectionProvider[1]&#xD;
+      No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 113.1541ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/events/84dac5f2-baf1-4214-a5e1-3c06bd7b3ecd/feedback-summary - - -&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]&#xD;
+      Executing endpoint 'HTTP: GET /events/{eventId}/feedback-summary'&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[1]&#xD;
+      Setting HTTP status code 200.&#xD;
+info: Microsoft.AspNetCore.Http.Result.OkObjectResult[3]&#xD;
+      Writing value of type 'FeedbackSummaryResponse' as Json.&#xD;
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]&#xD;
+      Executed endpoint 'HTTP: GET /events/{eventId}/feedback-summary'&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/events/84dac5f2-baf1-4214-a5e1-3c06bd7b3ecd/feedback-summary - 200 - application/json;+charset=utf-8 5.3943ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 OPTIONS http://localhost/feedback - - -&#xD;
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[4]&#xD;
+      CORS policy execution successful.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 OPTIONS http://localhost/feedback - 204 - - 4.7102ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 GET http://localhost/feedback/1eb1e6f0-3dc8-4540-aab1-77d3fb6a8de7 - - -&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.RsaSecurityKey, KeyId: 'test-key-1', InternalId: 'pUw1-4fkuOcdhnwKGeGaLukWojNBDXiyIWYrjkAk1I4'. , KeyId: test-key-1&#xD;
+      '. Number of keys in TokenValidationParameters: '1'. &#xD;
+Number of keys in Configuration: '0'. &#xD;
+Exceptions caught:&#xD;
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.&#xD;
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.RsaSecurityKey, KeyId: 'test-key-1', InternalId: 'pUw1-4fkuOcdhnwKGeGaLukWojNBDXiyIWYrjkAk1I4'. , KeyId: test-key-1&#xD;
+      '. Number of keys in TokenValidationParameters: '1'. &#xD;
+Number of keys in Configuration: '0'. &#xD;
+Exceptions caught:&#xD;
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.&#xD;
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 GET http://localhost/feedback/1eb1e6f0-3dc8-4540-aab1-77d3fb6a8de7 - 401 - - 3.5624ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 POST http://localhost/feedback - application/json;+charset=utf-8 2&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[1]&#xD;
+      Failed to validate the token.&#xD;
+      Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.RsaSecurityKey, KeyId: 'test-key-1', InternalId: 'pUw1-4fkuOcdhnwKGeGaLukWojNBDXiyIWYrjkAk1I4'. , KeyId: test-key-1&#xD;
+      '. Number of keys in TokenValidationParameters: '1'. &#xD;
+Number of keys in Configuration: '0'. &#xD;
+Exceptions caught:&#xD;
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.&#xD;
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+         at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[7]&#xD;
+      Bearer was not authenticated. Failure message: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.RsaSecurityKey, KeyId: 'test-key-1', InternalId: 'pUw1-4fkuOcdhnwKGeGaLukWojNBDXiyIWYrjkAk1I4'. , KeyId: test-key-1&#xD;
+      '. Number of keys in TokenValidationParameters: '1'. &#xD;
+Number of keys in Configuration: '0'. &#xD;
+Exceptions caught:&#xD;
+ '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.&#xD;
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.&#xD;
+info: Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2]&#xD;
+      Authorization failed. These requirements were not met:&#xD;
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.&#xD;
+      ClaimsAuthorizationRequirement:Claim.Type=user_role and Claim.Value is one of the following values: (student|organizer|staff)&#xD;
+info: Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12]&#xD;
+      AuthenticationScheme: Bearer was challenged.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 POST http://localhost/feedback - 401 - - 3.6033ms&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]&#xD;
+      Request starting HTTP/1.1 OPTIONS http://localhost/feedback - - -&#xD;
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[5]&#xD;
+      CORS policy execution failed.&#xD;
+info: Microsoft.AspNetCore.Cors.Infrastructure.CorsService[6]&#xD;
+      Request origin https://evil.example does not have permission to access the resource.&#xD;
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]&#xD;
+      Request finished HTTP/1.1 OPTIONS http://localhost/feedback - 204 - - 8.1443ms&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+[xUnit.net 00:00:08.10]   Finished:    Feedback.UnitTests&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[3]&#xD;
+      Hosting stopping&#xD;
+dbug: Microsoft.Extensions.Hosting.Internal.Host[4]&#xD;
+      Hosting stopped&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

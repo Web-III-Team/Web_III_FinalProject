@@ -1,0 +1,19 @@
+{
+  "observedBlocker": "Registration permission check denied account lacking trusted user_role",
+  "adjustment": "Assigned staff to the single account identified and explicitly authorized by Dylan; fresh login required",
+  "passed": [
+    "Human completed hosted OAuth sign-in",
+    "Authenticated Profile page returned no existing picture",
+    "Fictional PNG uploaded successfully through deployed Profile API",
+    "Saved private picture remained visible after full page reload",
+    "Documented trusted access-token hook exists and is enabled",
+    "Requested account staff app_metadata assignment verified; other accounts unchanged"
+  ],
+  "capturedOn": "2026-12-06",
+  "limits": "Sign-in/upload/reload evidence was observed in live browser. No email, account UUID, token, password or private picture URL included.",
+  "unexecuted": [
+    "Fresh staff-token Registration/Attendance permission check",
+    "Database-backed cross-service event/registration/attendance journey",
+    "Picture replacement, second-browser persistence, ownership denial and rate-limit journey"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "exampleOnly": false,
+  "sourceRevision": "bb85eb1d0bae8500e8449e3d827d3dabdaff2050",
+  "clientUrl": "https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+  "services": [
+    {
+      "name": "clubs",
+      "ingress": "internal"
+    },
+    {
+      "name": "events",
+      "ingress": "internal"
+    },
+    {
+      "name": "registration",
+      "ingress": "external",
+      "baseUrl": "https://registration.orangerock-10e38b5d.canadacentral.azurecontainerapps.io"
+    },
+    {
+      "name": "attendance",
+      "ingress": "external",
+      "baseUrl": "https://attendance.orangerock-10e38b5d.canadacentral.azurecontainerapps.io"
+    },
+    {
+      "name": "venues",
+      "ingress": "internal"
+    },
+    {
+      "name": "feedback",
+      "ingress": "internal"
+    },
+    {
+      "name": "profile",
+      "ingress": "external",
+      "baseUrl": "https://profile.orangerock-10e38b5d.canadacentral.azurecontainerapps.io"
+    }
+  ]
+}

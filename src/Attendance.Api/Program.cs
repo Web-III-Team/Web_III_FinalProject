@@ -7,6 +7,7 @@ using Attendance.Api.Services;
 using Microsoft.OpenApi;
 
 var builder = WebApplication.CreateBuilder(args);
+builder.AddServiceDefaults();
 builder.Services.AddServiceSecurity(builder.Configuration);
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(options => options.SwaggerDoc("v1", new OpenApiInfo
@@ -44,6 +45,7 @@ builder.Services.AddCors(options => options.AddPolicy("Client", policy =>
 }));
 
 var app = builder.Build();
+app.MapDefaultEndpoints();
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
@@ -54,9 +56,6 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 // Process liveness only: this is not a database readiness or authentication check.
-app.MapGet("/health", () => new HealthResponse("Attendance", "ok"))
-    .AllowAnonymous()
-    .WithName("AttendanceHealth").WithSummary("Check Attendance process liveness");
 
 app.MapGet("/access", (System.Security.Claims.ClaimsPrincipal user) =>
     new AccessResponse(user.FindFirst("sub")!.Value, ServiceSecurity.GetAllowedOperations(user)))

@@ -17,7 +17,18 @@ public partial class Program
     public static void Main(string[] args)
     {
         var builder = WebApplication.CreateBuilder(args);
+        builder.AddServiceDefaults();
         builder.Services.AddApiSecurity();
+        // Browser access for the Clubs & Events client. Nothing is allowed unless Cors:AllowedOrigins lists the
+        // client's origin; only the methods and headers that client sends are permitted.
+        builder.Services.AddCors();
+        builder.Services.AddOptions<Microsoft.AspNetCore.Cors.Infrastructure.CorsOptions>()
+            .Configure<IConfiguration>((options, configuration) =>
+            {
+                var origins = configuration.GetSection("Cors:AllowedOrigins").Get<string[]>() ?? [];
+                options.AddDefaultPolicy(policy => policy.WithOrigins(origins)
+                    .WithMethods("GET", "POST", "PATCH").WithHeaders("Authorization", "Content-Type"));
+            });
         builder.Services.AddScoped<IClubRepository>(services =>
         {
             var connectionString = services.GetRequiredService<IConfiguration>().GetConnectionString("ClubsDb");
@@ -70,6 +81,8 @@ public partial class Program
         });
 
         var app = builder.Build();
+        app.MapDefaultEndpoints();
+        app.UseCors();
         app.UseAuthentication();
         app.UseAuthorization();
         if (app.Environment.IsDevelopment())
@@ -79,10 +92,6 @@ public partial class Program
                 options.SwaggerEndpoint("/swagger/v1/swagger.json", "Clubs API v1"));
         }
 
-        app.MapGet("/health", () => TypedResults.Ok(new HealthResponse("Clubs", "ok")))
-            .AllowAnonymous()
-            .WithName("GetClubsHealth")
-            .WithSummary("Reports host liveness without checking database or dependency readiness.");
 
         // All service operations explicitly declare their public/protected classification.
         // Both policies require a nonblank validated sub before either handler executes.

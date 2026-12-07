@@ -1,0 +1,48 @@
+{
+  "exampleOnly": false,
+  "services": [
+    {
+      "baseUrl": "https://clubs.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+      "ingress": "external",
+      "name": "clubs"
+    },
+    {
+      "baseUrl": "https://events.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+      "ingress": "external",
+      "name": "events"
+    },
+    {
+      "baseUrl": "https://registration.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+      "ingress": "external",
+      "name": "registration"
+    },
+    {
+      "baseUrl": "https://attendance.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+      "ingress": "external",
+      "name": "attendance"
+    },
+    {
+      "baseUrl": "https://venues.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+      "ingress": "external",
+      "name": "venues"
+    },
+    {
+      "baseUrl": "https://feedback.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+      "ingress": "external",
+      "name": "feedback"
+    },
+    {
+      "baseUrl": "https://profile.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+      "ingress": "external",
+      "name": "profile"
+    }
+  ],
+  "sourceRevision": "7f5ee7689d3f23ac1586ee1f34cad278d5ad7159",
+  "clientUrl": "https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+  "clientUrls": {
+    "feedback-client": "https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "client": "https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "clubs-client": "https://clubs-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io",
+    "venues-client": "https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io"
+  }
+}

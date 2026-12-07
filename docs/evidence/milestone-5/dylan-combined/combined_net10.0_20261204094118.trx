@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="81140c53-bc09-4663-afc0-74caaf2a0dca" name="dylan@MSI 2026-12-04 09:41:17" runUser="MSI\dylan" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-04T09:41:17.9070177-05:00" queuing="2026-12-04T09:41:17.9070186-05:00" start="2026-12-04T09:41:10.4913423-05:00" finish="2026-12-04T09:41:17.9168553-05:00" />
+  <TestSettings name="default" id="1ad43a10-95c6-4eec-a536-86ed4f5fd469">
+    <Deployment runDeploymentRoot="dylan_MSI_2026-12-04_09_41_17" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="1bfdca33-0b84-47bc-965b-0f7b2023886c" testId="d4b2b38a-1ad5-2c2c-2053-fbd07ce8da33" testName="Attendance.UnitTests.CheckInSessionTests.EmptyEventIdIsRejected" computerName="MSI" duration="00:00:00.0015218" startTime="2026-12-04T09:41:17.4934472-05:00" endTime="2026-12-04T09:41:17.4937628-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1bfdca33-0b84-47bc-965b-0f7b2023886c" />
+    <UnitTestResult executionId="38685150-952d-4cd4-aeb5-f555a25b2652" testId="d2b49502-94dc-0f93-935f-b6ee436ea944" testName="Attendance.UnitTests.CheckInSessionTests.CloseIsIdempotentAndPreservesFirstTimestamp" computerName="MSI" duration="00:00:01.1828391" startTime="2026-12-04T09:41:16.3419693-05:00" endTime="2026-12-04T09:41:17.4695076-05:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="38685150-952d-4cd4-aeb5-f555a25b2652" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Attendance.UnitTests.CheckInSessionTests.CloseIsIdempotentAndPreservesFirstTimestamp" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\attendance.unittests\bin\debug\net10.0\attendance.unittests.dll" id="d2b49502-94dc-0f93-935f-b6ee436ea944">
+      <Execution id="38685150-952d-4cd4-aeb5-f555a25b2652" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.UnitTests.CheckInSessionTests" name="CloseIsIdempotentAndPreservesFirstTimestamp" />
+    </UnitTest>
+    <UnitTest name="Attendance.UnitTests.CheckInSessionTests.EmptyEventIdIsRejected" storage="c:\users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\attendance.unittests\bin\debug\net10.0\attendance.unittests.dll" id="d4b2b38a-1ad5-2c2c-2053-fbd07ce8da33">
+      <Execution id="1bfdca33-0b84-47bc-965b-0f7b2023886c" />
+      <TestMethod codeBase="C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-dylan-combined\tests\Attendance.UnitTests\bin\Debug\net10.0\Attendance.UnitTests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Attendance.UnitTests.CheckInSessionTests" name="EmptyEventIdIsRejected" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="d4b2b38a-1ad5-2c2c-2053-fbd07ce8da33" executionId="1bfdca33-0b84-47bc-965b-0f7b2023886c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d2b49502-94dc-0f93-935f-b6ee436ea944" executionId="38685150-952d-4cd4-aeb5-f555a25b2652" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="2" executed="2" passed="2" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.11)&#xD;
+[xUnit.net 00:00:02.42]   Discovering: Attendance.UnitTests&#xD;
+[xUnit.net 00:00:02.57]   Discovered:  Attendance.UnitTests&#xD;
+[xUnit.net 00:00:02.61]   Starting:    Attendance.UnitTests&#xD;
+[xUnit.net 00:00:03.91]   Finished:    Attendance.UnitTests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

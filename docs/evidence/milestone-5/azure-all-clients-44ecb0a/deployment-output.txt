@@ -1,0 +1,8 @@
+Actual command: dotnet aspire deploy --apphost src/AppHost/AppHost.csproj --environment Production --clear-cache --non-interactive --nologo
+Source: 44ecb0a18f762301ebc0285fc074e868a0fddb14
+Result: exit 0; December 6, 2026 America/Toronto (image tag UTC 20261207032249)
+Resources: four frontends and seven public HTTPS APIs in existing acaenv-m5-standard
+Image tag: aspire-deploy-20261207032249
+No database migration, data seed, network expansion, subscription upgrade, role grant or rate-limit change performed.
+Raw private log: ignored .artifacts/all-clients-deploy-private.log
+This is a sanitized actual-result summary, not a verbatim transcript.

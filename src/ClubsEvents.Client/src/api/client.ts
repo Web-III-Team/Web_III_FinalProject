@@ -1,4 +1,5 @@
 import { isUuid, type Club, type Eligibility, type EventRecord, type OrganizerAssignment, type WorkspaceApi } from './types';
+import { setting } from '../config';
 
 export class ApiError extends Error {
   constructor(public readonly status: number, public readonly code: string, message: string) { super(message); this.name = 'ApiError'; }
@@ -65,8 +66,21 @@ function apiBase(value: string): string {
   return url.href.replace(/\/$/, '');
 }
 
+/**
+ * Where the Clubs and Events APIs live. Development keeps the Vite proxy paths (/api/clubs, /api/events) unless a URL
+ * is set; production uses the absolute HTTPS URLs from /runtime-config.js and fails if they are missing, so a deployed
+ * client never silently calls a same-origin path that doesn't exist.
+ */
+export function defaultApiBases(): { clubs: string; events: string } {
+  const clubs = setting('VITE_CLUBS_API_URL');
+  const events = setting('VITE_EVENTS_API_URL');
+  if (import.meta.env.DEV) return { clubs: clubs || '/api/clubs', events: events || '/api/events' };
+  if (!clubs || !events) throw new Error('The Clubs and Events service addresses are not configured.');
+  return { clubs, events };
+}
+
 export function createWorkspaceApi(getAccessToken: () => Promise<string | null>,
-  bases = { clubs: import.meta.env.VITE_CLUBS_API_URL || '/api/clubs', events: import.meta.env.VITE_EVENTS_API_URL || '/api/events' }): WorkspaceApi {
+  bases = defaultApiBases()): WorkspaceApi {
   const urls = { clubs: apiBase(bases.clubs), events: apiBase(bases.events) };
   async function request<T>(parse: (value: unknown) => T, service: keyof typeof urls, path: string, method = 'GET', body?: unknown): Promise<T> {
     const token = await getAccessToken();

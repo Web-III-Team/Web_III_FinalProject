@@ -4,11 +4,12 @@ using System.Net.Http.Json;
 using Attendance.Api.Contracts;
 using Attendance.Domain.Entities;
 using Attendance.Domain.Services;
+using ClubEvents.Contracts.Registration;
 
 namespace Attendance.Api.Services;
 
 public sealed class AttendanceService(IAttendanceRecordRepository records, IHttpClientFactory clients,
-    IConfiguration config, TimeProvider clock)
+    IConfiguration config, TimeProvider clock, IHostEnvironment environment)
 {
     public async Task<(AttendanceResponse? Value, ApiErrorResponse? Error)> CheckInAsync(
         Guid eventId, Guid registrationId, string accessToken, CancellationToken ct)
@@ -17,9 +18,10 @@ public sealed class AttendanceService(IAttendanceRecordRepository records, IHttp
             return (null, new(400, "Event and registration IDs are required.", "invalid_check_in"));
         var baseUrl = config["Registration:BaseUrl"];
         if (!Uri.TryCreate(baseUrl, UriKind.Absolute, out var uri) ||
-            (uri.Scheme != Uri.UriSchemeHttps && !(uri.Scheme == Uri.UriSchemeHttp && uri.Host == "localhost")))
+            (uri.Scheme != Uri.UriSchemeHttps && !(uri.Scheme == Uri.UriSchemeHttp && uri.Host == "localhost")
+                && !environment.IsLocalAspireEndpoint(uri, "registration")))
             return (null, new(503, "Registration is not configured.", "dependency_unavailable"));
-        RegistrationInfo? registration;
+        RegistrationLookupContract? registration;
         try
         {
             using var client = clients.CreateClient("Registration");
@@ -33,7 +35,7 @@ public sealed class AttendanceService(IAttendanceRecordRepository records, IHttp
                 return (null, new(403, "Registration access denied.", "registration_access_denied"));
             if (!response.IsSuccessStatusCode)
                 return (null, new(503, "Registration is unavailable.", "dependency_unavailable"));
-            registration = await response.Content.ReadFromJsonAsync<RegistrationInfo>(cancellationToken: ct);
+            registration = await response.Content.ReadFromJsonAsync<RegistrationLookupContract>(cancellationToken: ct);
         }
         catch (OperationCanceledException) when (ct.IsCancellationRequested) { throw; }
         catch (Exception e) when (e is HttpRequestException or TaskCanceledException or System.Text.Json.JsonException)
@@ -58,5 +60,4 @@ public sealed class AttendanceService(IAttendanceRecordRepository records, IHttp
     }
     private static AttendanceResponse Map(AttendanceRecord x) =>
         new(x.Id, x.EventId, x.RegistrationId, x.StudentId, x.CheckedInAt);
-    private sealed record RegistrationInfo(Guid Id, Guid EventId, Guid StudentId, string Status);
 }

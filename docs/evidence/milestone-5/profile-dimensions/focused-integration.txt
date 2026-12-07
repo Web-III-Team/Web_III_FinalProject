@@ -1,0 +1,13 @@
+  Determining projects to restore...
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Profile.Domain\Profile.Domain.csproj (in 138 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Profile.IntegrationTests\Profile.IntegrationTests.csproj (in 475 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Profile.Data\Profile.Data.csproj (in 486 ms).
+  Restored C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Profile.Api\Profile.Api.csproj (in 486 ms).
+  Profile.Domain -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Profile.Domain\bin\Debug\net10.0\Profile.Domain.dll
+  Profile.Data -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Profile.Data\bin\Debug\net10.0\Profile.Data.dll
+  Profile.Api -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\src\Profile.Api\bin\Debug\net10.0\Profile.Api.dll
+  Profile.IntegrationTests -> C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Profile.IntegrationTests\bin\Debug\net10.0\Profile.IntegrationTests.dll
+Test run for C:\Users\dylan\.codex\visualizations\2026\10\08\01a11c63-7abe-7fa2-8693-6c4b53ee35e9\m5-profile-dimensions\tests\Profile.IntegrationTests\bin\Debug\net10.0\Profile.IntegrationTests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:    64, Skipped:     0, Total:    64, Duration: 1 s - Profile.IntegrationTests.dll (net10.0)

@@ -1,0 +1,105 @@
+{
+  "base": "e52659e",
+  "checkpoint": "M5-01 ServiceDefaults",
+  "passed": 776,
+  "failed": 0,
+  "skipped": 16,
+  "projects": [
+    {
+      "file": "m5-verified_net10.0_20261204091213.trx",
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091214.trx",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091215.trx",
+      "passed": 20,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091217.trx",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091219.trx",
+      "passed": 50,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091221.trx",
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091222.trx",
+      "passed": 36,
+      "failed": 0,
+      "skipped": 4
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091223.trx",
+      "passed": 74,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091224.trx",
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091225.trx",
+      "passed": 38,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091226.trx",
+      "passed": 45,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091228.trx",
+      "passed": 71,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091229.trx",
+      "passed": 75,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091232.trx",
+      "passed": 110,
+      "failed": 0,
+      "skipped": 6
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091233.trx",
+      "passed": 163,
+      "failed": 0,
+      "skipped": 6
+    },
+    {
+      "file": "m5-verified_net10.0_20261204091241.trx",
+      "passed": 58,
+      "failed": 0,
+      "skipped": 0
+    }
+  ]
+}

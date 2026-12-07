@@ -1,0 +1,4 @@
+# Local operator client only; not an application service or deployed database.
+FROM postgres:17
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates \
+    && rm -rf /var/lib/apt/lists/*

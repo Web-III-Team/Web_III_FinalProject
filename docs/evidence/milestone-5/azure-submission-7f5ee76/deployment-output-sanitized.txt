@@ -1,0 +1,456 @@
+Actual CLI output with credential/account identifier redaction. Command and source are in deployment-output.txt.
+
+🛠️ Executing step deploy
+🛠️ Building AppHost... src\AppHost\AppHost.csproj
+00:37:41 (validate-compute-environments) → Starting validate-compute-environments...
+00:37:41 (validate-compute-environments) ✓ validate-compute-environments completed successfully
+00:37:41 (azure-prepare-resources) → Starting azure-prepare-resources...
+00:37:41 (azure-prepare-resources) ✓ azure-prepare-resources completed successfully
+00:37:41 (validate-azure-container-apps) → Starting validate-azure-container-apps...
+00:37:41 (validate-azure-container-apps) ✓ validate-azure-container-apps completed successfully
+00:37:41 (prepare-azure-container-apps-aca-env) → Starting prepare-azure-container-apps-aca-env...
+00:37:41 (prepare-azure-container-apps-aca-env) i [INF] HTTP endpoints will use HTTPS (port 443) in Azure Container Apps: clubs:http, events:http, 
+registration:http, attendance:http, venues:http, feedback:http, profile:http, client:http, venues-client:http, feedback-client:http, clubs-client:http. To opt 
+out, use .WithHttpsUpgrade(false) on the container app environment.
+00:37:41 (prepare-azure-container-apps-aca-env) ✓ prepare-azure-container-apps-aca-env completed successfully
+00:37:41 (before-start) → Starting before-start...
+00:37:41 (before-start) ✓ before-start completed successfully
+00:37:41 (pipeline-execution) → Starting pipeline-execution...
+00:37:41 (validate-build-only-container-references) → Starting validate-build-only-container-references...
+00:37:41 (process-parameters) → Starting process-parameters...
+00:37:41 (validate-build-only-container-references) ✓ validate-build-only-container-references completed successfully
+00:37:41 (check-container-runtime) → Starting check-container-runtime...
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:41 (process-parameters) i [INF] 19 parameter values saved to deployment state.
+00:37:41 (process-parameters) ✓ process-parameters completed successfully
+00:37:41 (deploy-prereq) → Starting deploy-prereq...
+00:37:41 (build-prereq) → Starting build-prereq...
+00:37:41 (build-prereq) ✓ build-prereq completed successfully
+00:37:41 (deploy-prereq) i [INF] Initializing deployment for environment 'Production'
+00:37:41 (deploy-prereq) i [INF] Clearing deployment state due to --clear-cache flag.
+00:37:41 (deploy-prereq) i [INF] Setting default deploy tag 'aspire-deploy-20261207053741' for compute resource(s).
+00:37:41 (deploy-prereq) ✓ deploy-prereq completed successfully
+00:37:41 (build-clubs) → Starting build-clubs...
+00:37:41 (build-events) → Starting build-events...
+00:37:41 (validate-azure-login) → Starting validate-azure-login...
+00:37:41 (build-registration) → Starting build-registration...
+00:37:41 (build-attendance) → Starting build-attendance...
+00:37:41 (build-venues) → Starting build-venues...
+00:37:41 (build-feedback) → Starting build-feedback...
+00:37:41 (build-profile) → Starting build-profile...
+00:37:41 (build-attendance) i [INF] Building container image for resource attendance
+00:37:41 (build-profile) i [INF] Building container image for resource profile
+00:37:41 (build-events) i [INF] Building container image for resource events
+00:37:41 (build-feedback) i [INF] Building container image for resource feedback
+00:37:41 (build-registration) i [INF] Building container image for resource registration
+00:37:41 (build-venues) i [INF] Building container image for resource venues
+00:37:41 (build-clubs) i [INF] Building container image for resource clubs
+00:37:46 (validate-azure-login) ✓ Azure authentication validated successfully
+00:37:46 (create-provisioning-context) → Starting create-provisioning-context...
+00:37:46 (create-provisioning-context) i [INF] Using AzureCliCredential for provisioning.
+00:37:48 (check-container-runtime) i [INF] Container runtime auto-detected: Docker (docker).
+00:37:48 (check-container-runtime) ✓ check-container-runtime completed successfully
+00:37:48 (build-feedback-client) → Starting build-feedback-client...
+00:37:48 (build-clubs-client) → Starting build-clubs-client...
+00:37:48 (build-feedback) i [INF] Building image: feedback
+00:37:48 (build-venues-client) → Starting build-venues-client...
+00:37:48 (build-client) → Starting build-client...
+00:37:48 (build-feedback-client) i [INF] Building container image for resource feedback-client
+00:37:48 (build-venues-client) i [INF] Building container image for resource venues-client
+00:37:48 (build-clubs-client) i [INF] Building container image for resource clubs-client
+00:37:48 (build-client) i [INF] Building container image for resource client
+00:37:48 (build-feedback-client) i [INF] Building image: feedback-client
+00:37:48 (build-clubs-client) i [INF] Building image: clubs-client
+00:37:48 (build-client) i [INF] Building image: client
+00:37:48 (build-venues-client) i [INF] Building image: venues-client
+00:37:50 (create-provisioning-context) i [INF] Default subscription: Azure for Students (/subscriptions/[REDACTED_IDENTIFIER])
+00:37:50 (create-provisioning-context) i [INF] Tenant: [REDACTED_IDENTIFIER]
+00:37:52 (build-venues-client) i [INF] Building image for venues-client completed
+00:37:52 (build-venues-client) ✓ build-venues-client completed successfully
+00:37:52 (build-feedback-client) i [INF] Building image for feedback-client completed
+00:37:52 (build-feedback-client) ✓ build-feedback-client completed successfully
+00:37:52 (build-client) i [INF] Building image for client completed
+00:37:52 (build-client) ✓ build-client completed successfully
+00:37:53 (create-provisioning-context) i [INF] Using existing resource group rg-webiii-m5.
+00:37:53 (create-provisioning-context) i [INF] Skipping deployment state save due to --clear-cache flag
+00:37:53 (create-provisioning-context) ✓ create-provisioning-context completed successfully
+00:37:53 (provision-aca-env-acr) → Starting provision-aca-env-acr...
+00:37:53 (provision-aca-env-acr) → Deploying aca-env-acr
+00:37:59 (build-feedback) i [INF] Building image for feedback completed
+00:37:59 (build-events) i [INF] Building image: events
+00:37:59 (build-feedback) ✓ build-feedback completed successfully
+00:38:01 (build-clubs-client) i [INF] Building image for clubs-client completed
+00:38:01 (build-clubs-client) ✓ build-clubs-client completed successfully
+00:38:01 (provision-aca-env-acr) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:01 (provision-aca-env-acr) ✓ Successfully provisioned aca-env-acr (7.9s)
+00:38:01 (provision-aca-env-acr) ✓ provision-aca-env-acr completed successfully
+00:38:01 (provision-aca-env) → Starting provision-aca-env...
+00:38:01 (provision-aca-env) → Deploying aca-env
+00:38:01 (login-to-acr-aca-env-acr) → Starting login-to-acr-aca-env-acr...
+00:38:01 (login-to-acr-aca-env-acr) → Logging in to acaenvacruzvmrf7efctne
+00:38:04 (login-to-acr-aca-env-acr) i [INF] Start processing HTTP request POST https://acaenvacruzvmrf7efctne.azurecr.io/oauth2/exchange
+00:38:04 (login-to-acr-aca-env-acr) i [INF] Sending HTTP request POST https://acaenvacruzvmrf7efctne.azurecr.io/oauth2/exchange
+00:38:04 (login-to-acr-aca-env-acr) i [INF] Received HTTP response headers after 162.7783ms - 200
+00:38:04 (login-to-acr-aca-env-acr) i [INF] End processing HTTP request after 180.7751ms - 200
+00:38:04 (login-to-acr-aca-env-acr) i [INF] Docker login to acaenvacruzvmrf7efctne.azurecr.io succeeded.
+00:38:04 (login-to-acr-aca-env-acr) ✓ Successfully logged in to acaenvacruzvmrf7efctne.azurecr.io (2.8s)
+00:38:04 (login-to-acr-aca-env-acr) ✓ login-to-acr-aca-env-acr completed successfully
+00:38:04 (push-prereq) → Starting push-prereq...
+00:38:04 (push-prereq) ✓ push-prereq completed successfully
+00:38:04 (push-venues-client) → Starting push-venues-client...
+00:38:04 (push-clubs-client) → Starting push-clubs-client...
+00:38:04 (push-feedback) → Starting push-feedback...
+00:38:04 (push-feedback-client) → Starting push-feedback-client...
+00:38:04 (push-client) → Starting push-client...
+00:38:04 (push-client) → Pushing client to acaenvacruzvmrf7efctne
+00:38:04 (push-feedback) → Pushing feedback to acaenvacruzvmrf7efctne
+00:38:04 (push-clubs-client) → Pushing clubs-client to acaenvacruzvmrf7efctne
+00:38:04 (push-feedback-client) → Pushing feedback-client to acaenvacruzvmrf7efctne
+00:38:04 (push-venues-client) → Pushing venues-client to acaenvacruzvmrf7efctne
+00:38:04 (push-feedback) i [INF] Docker tag for feedback -> acaenvacruzvmrf7efctne.azurecr.io/feedback:aspire-deploy-20261207053741 succeeded.
+00:38:04 (push-client) i [INF] Docker tag for client:cf87af71dacffe774968e3e1fdbdbd1ea7dfcd5d -> 
+acaenvacruzvmrf7efctne.azurecr.io/client:aspire-deploy-20261207053741 succeeded.
+00:38:04 (push-feedback-client) i [INF] Docker tag for feedback-client:dbb38f3423c6f5f533e654ffd143f46ceaef304a -> 
+acaenvacruzvmrf7efctne.azurecr.io/feedback-client:aspire-deploy-20261207053741 succeeded.
+00:38:05 (push-venues-client) i [INF] Docker tag for venues-client:0cfcf52eb17545f8be37d508941b2a34f7ad3614 -> 
+acaenvacruzvmrf7efctne.azurecr.io/venues-client:aspire-deploy-20261207053741 succeeded.
+00:38:05 (push-clubs-client) i [INF] Docker tag for clubs-client:3c4f221b21dbdf54ac391b881508d7a64db5f4e4 -> 
+acaenvacruzvmrf7efctne.azurecr.io/clubs-client:aspire-deploy-20261207053741 succeeded.
+00:38:07 (push-feedback) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/feedback:aspire-deploy-20261207053741 succeeded.
+00:38:07 (push-feedback) ✓ Successfully pushed feedback to acaenvacruzvmrf7efctne.azurecr.io/feedback:aspire-deploy-20261207053741 (2.5s)
+00:38:07 (push-feedback) ✓ push-feedback completed successfully
+00:38:07 (push-client) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/client:aspire-deploy-20261207053741 succeeded.
+00:38:07 (push-client) ✓ Successfully pushed client to acaenvacruzvmrf7efctne.azurecr.io/client:aspire-deploy-20261207053741 (3.2s)
+00:38:07 (push-client) ✓ push-client completed successfully
+00:38:07 (push-venues-client) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/venues-client:aspire-deploy-20261207053741 succeeded.
+00:38:07 (push-venues-client) ✓ Successfully pushed venues-client to acaenvacruzvmrf7efctne.azurecr.io/venues-client:aspire-deploy-20261207053741 (3.3s)
+00:38:07 (push-venues-client) ✓ push-venues-client completed successfully
+00:38:08 (push-feedback-client) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/feedback-client:aspire-deploy-20261207053741 succeeded.
+00:38:08 (push-feedback-client) ✓ Successfully pushed feedback-client to acaenvacruzvmrf7efctne.azurecr.io/feedback-client:aspire-deploy-20261207053741 (3.4s)
+00:38:08 (push-feedback-client) ✓ push-feedback-client completed successfully
+00:38:08 (push-clubs-client) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/clubs-client:aspire-deploy-20261207053741 succeeded.
+00:38:08 (push-clubs-client) ✓ Successfully pushed clubs-client to acaenvacruzvmrf7efctne.azurecr.io/clubs-client:aspire-deploy-20261207053741 (3.8s)
+00:38:08 (push-clubs-client) ✓ push-clubs-client completed successfully
+00:38:09 (build-events) i [INF] Building image for events completed
+00:38:09 (build-profile) i [INF] Building image: profile
+00:38:09 (build-events) ✓ build-events completed successfully
+00:38:09 (push-events) → Starting push-events...
+00:38:09 (push-events) → Pushing events to acaenvacruzvmrf7efctne
+00:38:09 (push-events) i [INF] Docker tag for events -> acaenvacruzvmrf7efctne.azurecr.io/events:aspire-deploy-20261207053741 succeeded.
+00:38:11 (provision-aca-env) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:11 (provision-aca-env) ✓ Successfully provisioned aca-env (9.2s)
+00:38:11 (provision-aca-env) ✓ provision-aca-env completed successfully
+00:38:11 (provision-clubs-client-containerapp) → Starting provision-clubs-client-containerapp...
+00:38:11 (provision-venues-client-containerapp) → Starting provision-venues-client-containerapp...
+00:38:11 (provision-feedback-containerapp) → Starting provision-feedback-containerapp...
+00:38:11 (provision-venues-client-containerapp) → Deploying venues-client-containerapp
+00:38:11 (provision-clubs-client-containerapp) → Deploying clubs-client-containerapp
+00:38:11 (provision-feedback-containerapp) → Deploying feedback-containerapp
+00:38:11 (provision-feedback-client-containerapp) → Starting provision-feedback-client-containerapp...
+00:38:11 (provision-feedback-client-containerapp) → Deploying feedback-client-containerapp
+00:38:11 (provision-client-containerapp) → Starting provision-client-containerapp...
+00:38:11 (provision-client-containerapp) → Deploying client-containerapp
+00:38:11 (push-events) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/events:aspire-deploy-20261207053741 succeeded.
+00:38:11 (push-events) ✓ Successfully pushed events to acaenvacruzvmrf7efctne.azurecr.io/events:aspire-deploy-20261207053741 (2.0s)
+00:38:11 (push-events) ✓ push-events completed successfully
+00:38:11 (provision-events-containerapp) → Starting provision-events-containerapp...
+00:38:11 (provision-events-containerapp) → Deploying events-containerapp
+00:38:18 (build-profile) i [INF] Building image for profile completed
+00:38:18 (build-registration) i [INF] Building image: registration
+00:38:18 (build-profile) ✓ build-profile completed successfully
+00:38:18 (push-profile) → Starting push-profile...
+00:38:18 (push-profile) → Pushing profile to acaenvacruzvmrf7efctne
+00:38:18 (push-profile) i [INF] Docker tag for profile -> acaenvacruzvmrf7efctne.azurecr.io/profile:aspire-deploy-20261207053741 succeeded.
+00:38:20 (push-profile) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/profile:aspire-deploy-20261207053741 succeeded.
+00:38:20 (push-profile) ✓ Successfully pushed profile to acaenvacruzvmrf7efctne.azurecr.io/profile:aspire-deploy-20261207053741 (2.1s)
+00:38:20 (push-profile) ✓ push-profile completed successfully
+00:38:20 (provision-profile-containerapp) → Starting provision-profile-containerapp...
+00:38:20 (provision-profile-containerapp) → Deploying profile-containerapp
+00:38:26 (build-registration) i [INF] Building image for registration completed
+00:38:26 (build-registration) ✓ build-registration completed successfully
+00:38:26 (build-venues) i [INF] Building image: venues
+00:38:26 (push-registration) → Starting push-registration...
+00:38:26 (push-registration) → Pushing registration to acaenvacruzvmrf7efctne
+00:38:26 (push-registration) i [INF] Docker tag for registration -> acaenvacruzvmrf7efctne.azurecr.io/registration:aspire-deploy-20261207053741 succeeded.
+00:38:28 (push-registration) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/registration:aspire-deploy-20261207053741 succeeded.
+00:38:28 (push-registration) ✓ Successfully pushed registration to acaenvacruzvmrf7efctne.azurecr.io/registration:aspire-deploy-20261207053741 (1.9s)
+00:38:28 (push-registration) ✓ push-registration completed successfully
+00:38:28 (provision-registration-containerapp) → Starting provision-registration-containerapp...
+00:38:28 (provision-registration-containerapp) → Deploying registration-containerapp
+00:38:33 (build-venues) i [INF] Building image for venues completed
+00:38:33 (build-venues) ✓ build-venues completed successfully
+00:38:33 (build-attendance) i [INF] Building image: attendance
+00:38:33 (push-venues) → Starting push-venues...
+00:38:33 (push-venues) → Pushing venues to acaenvacruzvmrf7efctne
+00:38:33 (push-venues) i [INF] Docker tag for venues -> acaenvacruzvmrf7efctne.azurecr.io/venues:aspire-deploy-20261207053741 succeeded.
+00:38:35 (provision-clubs-client-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:35 (provision-clubs-client-containerapp) ✓ Successfully provisioned clubs-client-containerapp (24.1s)
+00:38:35 (provision-clubs-client-containerapp) ✓ provision-clubs-client-containerapp completed successfully
+00:38:35 (print-clubs-client-summary) → Starting print-clubs-client-summary...
+00:38:35 (print-clubs-client-summary) i [INF] Successfully deployed clubs-client to https://clubs-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/clubs-
+client/overview)
+00:38:35 (print-clubs-client-summary) ✓ print-clubs-client-summary completed successfully
+00:38:35 (provision-feedback-client-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:35 (provision-feedback-client-containerapp) ✓ Successfully provisioned feedback-client-containerapp (24.1s)
+00:38:35 (provision-feedback-client-containerapp) ✓ provision-feedback-client-containerapp completed successfully
+00:38:35 (print-feedback-client-summary) → Starting print-feedback-client-summary...
+00:38:35 (print-feedback-client-summary) i [INF] Successfully deployed feedback-client to 
+https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/feedba
+ck-client/overview)
+00:38:35 (print-feedback-client-summary) ✓ print-feedback-client-summary completed successfully
+00:38:35 (provision-client-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:35 (provision-client-containerapp) ✓ Successfully provisioned client-containerapp (24.5s)
+00:38:35 (provision-client-containerapp) ✓ provision-client-containerapp completed successfully
+00:38:35 (print-client-summary) → Starting print-client-summary...
+00:38:35 (print-client-summary) i [INF] Successfully deployed client to https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/client
+/overview)
+00:38:35 (print-client-summary) ✓ print-client-summary completed successfully
+00:38:35 (push-venues) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/venues:aspire-deploy-20261207053741 succeeded.
+00:38:35 (push-venues) ✓ Successfully pushed venues to acaenvacruzvmrf7efctne.azurecr.io/venues:aspire-deploy-20261207053741 (2.3s)
+00:38:35 (push-venues) ✓ push-venues completed successfully
+00:38:35 (provision-venues-containerapp) → Starting provision-venues-containerapp...
+00:38:35 (provision-venues-containerapp) → Deploying venues-containerapp
+00:38:35 (provision-events-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:35 (provision-events-containerapp) ✓ Successfully provisioned events-containerapp (24.7s)
+00:38:35 (provision-events-containerapp) ✓ provision-events-containerapp completed successfully
+00:38:35 (print-events-summary) → Starting print-events-summary...
+00:38:35 (print-events-summary) i [INF] Successfully deployed events to https://events.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/events
+/overview)
+00:38:35 (print-events-summary) ✓ print-events-summary completed successfully
+00:38:35 (provision-feedback-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:35 (provision-feedback-containerapp) ✓ Successfully provisioned feedback-containerapp (24.9s)
+00:38:35 (provision-feedback-containerapp) ✓ provision-feedback-containerapp completed successfully
+00:38:35 (print-feedback-summary) → Starting print-feedback-summary...
+00:38:35 (print-feedback-summary) i [INF] Successfully deployed feedback to https://feedback.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/feedba
+ck/overview)
+00:38:35 (print-feedback-summary) ✓ print-feedback-summary completed successfully
+00:38:40 (build-attendance) i [INF] Building image for attendance completed
+00:38:40 (build-attendance) ✓ build-attendance completed successfully
+00:38:40 (build-clubs) i [INF] Building image: clubs
+00:38:40 (push-attendance) → Starting push-attendance...
+00:38:40 (push-attendance) → Pushing attendance to acaenvacruzvmrf7efctne
+00:38:41 (push-attendance) i [INF] Docker tag for attendance -> acaenvacruzvmrf7efctne.azurecr.io/attendance:aspire-deploy-20261207053741 succeeded.
+00:38:42 (push-attendance) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/attendance:aspire-deploy-20261207053741 succeeded.
+00:38:42 (push-attendance) ✓ Successfully pushed attendance to acaenvacruzvmrf7efctne.azurecr.io/attendance:aspire-deploy-20261207053741 (2.0s)
+00:38:42 (push-attendance) ✓ push-attendance completed successfully
+00:38:42 (provision-attendance-containerapp) → Starting provision-attendance-containerapp...
+00:38:42 (provision-attendance-containerapp) → Deploying attendance-containerapp
+00:38:45 (provision-profile-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:45 (provision-profile-containerapp) ✓ Successfully provisioned profile-containerapp (24.8s)
+00:38:45 (provision-profile-containerapp) ✓ provision-profile-containerapp completed successfully
+00:38:45 (print-profile-summary) → Starting print-profile-summary...
+00:38:45 (print-profile-summary) i [INF] Successfully deployed profile to https://profile.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/profil
+e/overview)
+00:38:45 (print-profile-summary) ✓ print-profile-summary completed successfully
+00:38:47 (build-clubs) i [INF] Building image for clubs completed
+00:38:47 (build-clubs) ✓ build-clubs completed successfully
+00:38:47 (push-clubs) → Starting push-clubs...
+00:38:47 (push-clubs) → Pushing clubs to acaenvacruzvmrf7efctne
+00:38:47 (push-clubs) i [INF] Docker tag for clubs -> acaenvacruzvmrf7efctne.azurecr.io/clubs:aspire-deploy-20261207053741 succeeded.
+00:38:49 (push-clubs) i [INF] Docker push for acaenvacruzvmrf7efctne.azurecr.io/clubs:aspire-deploy-20261207053741 succeeded.
+00:38:49 (push-clubs) ✓ Successfully pushed clubs to acaenvacruzvmrf7efctne.azurecr.io/clubs:aspire-deploy-20261207053741 (1.8s)
+00:38:49 (push-clubs) ✓ push-clubs completed successfully
+00:38:49 (provision-clubs-containerapp) → Starting provision-clubs-containerapp...
+00:38:49 (provision-clubs-containerapp) → Deploying clubs-containerapp
+00:38:51 (provision-venues-client-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:51 (provision-venues-client-containerapp) ✓ Successfully provisioned venues-client-containerapp (40.6s)
+00:38:51 (provision-venues-client-containerapp) ✓ provision-venues-client-containerapp completed successfully
+00:38:51 (print-venues-client-summary) → Starting print-venues-client-summary...
+00:38:51 (print-venues-client-summary) i [INF] Successfully deployed venues-client to 
+https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/venues
+-client/overview)
+00:38:51 (print-venues-client-summary) ✓ print-venues-client-summary completed successfully
+00:38:52 (provision-registration-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:52 (provision-registration-containerapp) ✓ Successfully provisioned registration-containerapp (23.8s)
+00:38:52 (provision-registration-containerapp) ✓ provision-registration-containerapp completed successfully
+00:38:52 (print-registration-summary) → Starting print-registration-summary...
+00:38:52 (print-registration-summary) i [INF] Successfully deployed registration to https://registration.orangerock-10e38b5d.canadacentral.azurecontainerapps.io
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/regist
+ration/overview)
+00:38:52 (print-registration-summary) ✓ print-registration-summary completed successfully
+00:38:59 (provision-venues-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:38:59 (provision-venues-containerapp) ✓ Successfully provisioned venues-containerapp (23.7s)
+00:38:59 (provision-venues-containerapp) ✓ provision-venues-containerapp completed successfully
+00:38:59 (print-venues-summary) → Starting print-venues-summary...
+00:38:59 (print-venues-summary) i [INF] Successfully deployed venues to https://venues.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/venues
+/overview)
+00:38:59 (print-venues-summary) ✓ print-venues-summary completed successfully
+00:39:07 (provision-attendance-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:39:07 (provision-attendance-containerapp) ✓ Successfully provisioned attendance-containerapp (24.8s)
+00:39:07 (provision-attendance-containerapp) ✓ provision-attendance-containerapp completed successfully
+00:39:07 (print-attendance-summary) → Starting print-attendance-summary...
+00:39:07 (print-attendance-summary) i [INF] Successfully deployed attendance to https://attendance.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/attend
+ance/overview)
+00:39:07 (print-attendance-summary) ✓ print-attendance-summary completed successfully
+00:39:29 (provision-clubs-containerapp) i [INF] Skipping deployment state save due to --clear-cache flag
+00:39:29 (provision-clubs-containerapp) ✓ Successfully provisioned clubs-containerapp (39.8s)
+00:39:29 (provision-clubs-containerapp) ✓ provision-clubs-containerapp completed successfully
+00:39:29 (provision-azure-bicep-resources) → Starting provision-azure-bicep-resources...
+00:39:29 (provision-azure-bicep-resources) ✓ provision-azure-bicep-resources completed successfully
+00:39:29 (print-clubs-summary) → Starting print-clubs-summary...
+00:39:29 (print-clubs-summary) i [INF] Successfully deployed clubs to https://clubs.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/clubs/
+overview)
+00:39:29 (print-clubs-summary) ✓ print-clubs-summary completed successfully
+00:39:29 (deploy) → Starting deploy...
+00:39:29 (deploy) ✓ deploy completed successfully
+00:39:29 (pipeline-execution) ✓ Completed successfully
+------------------------------------------------------------
+✓ 63/63 steps succeeded • Total time: 1m 48s
+
+Steps Summary:
+                Step timeline:                                          0s                      1m 48s
+                                                                        │───────┬──────┬─────┬───────│
+      5.24ms  ✓ validate-compute-environments                           │╴                           │
+     12.88ms  ✓   azure-prepare-resources                               │╴                           │
+      0.77ms  ✓     validate-azure-container-apps                       │╴                           │
+     10.06ms  ✓       prepare-azure-container-apps-aca-env              │╴                           │
+      1.19ms  ✓         before-start                                    │╴                           │
+      1m 48s  ✓ pipeline-execution                                      │╶──────────────────────────╴│
+      1.73ms  ✓ validate-build-only-container-references                │╴                           │
+     40.57ms  ✓ process-parameters                                      │╴                           │
+      3.79ms  ✓   deploy-prereq                                         │╴                           │
+       5.01s  ✓     validate-azure-login                                │╶─╴                         │
+       7.21s  ✓       create-provisioning-context                       │ ╶──╴                       │
+       7.88s  ✓         provision-aca-env-acr                           │   ╶──╴                     │
+       9.21s  ✓           provision-aca-env                             │     ╶──╴                   │
+       2.80s  ✓           login-to-acr-aca-env-acr                      │     ╴                      │
+      1.27ms  ✓             push-prereq                                 │      ╴                     │
+       3.34s  ✓               push-venues-client                        │      ╴                     │
+      40.58s  ✓                 provision-venues-client-containerapp    │       ╶──────────╴         │
+      5.77ms  ✓                   print-venues-client-summary           │                  ╴         │
+       3.77s  ✓               push-clubs-client                         │      ╴                     │
+      24.13s  ✓                 provision-clubs-client-containerapp     │       ╶──────╴             │
+      2.10ms  ✓                   print-clubs-client-summary            │             ╴              │
+       2.55s  ✓               push-feedback                             │      ╴                     │
+      24.93s  ✓                 provision-feedback-containerapp         │       ╶──────╴             │
+      0.95ms  ✓                   print-feedback-summary                │              ╴             │
+       3.42s  ✓               push-feedback-client                      │      ╴                     │
+      24.14s  ✓                 provision-feedback-client-containerapp  │       ╶──────╴             │
+      1.15ms  ✓                   print-feedback-client-summary         │             ╴              │
+       3.25s  ✓               push-client                               │      ╴                     │
+      24.47s  ✓                 provision-client-containerapp           │       ╶──────╴             │
+      2.76ms  ✓                   print-client-summary                  │              ╴             │
+       2.03s  ✓               push-events                               │       ╴                    │
+      24.72s  ✓                 provision-events-containerapp           │       ╶──────╴             │
+      1.30ms  ✓                   print-events-summary                  │              ╴             │
+       2.13s  ✓               push-profile                              │          ╴                 │
+      24.76s  ✓                 provision-profile-containerapp          │         ╶───────╴          │
+      9.62ms  ✓                   print-profile-summary                 │                ╴           │
+       1.95s  ✓               push-registration                         │           ╴                │
+      23.77s  ✓                 provision-registration-containerapp     │           ╶──────╴         │
+      1.02ms  ✓                   print-registration-summary            │                  ╴         │
+       2.29s  ✓               push-venues                               │             ╴              │
+      23.66s  ✓                 provision-venues-containerapp           │             ╶──────╴       │
+      1.29ms  ✓                   print-venues-summary                  │                    ╴       │
+       2.05s  ✓               push-attendance                           │               ╴            │
+      24.76s  ✓                 provision-attendance-containerapp       │               ╶──────╴     │
+      3.42ms  ✓                   print-attendance-summary              │                      ╴     │
+      0.57ms  ✓                     deploy                              │                           ╴│
+      0.97ms  ✓                   provision-azure-bicep-resources       │                           ╴│
+       1.84s  ✓               push-clubs                                │                 ╴          │
+      39.82s  ✓                 provision-clubs-containerapp            │                 ╶─────────╴│
+      2.31ms  ✓                   print-clubs-summary                   │                           ╴│
+      0.61ms  ✓   build-prereq                                          │╴                           │
+       1m 6s  ✓     build-clubs                                         │╶────────────────╴          │
+      27.40s  ✓     build-events                                        │╶──────╴                    │
+      44.65s  ✓     build-registration                                  │╶───────────╴               │
+      59.12s  ✓     build-attendance                                    │╶──────────────╴            │
+      51.75s  ✓     build-venues                                        │╶─────────────╴             │
+      17.83s  ✓     build-feedback                                      │╶────╴                      │
+      37.00s  ✓     build-profile                                       │╶─────────╴                 │
+       4.15s  ✓     build-feedback-client                               │ ╶─╴                        │
+      13.23s  ✓     build-clubs-client                                  │ ╶───╴                      │
+       3.98s  ✓     build-venues-client                                 │  ╴                         │
+       4.18s  ✓     build-client                                        │ ╶─╴                        │
+       6.61s  ✓ check-container-runtime                                 │╶─╴                         │
+
+✓ Pipeline succeeded
+
+  ☁️ Target: Azure
+  📦 Resource Group: rg-webiii-m5 
+(https://portal.azure.com/#@[REDACTED_IDENTIFIER]/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/overvie
+w)
+  📜 Deployments: Azure Portal 
+(https://portal.azure.com/#@[REDACTED_IDENTIFIER]/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/deploym
+ents)
+  🔑 Subscription: [REDACTED_IDENTIFIER]
+  🌐 Location: canadacentral
+  clubs-client: https://clubs-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://clubs-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) (Azure Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/clubs-
+client/overview))
+  feedback-client: https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) (Azure Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/feedba
+ck-client/overview))
+  client: https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io (https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) (Azure
+Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/client
+/overview))
+  events: https://events.orangerock-10e38b5d.canadacentral.azurecontainerapps.io (https://events.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) (Azure
+Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/events
+/overview))
+  feedback: https://feedback.orangerock-10e38b5d.canadacentral.azurecontainerapps.io (https://feedback.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) 
+(Azure Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/feedba
+ck/overview))
+  profile: https://profile.orangerock-10e38b5d.canadacentral.azurecontainerapps.io (https://profile.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) 
+(Azure Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/profil
+e/overview))
+  venues-client: https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) (Azure Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/venues
+-client/overview))
+  registration: https://registration.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://registration.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) (Azure Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/regist
+ration/overview))
+  venues: https://venues.orangerock-10e38b5d.canadacentral.azurecontainerapps.io (https://venues.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) (Azure
+Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/venues
+/overview))
+  attendance: https://attendance.orangerock-10e38b5d.canadacentral.azurecontainerapps.io 
+(https://attendance.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) (Azure Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/attend
+ance/overview))
+  clubs: https://clubs.orangerock-10e38b5d.canadacentral.azurecontainerapps.io (https://clubs.orangerock-10e38b5d.canadacentral.azurecontainerapps.io) (Azure 
+Portal 
+(https://portal.azure.com/#/resource/subscriptions/[REDACTED_IDENTIFIER]/resourceGroups/rg-webiii-m5/providers/Microsoft.App/containerApps/clubs/
+overview))
+------------------------------------------------------------
+
+
+A new version of Aspire is available: 17.0.1
+To update, run: aspire update
+For more information, see: https://aka.ms/aspire/update
+
