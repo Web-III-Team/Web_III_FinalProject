@@ -8,6 +8,7 @@ export interface AuthState {
   user: Actor | null;
   error: string | null;
   signIn(provider: 'google' | 'azure'): Promise<void>;
+  signInWithPassword(email: string, password: string): Promise<void>;
   signOut(): Promise<void>;
   getAccessToken(): Promise<string | null>;
 }
@@ -79,6 +80,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       if (loginError) throw loginError;
     } catch { setError('Sign-in could not be started. Please try again.'); }
   }, [authClient]);
+  const signInWithPassword = useCallback(async (email: string, password: string) => {
+    if (!authClient) return;
+    setError(null);
+    try {
+      const { error: loginError } = await authClient.auth.signInWithPassword({ email: email.trim(), password });
+      if (loginError) throw loginError;
+      // The auth state listener verifies the new session and resolves the user's role.
+    } catch {
+      setError('Could not sign in. Check your email and password and try again.');
+    }
+  }, [authClient]);
   const signOut = useCallback(async () => {
     if (!authClient) return;
     try {
@@ -96,7 +108,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return data.session.access_token;
   }, [authClient]);
 
-  return <AuthContext.Provider value={{ status, user, error, signIn, signOut, getAccessToken }}>{children}</AuthContext.Provider>;
+  return <AuthContext.Provider value={{ status, user, error, signIn, signInWithPassword, signOut, getAccessToken }}>{children}</AuthContext.Provider>;
 }
 
 export function useAuth(): AuthState {
