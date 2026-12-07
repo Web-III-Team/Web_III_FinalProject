@@ -12,7 +12,7 @@ The team uses GitHub instead of Azure DevOps. Dylan confirmed on December 7 that
 | Split solution, AppHost, ServiceDefaults, container and deployment configuration | `src/` (one Domain/Data/Api per service), [`src/AppHost`](../src/AppHost/Program.cs), [`src/ServiceDefaults`](../src/ServiceDefaults/Extensions.cs), [`src/Contracts`](../src/Contracts) |
 | Startup documentation | [README quick start](../README.md#milestone-5-quick-start), [configuration guide](configuration.md), [deployment runbook](milestone-5-azure-deploy.md) |
 | Architecture diagram and boundary rationale | [architecture.md](architecture.md) |
-| Azure evidence: public URLs, deployment output, resource inventory, teardown note | [all-client deployment evidence](evidence/milestone-5/azure-all-clients-44ecb0a/README.md), [teardown](milestone-5-azure-deploy.md#teardown) |
+| Azure evidence: public URLs, deployment output, resource inventory, teardown note | [all-client deployment evidence](evidence/milestone-5/azure-submission-7f5ee76/README.md), [teardown](milestone-5-azure-deploy.md#teardown) |
 | Test and CI results: build, test, `aspire run`, post-deployment smoke check | [verification results](milestone-5-verification.md) |
 | Presentation (.pptx) | Team-held externally, per Dylan. No repository copy is required by the latest team instruction. Submit the actual deck on Lea before class. |
 | Demo script and recording information | [demo script](milestone-5-demo-script.md); supporting files remain with the team. No recording path was provided to this session. |
@@ -46,11 +46,20 @@ Directly verified repository/deployment checks are distinguished from team-provi
 | Felipe | Contribution paragraph and slide points are present; include his slide in the actual deck | [milestone-5-felipe-contribution.md](milestone-5-felipe-contribution.md), merged #131 |
 | Dylan | Contribution paragraph updated December 7 and included above; include his slide in the deck | [milestone-5-dylan-contribution.md](milestone-5-dylan-contribution.md) |
 | Jaden | Existing contribution paragraph included above | Original wording and provenance retained in [his contribution file](milestone-5-jaden-contribution.md) |
-| Dylan | Redeploy so Felipe's email/password sign-in (#130) is live | Azure |
-| Team | Demo rooms, clubs and account-role preparation remain team-owned | Covered by the reported rehearsal; no new seed or account changes made in this session | [demo script, Accounts](milestone-5-demo-script.md#accounts) |
+| Dylan | Redeployment completed December 7, including #130 | [Current deployment and CI evidence](evidence/milestone-5/azure-submission-7f5ee76/README.md) |
+| Team | Demo rooms, clubs and account-role preparation remain team-owned | Covered by the reported rehearsal; no new seed or account changes in this session. [Accounts](milestone-5-demo-script.md#accounts) |
 | Everyone | Azure cross-service rehearsal reported complete by Dylan on December 7 | Team confirmation below; no invented per-step test log |
 | Team | Supporting submission files remain external | No recording path or off-machine copy independently checked in this session |
 | Jaden | Submit on Lea: PR link, repo URL, .pptx, demo script, the three contribution paragraphs | Lea |
+
+## Repository completion check — December 7
+
+- Submission PR #129 targets the usual integration branch (feature/milestone-4-security); its feature-branch head includes these updates. It remains the PR link to submit.
+- Split service solution, AppHost, ServiceDefaults, Contracts, startup instructions, architecture diagram and boundary rationale are present.
+- Actual Azure URLs, eleven ready revisions/images, redacted full command output and teardown guidance are published.
+- All five CI jobs passed on deployed source 7f5ee76. Fresh public checks: 85 smoke and 15 separate overlapping health checks, zero failures/skips. Existing local Aspire dashboard evidence is linked in verification results.
+- All three contribution paragraphs are included above. Presentation/slides and supporting files stay external as instructed.
+- The cross-service rehearsal and instructor acceptance are recorded as Dylan's confirmations. Actual Lea upload and delivery timing are team actions, not verified by this repository task.
 
 ## Live application
 

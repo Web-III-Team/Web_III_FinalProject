@@ -1,0 +1,11 @@
+Actual command: dotnet aspire deploy --apphost src/AppHost/AppHost.csproj --environment Production --clear-cache --non-interactive --nologo
+Source: 7f5ee7689d3f23ac1586ee1f34cad278d5ad7159
+Result: exit 0 on December 7, 2026
+Image tag: aspire-deploy-20261207053741
+Target: existing rg-webiii-m5 / canadacentral / acaenv-m5-standard
+Resources: four frontends and seven public HTTPS APIs, ready revisions
+Live smoke: 85 passed / 0 failed / 0 skipped
+Separate host health: 15 passed / 0 failed / 0 skipped / 0 unexecuted
+Existing runtime firewall preserved: 161 exact rules, no broad rule
+Raw private log is ignored under .artifacts/submission-final-deploy-private.log
+Sanitized result summary, not a verbatim transcript

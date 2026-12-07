@@ -57,7 +57,7 @@ configuration. See [the Clubs and Events setup guide](docs/clubs-events-setup.md
 ### Azure deployment
 
 All four frontends and seven APIs were deployed to Azure Container Apps on
-December 6, 2026, from source `44ecb0a`. Images are in Azure Container Registry.
+December 7, 2026, from source `7f5ee76`. Images are in Azure Container Registry.
 
 | Frontend | Deployed URL |
 |---|---|
@@ -66,7 +66,7 @@ December 6, 2026, from source `44ecb0a`. Images are in Azure Container Registry.
 | Venues | [Open](https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/) |
 | Feedback | [Open](https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/) |
 
-See [actual deployment evidence](docs/evidence/milestone-5/azure-all-clients-44ecb0a/README.md)
+See [actual deployment evidence](docs/evidence/milestone-5/azure-submission-7f5ee76/README.md)
 for the source revision, image/resource inventory and passed public checks.
 All seven APIs now have public HTTPS ingress for their clients; protected
 operations retain token/role/ownership checks, and Feedback summary is public

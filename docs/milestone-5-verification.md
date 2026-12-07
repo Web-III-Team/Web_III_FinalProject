@@ -3,6 +3,12 @@
 One page per assignment check, each linked to its evidence. Results are from the
 deployed source `44ecb0a` unless stated otherwise.
 
+## Current submission checks — December 7
+
+Deployed source **7f5ee76** includes the contribution updates and #130 email/password sign-in. [All five CI jobs passed](https://github.com/Web-III-Team/Web_III_FinalProject/actions/runs/47757610147). The updated Clubs client passed **45 local tests, 0 failed**, and its build passed. Real redeployment exited 0; **85 live smoke checks** and separate overlapping **15 host-health checks** passed with zero failures/skips. All eleven revisions are ready. [Current evidence](evidence/milestone-5/azure-submission-7f5ee76/README.md). Earlier local results below remain dated at their original source; the backend suite was not redundantly rerun locally for documentation and frontend-only changes.
+
+Dylan reports the team completed the Azure cross-service rehearsal. This is recorded as team confirmation, separate from automated/live checks observed here. Presentation and supporting files remain external by instruction; actual Lea upload is not verified here.
+
 ## Commands
 
 | Step | Command (from the repository root) |
@@ -20,7 +26,7 @@ The deployment uses `aspire deploy` rather than `azd up`: it is the assignment's
 default, and the AppHost already describes every resource, so no separate `azd`
 project was needed.
 
-## Results
+## Historical results at the earlier deployed source
 
 | Check | Result | Evidence |
 |---|---|---|

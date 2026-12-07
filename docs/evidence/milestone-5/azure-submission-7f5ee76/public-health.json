@@ -1,0 +1,116 @@
+{
+  "capturedAtUtc": "2026-12-07T05:41:06.8688278Z",
+  "sourceRevision": "7f5ee7689d3f23ac1586ee1f34cad278d5ad7159",
+  "passed": 15,
+  "failed": 0,
+  "skipped": 0,
+  "unexecuted": 0,
+  "limits": "Public HTTP host-probe smoke only. Not authentication, database readiness, private ingress isolation, image persistence, registry inventory or full deployed journey verification.",
+  "checks": [
+    {
+      "resource": "client",
+      "url": "https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "clubs",
+      "url": "https://clubs.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/health",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "clubs",
+      "url": "https://clubs.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/alive",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "events",
+      "url": "https://events.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/health",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "events",
+      "url": "https://events.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/alive",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "registration",
+      "url": "https://registration.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/health",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "registration",
+      "url": "https://registration.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/alive",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "attendance",
+      "url": "https://attendance.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/health",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "attendance",
+      "url": "https://attendance.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/alive",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "venues",
+      "url": "https://venues.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/health",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "venues",
+      "url": "https://venues.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/alive",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "feedback",
+      "url": "https://feedback.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/health",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "feedback",
+      "url": "https://feedback.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/alive",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "profile",
+      "url": "https://profile.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/health",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    },
+    {
+      "resource": "profile",
+      "url": "https://profile.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/alive",
+      "outcome": "passed",
+      "status": 200,
+      "error": null
+    }
+  ]
+}
