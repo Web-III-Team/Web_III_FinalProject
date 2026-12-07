@@ -100,19 +100,16 @@ Say: "Health checks show each container is up. They don't prove the database is 
 
 ## Results from rehearsal
 
-Fill this in during the rehearsal on Azure. Record failures as failures.
+Dylan reported on December 7 that the team completed its signed-in Azure cross-service rehearsal. This is a team-provided confirmation, not an independently observed rerun in this session. Detailed per-step logs/screenshots were not supplied here.
 
-| Segment | Date | Who | Result (pass / fail and what happened) |
+| Scope | Date reported | Reporter | Result provenance |
 |---|---|---|---|
-| 1. Clubs and events | | Felipe | |
-| 2. Registration, check-in, profile | | Dylan | |
-| 3. Feedback and venues | | Jaden | |
-| 4. Health and Azure resources | | Dylan | |
+| Team Azure cross-service rehearsal | 2026-12-07 | Dylan, reporting for the team | Reported complete; independent deployment/Profile evidence is linked separately |
 
 ## Fallback recording
 
 - Record one full successful run of segments 1–4 against Azure, from the URLs above.
-- Keep it on a device that isn't the demo machine. Save the path here: `______`
+- Keep a copy off the demo machine. Dylan says submission materials are held externally and do not need to be in GitHub. No recording path was supplied to this session; retain the actual location in the team's external handoff if recorded.
 - If the live demo fails (network, quota, subscription), play the recording and say
   clearly that this part is the fallback.
 - A recording of localhost does not count as Azure evidence.
