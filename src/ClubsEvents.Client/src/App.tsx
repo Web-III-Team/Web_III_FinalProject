@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { createWorkspaceApi } from './api/client';
 import type { Actor, WorkspaceApi } from './api/types';
 import { useAuth } from './auth/AuthContext';
@@ -57,16 +57,47 @@ export function WorkspaceApp({ actor, api, onSignOut }: { actor: Actor; api: Wor
 export default function App() {
   const auth = useAuth();
   const { section, navigate } = useSection();
-  const api = useMemo(() => { try { return createWorkspaceApi(auth.getAccessToken); } catch { return null; } }, [auth.getAccessToken]);
-  if (!api) return <Shell section={section} navigate={navigate}><section className="panel empty-state" role="alert"><h2>The workspace isn’t available yet</h2><p>Your team administrator needs to finish connecting the club and event tools.</p></section></Shell>;
-  if (auth.status === 'signed-in' && auth.user) return <><WorkspaceApp key={auth.user.id + ':' + auth.user.role} actor={auth.user} api={api} onSignOut={() => void auth.signOut()} />{auth.error && <p className="global-error notice error" role="alert">{auth.error}</p>}</>;
+  const [signingIn, setSigningIn] = useState(false);
+  const passwordField = useRef<HTMLInputElement>(null);
   const pending = auth.status === 'unconfigured';
   const loading = auth.status === 'loading';
+  const signInDisabled = pending || loading || signingIn;
+  const api = useMemo(() => { try { return createWorkspaceApi(auth.getAccessToken); } catch { return null; } }, [auth.getAccessToken]);
+
+  async function submitPassword(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (signInDisabled) return;
+
+    const form = new FormData(event.currentTarget);
+    const email = form.get('email');
+    const password = form.get('password');
+    if (typeof email !== 'string' || !email.trim() || typeof password !== 'string' || !password) return;
+
+    setSigningIn(true);
+    try {
+      await auth.signInWithPassword(email, password);
+    } finally {
+      if (passwordField.current) passwordField.current.value = '';
+      setSigningIn(false);
+    }
+  }
+
+  if (!api) return <Shell section={section} navigate={navigate}><section className="panel empty-state" role="alert"><h2>The workspace isn’t available yet</h2><p>Your team administrator needs to finish connecting the club and event tools.</p></section></Shell>;
+  if (auth.status === 'signed-in' && auth.user) return <><WorkspaceApp key={auth.user.id + ':' + auth.user.role} actor={auth.user} api={api} onSignOut={() => void auth.signOut()} />{auth.error && <p className="global-error notice error" role="alert">{auth.error}</p>}</>;
   return <Shell section={section} navigate={navigate}>
-    <section className="welcome-panel" aria-busy={loading}>
+    <section className="welcome-panel" aria-busy={loading || signingIn}>
       <div className="welcome-copy"><p className="eyebrow">CLUBS. IDEAS. PEOPLE.</p><h2>A little organization.<br />A lot of possibility.</h2><p>One workspace for your club’s organizers, event drafts, and everything that comes next.</p><div className="welcome-steps"><span><b>01</b>Find your club</span><span><b>02</b>Plan an event</span><span><b>03</b>Bring people together</span></div></div>
-      <div className="sign-in-panel"><span className="badge neutral">YOUR CAMPUS WORKSPACE</span><h2>{loading ? 'Checking your session…' : 'Welcome to Club Events'}</h2><p>{pending ? 'Sign-in isn’t available yet. Your team administrator needs to finish setup.' : 'Sign in with your campus account to access your clubs and events.'}</p>
-        <div className="sign-in-buttons"><button className="button provider" disabled={pending || loading} onClick={() => void auth.signIn('google')}><span aria-hidden="true" className="provider-symbol">G</span>Continue with Google</button><button className="button provider" disabled={pending || loading} onClick={() => void auth.signIn('azure')}><span aria-hidden="true" className="microsoft-symbol"><i/><i/><i/><i/></span>Continue with Microsoft</button></div>
+      <div className="sign-in-panel"><span className="badge neutral">YOUR CAMPUS WORKSPACE</span><h2>{loading ? 'Checking your session…' : 'Welcome to Club Events'}</h2><p>{pending ? 'Sign-in isn’t available yet. Your team administrator needs to finish setup.' : 'Sign in to access your clubs and events.'}</p>
+        <form className="sign-in-buttons" onSubmit={(event) => void submitPassword(event)}>
+          <label className="field">Email
+            <input name="email" type="email" autoComplete="username" required disabled={signInDisabled} />
+          </label>
+          <label className="field">Password
+            <input ref={passwordField} name="password" type="password" autoComplete="current-password" required disabled={signInDisabled} />
+          </label>
+          <button className="button primary" type="submit" disabled={signInDisabled}>{signingIn ? 'Signing in…' : 'Sign in with email'}</button>
+        </form>
+        <div className="sign-in-buttons"><button className="button provider" disabled={signInDisabled} onClick={() => void auth.signIn('google')}><span aria-hidden="true" className="provider-symbol">G</span>Continue with Google</button><button className="button provider" disabled={signInDisabled} onClick={() => void auth.signIn('azure')}><span aria-hidden="true" className="microsoft-symbol"><i/><i/><i/><i/></span>Continue with Microsoft</button></div>
         {auth.error && <p className="notice error" role="alert">{auth.error}</p>}
         <p className="sign-in-note">Your account permissions determine which tools you can use.</p>
       </div>

@@ -9,19 +9,29 @@ type ClaimsResult = { data: { claims: Record<string, unknown> } | null; error: E
 type SessionResult = { data: { session: { access_token: string } | null }; error: Error | null };
 
 async function authHarness(claims: Record<string, unknown> | null, configured = true,
-  pending: { claims?: Promise<ClaimsResult>; session?: Promise<SessionResult> } = {}) {
+  options: { claims?: Promise<ClaimsResult>; session?: Promise<SessionResult>; showSignInForm?: boolean; passwordError?: Error } = {}) {
   vi.resetModules();
   vi.stubEnv('VITE_SUPABASE_URL', configured ? 'https://auth.example.test' : '');
   vi.stubEnv('VITE_SUPABASE_ANON_KEY', configured ? 'public-browser-key' : '');
-  let session: { access_token: string } | null = { access_token: 'session-token' };
+  let session: { access_token: string } | null = options.showSignInForm ? null : { access_token: 'session-token' };
+  let onAuthChange: ((event: string, session: { access_token: string } | null) => void) | undefined;
   const signInWithOAuth = vi.fn().mockResolvedValue({ error: null });
+  const signInWithPassword = vi.fn().mockImplementation(async () => {
+    if (options.passwordError) return { error: options.passwordError };
+    session = { access_token: 'password-session-token' };
+    onAuthChange?.('SIGNED_IN', session);
+    return { error: null };
+  });
   const signOut = vi.fn().mockImplementation(async () => { session = null; return { error: null }; });
-  const getClaims = vi.fn().mockImplementation(async () => pending.claims || (claims ? { data: { claims }, error: null } : { data: null, error: new Error('invalid signature') }));
-  const getSession = vi.fn().mockImplementation(async () => pending.session || ({ data: { session }, error: null }));
+  const getClaims = vi.fn().mockImplementation(async () => options.claims || (claims ? { data: { claims }, error: null } : { data: null, error: new Error('invalid signature') }));
+  const getSession = vi.fn().mockImplementation(async () => options.session || ({ data: { session }, error: null }));
   const createClient = vi.fn().mockReturnValue({ auth: {
     getSession,
-    getClaims, signInWithOAuth, signOut,
-    onAuthStateChange: vi.fn().mockReturnValue({ data: { subscription: { unsubscribe: vi.fn() } } }),
+    getClaims, signInWithOAuth, signInWithPassword, signOut,
+    onAuthStateChange: vi.fn().mockImplementation((callback: typeof onAuthChange) => {
+      onAuthChange = callback;
+      return { data: { subscription: { unsubscribe: vi.fn() } } };
+    }),
   } });
   vi.doMock('@supabase/supabase-js', () => ({ createClient }));
   const { AuthProvider, useAuth } = await import('../src/auth/AuthContext');
@@ -37,11 +47,38 @@ async function authHarness(claims: Record<string, unknown> | null, configured = 
       <button onClick={() => void auth.signOut()}>Sign out</button>
     </>;
   }
-  render(<AuthProvider><Probe /></AuthProvider>);
-  return { createClient, signInWithOAuth, signOut, getClaims };
+  const App = options.showSignInForm ? (await import('../src/App')).default : Probe;
+  render(<AuthProvider><App /></AuthProvider>);
+  return { createClient, signInWithOAuth, signInWithPassword, signOut, getClaims };
+}
+
+async function submitEmailSignIn() {
+  const submit = await screen.findByRole('button', { name: 'Sign in with email' });
+  await waitFor(() => expect(submit).toBeEnabled());
+  const user = userEvent.setup();
+  await user.type(screen.getByLabelText('Email'), actor.email);
+  await user.type(screen.getByLabelText('Password'), ' demo-password ');
+  await user.click(submit);
 }
 
 describe('Supabase authentication adapter', () => {
+  it('signs in from the email form and opens the workspace after verifying the session', async () => {
+    const mock = await authHarness({ sub: actor.id, email: actor.email, user_role: 'organizer' }, true, { showSignInForm: true });
+    await submitEmailSignIn();
+    expect(await screen.findByRole('button', { name: 'Sign out' })).toBeVisible();
+    expect(screen.getByText('organizer')).toBeVisible();
+    expect(mock.signInWithPassword).toHaveBeenCalledExactlyOnceWith({ email: actor.email, password: ' demo-password ' });
+    expect(mock.getClaims).toHaveBeenCalledWith('password-session-token');
+  });
+
+  it('keeps the user signed out and clears the password when Supabase rejects sign-in', async () => {
+    const mock = await authHarness(null, true, { showSignInForm: true, passwordError: new Error('Internal provider error') });
+    await submitEmailSignIn();
+    expect(await screen.findByRole('alert')).toHaveTextContent('Check your email and password');
+    expect(screen.getByLabelText('Password')).toHaveValue('');
+    expect(mock.getClaims).not.toHaveBeenCalled();
+  });
+
   it('keeps missing setup honest without creating a client or inventing a session', async () => {
     const mock = await authHarness({ sub: actor.id, user_role: 'staff' }, false);
     expect(screen.getByTestId('status')).toHaveTextContent('unconfigured');
