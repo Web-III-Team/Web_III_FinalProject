@@ -20,6 +20,16 @@ public partial class Program
         var builder = WebApplication.CreateBuilder(args);
         builder.AddServiceDefaults();
         builder.Services.AddApiSecurity();
+        // Browser access for the Clubs & Events client. Nothing is allowed unless Cors:AllowedOrigins lists the
+        // client's origin; only the methods and headers that client sends are permitted.
+        builder.Services.AddCors();
+        builder.Services.AddOptions<Microsoft.AspNetCore.Cors.Infrastructure.CorsOptions>()
+            .Configure<IConfiguration>((options, configuration) =>
+            {
+                var origins = configuration.GetSection("Cors:AllowedOrigins").Get<string[]>() ?? [];
+                options.AddDefaultPolicy(policy => policy.WithOrigins(origins)
+                    .WithMethods("GET", "POST", "PUT").WithHeaders("Authorization", "Content-Type"));
+            });
         builder.Services.AddScoped<IEventRepository>(services =>
         {
             var connection = services.GetRequiredService<IConfiguration>().GetConnectionString("EventsDb");
@@ -76,6 +86,7 @@ public partial class Program
 
         var app = builder.Build();
         app.MapDefaultEndpoints();
+        app.UseCors();
         app.UseAuthentication();
         app.UseAuthorization();
         if (app.Environment.IsDevelopment())

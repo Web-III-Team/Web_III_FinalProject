@@ -18,7 +18,11 @@ if (Test-Path -LiteralPath $taskSecretFile) {
 }
 $taskRequired = @('Parameters:auth-authority','Parameters:auth-audience','Parameters:supabase-url',
     'Parameters:supabase-publishable-key','Parameters:oauth-client-id','Parameters:supabase-service-role-key',
-    'Parameters:client-origin') + @('clubs','events','registration','attendance','venues','feedback','profile').ForEach({"ConnectionStrings:$_-connection"})
+    'Parameters:client-origin','Parameters:venues-client-origin','Parameters:feedback-client-origin',
+    'Parameters:clubs-client-origin') + @('clubs','events','registration','attendance','venues','feedback','profile').ForEach({"ConnectionStrings:$_-connection"})
+# Every browser origin the AppHost publishes with. Each must be an exact HTTPS origin.
+$taskOrigins = @('Parameters:client-origin','Parameters:venues-client-origin','Parameters:feedback-client-origin',
+    'Parameters:clubs-client-origin')
 $taskScope = 'full-deployment'
 if ($StorageKeyOnly) {
     $taskRequired = @('Parameters:supabase-service-role-key')
@@ -42,19 +46,21 @@ function Test-Setting([string]$Name, [string]$Value) {
             return $taskTls -eq 'VerifyFull'
         } catch { return $false }
     }
-    if ($Name -in @('Parameters:auth-authority','Parameters:supabase-url','Parameters:client-origin')) {
+    if ($Name -in (@('Parameters:auth-authority','Parameters:supabase-url') + $taskOrigins)) {
         $taskUri = $null
         if (-not [Uri]::TryCreate($Value, [UriKind]::Absolute, [ref]$taskUri)) { return $false }
         return $taskUri.Scheme -eq 'https' -and -not $taskUri.UserInfo -and -not $taskUri.Query -and -not $taskUri.Fragment `
-            -and ($Name -ne 'Parameters:client-origin' -or ($taskUri.AbsolutePath -eq '/' -and $Value -eq $taskUri.GetLeftPart([UriPartial]::Authority)))
+            -and ($Name -notin $taskOrigins -or ($taskUri.AbsolutePath -eq '/' -and $Value -eq $taskUri.GetLeftPart([UriPartial]::Authority)))
     }
     if ($Name -eq 'Parameters:supabase-publishable-key') { return $Value.StartsWith('sb_publishable_') }
     return $true
 }
 
 # Setup repairs previously stored origins too; check-only never mutates settings.
-if (-not $CheckOnly -and $taskSettings['Parameters:client-origin']) {
-    $taskSettings['Parameters:client-origin'] = $taskSettings['Parameters:client-origin'].TrimEnd('/')
+if (-not $CheckOnly) {
+    foreach ($taskOrigin in $taskOrigins) {
+        if ($taskSettings[$taskOrigin]) { $taskSettings[$taskOrigin] = $taskSettings[$taskOrigin].TrimEnd('/') }
+    }
 }
 $taskMissing = @($taskRequired | Where-Object { -not (Test-Setting $_ $taskSettings[$_]) })
 if ($CheckOnly) {
@@ -68,7 +74,7 @@ foreach ($taskName in $taskMissing) {
     Write-Host "Configure $taskName (database connections require SSL Mode=VerifyFull)."
     $taskSecureValue = Read-Host 'Value (hidden)' -AsSecureString
     $taskValue = [System.Net.NetworkCredential]::new('', $taskSecureValue).Password
-    if ($taskName -eq 'Parameters:client-origin') { $taskValue = $taskValue.TrimEnd('/') }
+    if ($taskName -in $taskOrigins) { $taskValue = $taskValue.TrimEnd('/') }
     if (-not (Test-Setting $taskName $taskValue)) { throw "Invalid value for $taskName. No new settings saved." }
     $taskSettings[$taskName] = $taskValue
     $taskValue = $null

@@ -6,7 +6,8 @@ export default defineConfig(({ mode }) => {
   return {
     plugins: [react()],
     server: {
-      port: 5175,
+      // 5175 standalone; the Aspire AppHost assigns its own port through PORT.
+      port: Number(env.PORT || 5175),
       strictPort: true,
       proxy: {
         '/api/clubs': { target: env.CLUBS_API_TARGET || 'http://localhost:5101', rewrite: (path) => path.replace(/^\/api\/clubs/, '') },

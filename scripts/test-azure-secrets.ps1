@@ -15,6 +15,9 @@ $taskValid = @{
     'Parameters:oauth-client-id'='fictional-client'
     'Parameters:supabase-service-role-key'='fictional-secret-must-not-print'
     'Parameters:client-origin'='https://client.example.test'
+    'Parameters:venues-client-origin'='https://venues-client.example.test'
+    'Parameters:feedback-client-origin'='https://feedback-client.example.test'
+    'Parameters:clubs-client-origin'='https://clubs-client.example.test'
 }
 foreach ($taskService in @('clubs','events','registration','attendance','venues','feedback','profile')) {
     $taskValid["ConnectionStrings:$taskService-connection"]="Host=db.example.test;Database=$taskService;Username=fictional;Password=fictional-secret-must-not-print;SSL Mode=VerifyFull"
@@ -53,6 +56,16 @@ try {
     Assert-Readiness $taskCase $false 'insecure production origin'
     $taskCase=$taskValid.Clone(); $taskCase['Parameters:client-origin']='https://client.example.test/'
     Assert-Readiness $taskCase $false 'stored trailing slash requires normalization before deployment'
+    foreach ($taskOrigin in @('venues-client-origin','feedback-client-origin','clubs-client-origin')) {
+        $taskCase=$taskValid.Clone(); $taskCase.Remove("Parameters:$taskOrigin")
+        Assert-Readiness $taskCase $false "missing $taskOrigin"
+        $taskCase=$taskValid.Clone(); $taskCase["Parameters:$taskOrigin"]='http://localhost:5176'
+        Assert-Readiness $taskCase $false "insecure $taskOrigin"
+        $taskCase=$taskValid.Clone(); $taskCase["Parameters:$taskOrigin"]="https://$taskOrigin.example.test/"
+        Assert-Readiness $taskCase $false "stored trailing slash on $taskOrigin requires normalization"
+        $taskCase=$taskValid.Clone(); $taskCase["Parameters:$taskOrigin"]="https://$taskOrigin.example.test/path"
+        Assert-Readiness $taskCase $false "$taskOrigin with a path"
+    }
     $taskCase=$taskValid.Clone(); $taskCase.Remove('Parameters:supabase-service-role-key')
     Assert-Readiness $taskCase $false 'missing private storage key'
     Assert-Readiness @{} $false 'missing storage key in scoped check' -StorageKeyOnly

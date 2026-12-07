@@ -7,8 +7,15 @@ tracks Azure ingress and database hosting.
 
 ## Local Aspire composition
 
-`src/AppHost` starts the React frontend in `src/ClubEvents.Client`, the
-seven APIs, and one PostgreSQL database per service. Each API receives its own
+`src/AppHost` starts the four React frontends, the seven APIs, and one
+PostgreSQL database per service:
+
+| Client resource | Project | Owner | Calls | Local URL |
+|---|---|---|---|---|
+| `client` | `src/ClubEvents.Client` | Dylan | Registration, Attendance, Profile | http://localhost:5175 |
+| `venues-client` | `src/Venues.Client` | Jaden | Venues | http://localhost:5176 |
+| `feedback-client` | `src/Feedback.Client` | Jaden | Feedback | http://localhost:5178 |
+| `clubs-client` | `src/ClubsEvents.Client` | Felipe | Clubs, Events (Vite proxy locally) | http://localhost:5179 | Each API receives its own
 connection string through an Aspire resource reference. The local setup
 process applies the owned schemas before the APIs start, and a PostgreSQL
 volume preserves each database across restarts. HTTP clients resolve their
@@ -25,19 +32,33 @@ its schema, migrations, and data access.
 ## Target Azure deployment
 
 Azure Container Registry stores the application images. Azure Container Apps
-runs the React frontend and one containerized app per API. Only endpoints needed
-by the browser or live demo will receive public HTTPS ingress.
+runs the four React frontends and one containerized app per API. Each frontend
+is a small Node server (`dist/server.mjs`) that serves the built app and a
+`/runtime-config.js` with only its public settings. Every API is called by a
+browser client, so all seven have public HTTPS ingress, and each allows only
+its own client's origin through CORS.
 
 ```mermaid
 flowchart TB
-    Browser["Browser"] -->|HTTPS| Client
+    Browser["Browser"] -->|HTTPS| Clients
     AppHost["Aspire AppHost"] -->|Deployment model and image publishing| Registry
     AppHost -->|Deployment configuration| Apps
     Registry["Azure Container Registry"] -->|Application images| Apps
 
     subgraph Apps["Azure Container Apps environment"]
-        Client["React frontend"]
-        Client -->|HTTPS to browser-facing APIs| APIs
+        subgraph Clients["React frontends"]
+            Client["client · Registration & attendance (Dylan)"]
+            VenuesClient["venues-client · Room booking (Jaden)"]
+            FeedbackClient["feedback-client · Event feedback (Jaden)"]
+            ClubsClient["clubs-client · Clubs & events (Felipe)"]
+        end
+        Client -->|HTTPS + CORS| Registration
+        Client -->|HTTPS + CORS| Attendance
+        Client -->|HTTPS + CORS| Profile
+        VenuesClient -->|HTTPS + CORS| Venues
+        FeedbackClient -->|HTTPS + CORS| Feedback
+        ClubsClient -->|HTTPS + CORS| Clubs
+        ClubsClient -->|HTTPS + CORS| Events
         subgraph APIs["API containers"]
             Clubs["Clubs API · Club registry"]
             Events["Events API · Event planning"]

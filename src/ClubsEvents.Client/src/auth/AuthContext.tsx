@@ -1,6 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { createClient, type Session, type SupabaseClient } from '@supabase/supabase-js';
 import { isUuid, type Actor, type Role } from '../api/types';
+import { setting } from '../config';
 
 export interface AuthState {
   status: 'loading' | 'unconfigured' | 'signed-out' | 'signed-in' | 'error';
@@ -15,8 +16,8 @@ let client: SupabaseClient | null | undefined;
 
 export function getAuthClient(): SupabaseClient | null {
   if (client !== undefined) return client;
-  const url = import.meta.env.VITE_SUPABASE_URL?.trim();
-  const key = import.meta.env.VITE_SUPABASE_ANON_KEY?.trim();
+  const url = setting('VITE_SUPABASE_URL');
+  const key = setting('VITE_SUPABASE_ANON_KEY');
   if (!url || !key) return client = null;
   try {
     const parsed = new URL(url);

@@ -1,6 +1,8 @@
 import { getAccessToken } from './supabaseClient';
+import { serviceUrl } from '../config';
 
-const BASE_URL = import.meta.env.VITE_FEEDBACK_API_URL as string;
+// Read at call time: production uses /runtime-config.js; standalone development defaults to Feedback.Api's http port.
+const baseUrl = () => serviceUrl('VITE_FEEDBACK_API_URL', 'http://localhost:5006');
 
 export interface FeedbackSubmission {
   id: string;
@@ -29,7 +31,7 @@ async function authHeaders(): Promise<HeadersInit> {
 export async function submitFeedback(
   eventId: string, attendanceId: string, rating: number, comment?: string
 ): Promise<FeedbackSubmission> {
-  const res = await fetch(`${BASE_URL}/feedback`, {
+  const res = await fetch(`${baseUrl()}/feedback`, {
     method: 'POST',
     headers: await authHeaders(),
     body: JSON.stringify({ eventId, attendanceId, rating, comment }),
@@ -42,7 +44,7 @@ export async function submitFeedback(
 }
 
 export async function getEventSummary(eventId: string): Promise<FeedbackSummary> {
-  const res = await fetch(`${BASE_URL}/events/${eventId}/feedback-summary`);
+  const res = await fetch(`${baseUrl()}/events/${eventId}/feedback-summary`);
   if (!res.ok) throw new Error(`Failed to load summary: ${res.status}`);
   return res.json();
 }
