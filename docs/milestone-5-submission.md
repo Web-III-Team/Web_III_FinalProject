@@ -14,7 +14,7 @@ The team uses GitHub instead of Azure DevOps. Dylan confirmed on December 7 that
 | Architecture diagram and boundary rationale | [architecture.md](architecture.md) |
 | Azure evidence: public URLs, deployment output, resource inventory, teardown note | [all-client deployment evidence](evidence/milestone-5/azure-submission-7f5ee76/README.md), [teardown](milestone-5-azure-deploy.md#teardown) |
 | Test and CI results: build, test, `aspire run`, post-deployment smoke check | [verification results](milestone-5-verification.md) |
-| Presentation (.pptx) | Team-held externally, per Dylan. No repository copy is required by the latest team instruction. Submit the actual deck on Lea before class. |
+| Presentation (.pptx) | [docs/presentation/milestone-5.pptx](presentation/milestone-5.pptx); the same file is submitted on Lea |
 | Demo script and recording information | [demo script](milestone-5-demo-script.md); supporting files remain with the team. No recording path was provided to this session. |
 | Individual contribution summaries | [Dylan](milestone-5-dylan-contribution.md), [Felipe](milestone-5-felipe-contribution.md), [Jaden](milestone-5-jaden-contribution.md); one slide each in the deck |
 
