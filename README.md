@@ -263,7 +263,7 @@ ClubEvents.slnx
 │   ├── Feedback.Data/
 │   ├── Feedback.Api/         # Minimal API (port 5106)
 │   ├── Feedback.Client/      # Jaden — React client, Aspire `feedback-client` (5178; standalone 5174)
-│   ├── Profile.Api/          # Jaden — Profile API
+│   ├── Profile.Api/          # Jaden — Profile API (Dylan: profile client page, cross-device tests, #97 dimension cap)
 │   ├── Profile.Data/
 │   ├── Profile.Domain/
 │   ├── Registration.Api/     # Dylan — Registration API
