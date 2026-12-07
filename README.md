@@ -2,6 +2,12 @@
 
 Seven services for managing club events at John Abbott College.
 
+**Milestone 5 submission:** [submission index](docs/milestone-5-submission.md) ·
+[architecture and service boundaries](docs/architecture.md) ·
+[test and CI results](docs/milestone-5-verification.md) ·
+[demo script](docs/milestone-5-demo-script.md). CI runs on every pull request
+([workflow](.github/workflows/ci.yml)).
+
 ## Milestone 5 Quick Start
 
 Azure deployment work and remaining prerequisites: [deployment runbook](docs/milestone-5-azure-deploy.md). Local startup does not verify a deployed cloud application.
