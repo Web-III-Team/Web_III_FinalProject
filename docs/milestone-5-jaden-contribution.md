@@ -18,19 +18,19 @@ rewritten in Jaden's own words before the deck and Lea submission.
 Earlier milestones: the Venues and Feedback services and their React clients, and the
 Milestone 4 peer review.
 
-## Paragraph (draft)
+## Paragraph 
 
-In Milestone 5 I planned the work split, then built the shared Contracts project, the
+In Milestone 5 I planned the work split, then I built the shared Contracts project, the
 configuration and secrets setup, and the per-user upload limit for profile pictures.
 I also got the Venues, Feedback and Clubs/Events clients hosted on Azure next to
-Dylan's, and added the CI pipeline. The hardest problem was that the three clients
+Dylan's, and added the CI pipeline (I thought this part was done so I had to rush it). The hardest problem was that the three clients
 only read their API addresses when they were built, but on Azure those addresses
-only exist once the apps are running. I solved it by giving each client a small
+only exist once the apps are running. I solved it (With AI) by giving each client a small
 server that hands the browser its settings at runtime, following Dylan's client. I
 learned how much of a distributed system is configuration: CORS origins, runtime
 settings and per-environment secrets all have to line up before anything works. Next
 time I would agree on one frontend approach and the hosting plan at the start, instead
-of discovering late that only one of our four clients was deployed.
+of discovering late that only one of our four clients was deployed as I think that was one of our main issues throughout.
 
 ## For the slide
 
