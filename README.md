@@ -6,7 +6,7 @@ Seven services for managing club events at John Abbott College.
 
 Azure deployment work and remaining prerequisites: [deployment runbook](docs/milestone-5-azure-deploy.md). Local startup does not verify a deployed cloud application.
 
-The Aspire AppHost starts the React client, seven APIs, and their local
+The Aspire AppHost starts four React clients, seven APIs, and their local
 PostgreSQL databases. Use the standalone example to work on one service.
 
 ### Run the full application with Aspire
@@ -50,15 +50,23 @@ configuration. See [the Clubs and Events setup guide](docs/clubs-events-setup.md
 
 ### Azure deployment
 
-The target is Azure Container Apps with images published to Azure Container
-Registry. The [Milestone 5 architecture](docs/architecture.md) shows the
-planned deployment and database ownership.
+All four frontends and seven APIs were deployed to Azure Container Apps on
+December 6, 2026, from source `44ecb0a`. Images are in Azure Container Registry.
 
-[M5-04](https://github.com/Web-III-Team/Web_III_FinalProject/issues/106)
-tracks the deployment. After a successful deployment, look for the verified
-HTTPS endpoints in `docs/evidence/public-urls.md`. The deployment command
-output, resource inventory, and registry evidence will also go under
-`docs/evidence/`.
+| Frontend | Deployed URL |
+|---|---|
+| Registration, Attendance & Profile | [Open](https://client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/) |
+| Clubs & Events | [Open](https://clubs-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/) |
+| Venues | [Open](https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/) |
+| Feedback | [Open](https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/) |
+
+See [actual deployment evidence](docs/evidence/milestone-5/azure-all-clients-44ecb0a/README.md)
+for the source revision, image/resource inventory and passed public checks.
+All seven APIs now have public HTTPS ingress for their clients; protected
+operations retain token/role/ownership checks, and Feedback summary is public
+by contract. Team-run signed-in acceptance checks remain outstanding in
+[M5-04](https://github.com/Web-III-Team/Web_III_FinalProject/issues/106).
+Deployment does not mean the milestone has been fully tested or submitted.
 
 After the demo and grading, use `aspire destroy` from the AppHost directory
 or delete the dedicated Azure resource group, subject to the instructor's
