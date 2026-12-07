@@ -37,10 +37,10 @@ role change, because the role is only added to the token at sign-in.
 - [ ] **A pre-seeded demo club** exists with Felipe assigned as an organizer, plus a
       second club he does not organize, for the edge case. Only staff can create clubs.
       Note both club IDs privately before the class.
-- [ ] **Rooms exist in the Azure Venues database.** The Azure databases were set up
-      without sample data and the app has no "create room" page. Someone with database
-      access runs the room `INSERT` from the end of `database/venues/schema.sql`
-      against the Azure Venues database once.
+- [x] **Rooms exist in the Azure Venues database.** Room 101 (30), Room 202 (60),
+      and Auditorium A (200) were explicitly seeded on December 7. See
+      [the setup receipt](evidence/milestone-5/azure-venues-demo-rooms.md).
+      Signed-in staff access and all three room rows were verified in the deployed UI.
 - [ ] The Clubs client signs in with email and password once PR #130 is deployed.
       Confirm the redeploy that includes #130 has happened.
 - [ ] Have the two test images ready: `docs/demo/milestone-5/allowed-fictional-profile.png`
