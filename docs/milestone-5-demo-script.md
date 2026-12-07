@@ -17,15 +17,32 @@ because that attendance record exists. Each segment also shows one edge case.
 | Venues | https://venues-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/ | Jaden |
 | Feedback | https://feedback-client.orangerock-10e38b5d.canadacentral.azurecontainerapps.io/ | Jaden |
 
+## Accounts
+
+| Account | Role | Used for |
+|---|---|---|
+| Felipe | `organizer`, assigned as an organizer of the demo club | Event draft and publish |
+| Dylan | `staff` | Registration setup and check-in |
+| Jaden (student) | `student` | Registering in Dylan's client, leaving feedback |
+| Jaden (venues) | `organizer` or `staff` | Booking a room. Students can view rooms but not book. |
+
+Roles are set in Supabase as `app_metadata.user_role`. Sign out and back in after a
+role change, because the role is only added to the token at sign-in.
+
 ## Before the class
 
 - [ ] **Warm up the apps 5 minutes before presenting.** Open all four URLs. Idle apps
       scale to zero and take a few seconds to start.
-- [ ] Each member signs in to their own client once to confirm their account and role
-      work. Felipe needs an organizer account and Dylan a staff account. Jaden uses an
-      ordinary student account, and also needs it in Dylan's client to register.
-- [ ] The Clubs client signs in with Google/Microsoft. Confirm its URL is in the
-      Supabase Redirect URLs and the provider is enabled, or sign-in won't finish.
+- [ ] Each member signs in once with the accounts above to confirm their roles work.
+- [ ] **A pre-seeded demo club** exists with Felipe assigned as an organizer, plus a
+      second club he does not organize, for the edge case. Only staff can create clubs.
+      Note both club IDs privately before the class.
+- [ ] **Rooms exist in the Azure Venues database.** The Azure databases were set up
+      without sample data and the app has no "create room" page. Someone with database
+      access runs the room `INSERT` from the end of `database/venues/schema.sql`
+      against the Azure Venues database once.
+- [ ] The Clubs client signs in with email and password once PR #130 is deployed.
+      Confirm the redeploy that includes #130 has happened.
 - [ ] Have the two test images ready: `docs/demo/milestone-5/allowed-fictional-profile.png`
       and `docs/demo/milestone-5/reject-width-2049.png`.
 - [ ] Close unrelated tabs and sign out of personal accounts. Never show passwords,
@@ -38,11 +55,11 @@ because that attendance record exists. Each segment also shows one edge case.
 
 | Step | Do | Expected result |
 |---|---|---|
-| 1 | Open the Clubs & Events client and sign in | Signed in as an organizer |
-| 2 | Create a club, or open the existing demo club | The club appears in the list |
+| 1 | Open the Clubs & Events client and sign in with email and password | Signed in as an organizer |
+| 2 | Open the pre-seeded demo club by its ID | The club opens, with Felipe listed as an organizer |
 | 3 | Create an event draft for that club | Draft saved. Events asked Clubs whether this organizer may run the club's events. |
 | 4 | Publish the event, and copy its event ID for Dylan | Status shows published |
-| Edge case | Create an event draft for a club this account is not an organizer of | Rejected. Events asked Clubs and was told this person can't organize for that club. Confirm the exact message in rehearsal. |
+| Edge case | Create an event draft for the second club, which Felipe does not organize | Rejected. Events asked Clubs and was told this person can't organize for that club. Confirm the exact message in rehearsal. |
 
 Say: "Events doesn't read the Clubs database. It asks Clubs over HTTP, using the shared contract in `src/Contracts`."
 
@@ -63,11 +80,11 @@ Say: "Profile pictures live in private storage and are streamed through the API,
 
 | Step | Do | Expected result |
 |---|---|---|
-| 1 | Open the Feedback client and sign in | Signed in |
+| 1 | Open the Feedback client and sign in with the student account | Signed in |
 | 2 | Submit a rating and comment with Felipe's event ID and your own attendance ID from Dylan's check-in | "Thanks for your feedback". Feedback asked Attendance whether this person really attended. |
 | 3 | Open the event summary | The new rating is included. The summary is intentionally public. |
 | Edge case 1 | Submit feedback with an attendance ID that belongs to another account (keep one from rehearsal) | Rejected (403): you can only leave feedback for your own attendance |
-| 4 | Open the Venues client, pick a room and book a time slot | The booking is created and shown |
+| 4 | Open the Venues client and sign in with the organizer or staff account. Pick a room and book a time slot. | The booking is created and shown |
 | Edge case 2 | Book the same room for an overlapping time | Rejected (409): the room is already booked for this time |
 
 Say: "Each service enforces its own rules: only Feedback decides who may rate, and only Venues decides whether a room is free."
