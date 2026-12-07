@@ -1,6 +1,14 @@
 # Dylan — ready work and remaining handoff
 
-## Redeploy for all clients — December 6, 2026
+## All-client deployment completed — December 6, 2026
+
+Merged PR #125 and the dependency fixes in #126 are now deployed from `44ecb0a`. All four frontends and seven APIs have ready Standard Container Apps revisions. [Current URLs and evidence](evidence/milestone-5/azure-all-clients-44ecb0a/README.md) supersede the earlier single-frontend inventory. The main app address is unchanged. Exact per-client CORS, public runtime configuration, routes and anonymous-access behavior passed smoke checks; the 161 existing database source rules still match, with no broad rule added.
+
+Validation: backend **886 passed / 0 failed / 0 skipped** with isolated local PostgreSQL; four client suites **98 passed / 0 failed / 0 skipped**; four builds passed; **100 generated deployment checks**; **24 configuration cases in each PowerShell version**. Final live smoke **85 passed / 0 failed / 0 skipped**, plus separate host-health **15 passed / 0 failed / 0 skipped / 0 unexecuted**. These groups overlap and are not a combined count of unique tests. All four dependency audits report zero vulnerabilities. An initial smoke expectation incorrectly required authentication on the intentionally public Feedback summary; retained the initial result, corrected the target to protected feedback records and reran successfully.
+
+Teammates still own the signed-in acceptance work below. No fresh sign-in, additional role change, rate-limit relaxation or business-data seed was performed in this redeployment. Earlier successful Profile upload/reload evidence remains historical; no new full journey is claimed. #106 stays open.
+
+## Historical all-client deployment preparation — December 6, 2026
 
 Branch `jaden/m5-all-clients` adds `venues-client`, `feedback-client` and `clubs-client` to the AppHost and makes
 Venues, Feedback, Clubs and Events externally reachable so those clients can call them. Nothing was deployed. To put

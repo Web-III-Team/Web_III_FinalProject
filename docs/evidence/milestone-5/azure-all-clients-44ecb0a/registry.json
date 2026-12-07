@@ -1,0 +1,17 @@
+{
+  "registry": "acaenvacruzvmrf7efctne",
+  "repositoryCount": 11,
+  "repositories": [
+    "attendance",
+    "client",
+    "clubs",
+    "clubs-client",
+    "events",
+    "feedback",
+    "feedback-client",
+    "profile",
+    "registration",
+    "venues",
+    "venues-client"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "outboundAddressCount": 161,
+  "exactRuntimeRuleCount": 161,
+  "exactSourceSetMatches": true,
+  "broadAllowRuleCount": 0,
+  "rulesChangedForRedeployment": false
+}
